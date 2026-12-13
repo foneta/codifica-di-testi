@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- 
+Marcare un testo plain text di circa 3000 caratteri a
+piacere.
+inserire prologo XML 
+marcare la struttura usando gli elementi fin qui descritti in
+particolare marcare tutti i paragrafi usando <p> e la
+struttura editoriale usando <div>
+verificare che sia ben formato con xmllint
+salvare il file XML su github
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title> esercizio 8 </title>
+                <author>Federico Oneta</author>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Federico Oneta</publisher>
+                <date>26/04/2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <title>Principato di Monaco</title>
+                    <ref target="https://it.wikipedia.org/wiki/Principato_di_Monaco">link</ref>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <head type="titolo">PRINCIPARTO DI MONACO</head>
+            
+                <p>Il <hi rend="bold">Principato di Monaco</hi> (in <ref target="https://it.wikipedia.org/wiki/Lingua_francese">francese</ref> 
+                <foreign rend="italic">Principauté de Monaco</foreign>, in <ref target="https://it.wikipedia.org/wiki/Dialetto_monegasco">dialetto monegasco</ref> 
+                <foreign rend="italic">Prinçipatu de Mu̍negu</foreign>) è una <term><ref target="https://it.wikipedia.org/wiki/Citt%C3%A0-Stato">città-Stato</ref></term> 
+                indipendente dell'<ref target="https://it.wikipedia.org/wiki/Europa_occidentale">Europa occidentale</ref>.</p>
+
+                <p>Monaco si affaccia sul <ref target="https://it.wikipedia.org/wiki/Mar_Ligure">Mar Ligure</ref> 
+                e dista circa 10 <ref target="https://it.wikipedia.org/wiki/Chilometro">km</ref> 
+                dal confine <ref target="https://it.wikipedia.org/wiki/Confine_tra_la_Francia_e_l'Italia">italo-francese</ref>; per il resto, 
+                è interamente circondato dalla <ref target="https://it.wikipedia.org/wiki/Francia">Francia</ref>. Con una popolazione di 39050 abitanti e con una superficie 
+                di 2,08 km², il Principato di Monaco è il secondo stato più piccolo del mondo (dietro soltanto alla Città 
+                del Vaticano con 0,44 km²) ed è il secondo per densità. La sua capitale, nonché unica suddivisione amministrativa, 
+                è il comune di Monaco; nonostante sia privo di suddivisioni amministrative di grado inferiore al Comune di Monaco, 
+                la località più nota del Principato è il quartiere storico di Monte Carlo, che sorge nel centro cittadino e ospita  
+                il noto omonimo Casinò, spesso utilizzato come set di film celebri (come quelli della serie di James Bond); talora 
+                per sineddoche il nome Monte Carlo o Montecarlo è usato in luogo dell'intero Principato.</p>
+
+                <p>Si tratta di uno degli Stati più antichi del mondo, in quanto esistente in maniera continuativa dalla fine del XIII secolo;
+                la sua origine si fa risalire generalmente all'iniziativa di Francesco Grimaldi, un nobile guelfo genovese che s'impadronì con 
+                destrezza di un castello ivi edificato, di proprietà di un rivale ghibellino, avendo compiuto tale impresa introducendosi nel 
+                maniero travestito da monaco.</p>
+
+                <p>Dal 1815, a seguito della Restaurazione, Monaco è riconosciuto come Stato sovrano indipendente. 
+                La forma di Stato è un <term>principato</term>, ovvero <gloss>una monarchia costituzionale il cui sovrano ha il titolo di principe: 
+                costui ha anche le funzioni di capo di Stato, ma il potere legislativo è esercitato da un parlamento monocamerale 
+                chiamato Consiglio nazionale, eletto a suffragio universale</gloss>. Il potere esecutivo è altresì esercitato dal Consiglio 
+                di governo, il cui responsabile è il Ministro di Stato che è il capo del governo del Paese. L'attuale capo di Stato è il 
+                principe Alberto II (1958), in carica dal 2005; sovrana consorte è la principessa Charlène, nata Wittstock e di origine 
+                sudafricana. Il Ministro di Stato in carica è Christophe Mirmand, in carica dal 21 luglio 2025.</p>
+
+                <p>Dal 1911 i poteri dello Stato sono regolati da una costituzione, la più recente delle quali è in vigore dal 1962. 
+                L'articolo 8 della costituzione stabilisce che la lingua ufficiale del Principato è il francese; tuttavia anche l'italiano 
+                è largamente usato, e il dialetto monegasco, benché diffuso, è soltanto il terzo idioma dopo i due citati. 
+                I cittadini del Principato si chiamano monegaschi, benché talora si tenda a conferire tale etnico anche ai semplici residenti; 
+                singolarmente, i cittadini del Paese sono circa un quinto dei residenti totali (21%), mentre poco più di un quarto (28%) 
+                sono residenti di nazionalità francese, quasi il 19% sono italiani e, a seguire, tra l'1 e il 10% di rappresentatività 
+                figurano britannici, tedeschi, svizzeri e statunitensi. In base all'articolo 9 della citata costituzione, la religione 
+                di Stato del Principato è il cattolicesimo, anche se l'articolo 23 dello stesso testo garantisce la libertà di culto.</p>
+
+                <p>Benché non sia parte dell'Unione europea, Monaco fa parte dell'area doganale francese ed è stato autorizzato dalla stessa 
+                Unione europea a battere l'euro monegasco, equivalente alla valuta dell'Unione e coniato dalla zecca francese.</p>
+            </div>
+        </body>
+    </text>
+</TEI>

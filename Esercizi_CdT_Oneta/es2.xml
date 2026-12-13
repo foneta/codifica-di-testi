@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Scrivere e fare il check di un xml non opportunamente annidato -->
+<data>
+    <data1> 
+        <data2>
+
+    </data1>
+        </data2>
+</data>
+<!--
+    [Fatal Error] es2.xml:8:7: The element type "data2" must be 
+    terminated by the matching end-tag "</data2>".
+-->

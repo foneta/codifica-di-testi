@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+    root: TEI
+    Figli:
+    - header(obbligatorio una volta sola)
+    - facsimile(opzionale una volta sola)
+    - testo(obbligatorio una o pi`u volte)
+    * testo `e un mixed content con possibile elemento <seg>
+    Attributi:
+    - header: type:(fixed, CDATA “intestazione”); lang(opzionale,
+    NMTOKEN)
+    - facsimile: source:(obbligatorio); ref(optionale, IDREFS)
+    - testo: id(obbligatorio, ID) type(opzionale contenuto testuale)
+-->
+<!DOCTYPE TEI [
+    <!ELEMENT TEI (header, facsimile? , text+) >
+    <!ELEMENT header (#PCDATA) >
+    <!ELEMENT facsimile (#PCDATA) >
+    <!ELEMENT text (#PCDATA | seg)* >
+    <!ELEMENT seg (#PCDATA) >
+    <!ATTLIST header type CDATA #FIXED "intestazione" >
+    <!ATTLIST header lang NMTOKEN #IMPLIED >
+    <!ATTLIST facsimile source CDATA #REQUIRED >
+    <!ATTLIST facsimile ref IDREFS #IMPLIED >
+    <!ATTLIST text id ID #REQUIRED >
+    <!ATTLIST text type CDATA #IMPLIED >
+]>
+<TEI>
+    <header lang="it">TITOLO</header>
+    <facsimile source="esempio.png" ref="t1">Facsimile</facsimile>
+    <text id="t1">Testo di esempio</text>
+    <text id="t2" type="approfondimento">Approfondimento <seg>con un seg</seg></text>
+</TEI>

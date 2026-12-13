@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--
+   Inserire all’interno di un tag un frammento di codice HTML
+-->
+<web> 
+    <![CDATA[ 
+        <body>
+            <h1>Titolo</h1> 
+            <p>testo </p>
+        </body> 
+    ]]> 
+</web>

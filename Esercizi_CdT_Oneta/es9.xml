@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!--Utilizzare puntatori, note, lista, glossario marcare nomi, rs, term.-->
+<!DOCTYPE TEI SYSTEM "tei_lite.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc> 
+            <titleStmt>
+                <title>La Rivoluzione Scientifica e l'Accademia</title>
+                <respStmt> <resp>compilato da</resp> <name>Federico Oneta</name></respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Federico Oneta</publisher>
+                <date>26/04/2026</date>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl>
+                    <title>La Rivoluzione Scientifica e l'Accademia</title>
+                    <ref target="https://it.wikipedia.org/wiki/Rivoluzione_scientifica">link</ref>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text>       
+       <body>
+        <head> La Rivoluzione Scientifica e l'Accademia </head>
+        <p> 
+            Nel XVII secolo, il celebre astronomo <name type="person">Galileo Galilei</name> contribuì in modo fondamentale 
+            allo sviluppo dell'<term>eliocentrismo</term><note>(Nota 1: <gloss>Modello cosmologico che pone il Sole al centro del 
+            sistema solare</gloss>)</note>. <rs type="person" key="Galileo_Galilei">Lo scienziato pisano</rs> fu sostenuto dal 
+            suo stimato amico <name type="person">Federico Cesi</name>, fondatore di un'accademia scientifica a <name type="place">Roma</name>.
+        </p>
+        <p>
+            Per approfondire le scoperte dello <rs type="person" key="Galileo_Galilei">studioso</rs>, si veda la sezione dedicata ai manoscritti 
+            <ptr target="https://example/manoscript.com"/> oppure si consulti il <ref target="https://example.com/catalog">catalogo online</ref>.
+       </p>
+        <list>
+            <head>Durante le sue ricerche a <name type="place">Padova</name>, Galileo sviluppò diversi strumenti:</head>
+            <label>1.</label>
+            <item> <term>Telescopio</term>: <gloss> strumento ottico per l'osservazione degli astri.</gloss></item>
+            <label>2.</label>
+            <item> <term>Compasso proporzionale</term>: <gloss> strumento di calcolo per usi militari e geometrici.</gloss></item>
+        </list>
+        <list type="gloss">
+            <head>Glossario dei termini:</head>
+            <label><term>Elioscentrismo</term></label><item>:<gloss>Teoria astronomica opposta al geocentrismo.</gloss></item>
+            <label><term>Cannocchiale</term></label><item>:<gloss>Denominazione storica del telescopio galileiano.</gloss></item>
+        </list>
+        </body>
+    </text>
+</TEI>
