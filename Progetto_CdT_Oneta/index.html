@@ -1,0 +1,918 @@
+<!DOCTYPE HTML>
+<html xmlns:tei="http://www.tei-c.org/ns/1.0" lang="it">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>COVerLeSS: La Farfalla</title>
+      <link rel="icon" type="image/png" href="logo_coverless.png">
+      <link rel="stylesheet" href="style.css"><script src="script_coverless.js"></script></head>
+   <body>
+      <header>
+         <nav class="nav-principale"><a href="https://coverless.cnr.it/index.html" class="logo" title="Progetto Coverless"><img src="logo_coverless.svg" alt="COVerLeSS - collegamento all'intero progetto" height="50"></a><a href="#" class="titolo-pagina-nav"><span>La Farfalla</span></a><ul class="link-navigazione">
+               <li><a href="#il-progetto">Il progetto</a></li>
+               <li><a href="#bibliografia">Bibliografia</a></li>
+               <li><a href="#refrattari-1">I Refrattari (I)</a></li>
+               <li><a href="#refrattari-2">I Refrattari (II)</a></li>
+            </ul>
+         </nav>
+      </header>
+      <div id="modale-copertina" class="modale">
+         <div class="contenuto-modale testo-centrato"><button type="button" class="chiudi">X</button><h2 class="titolo-modale-piccolo">Scansione ingrandita</h2><img id="copertina-ingrandita" class="img-modale" alt="Immagine ingrandita della scansione"></div>
+      </div>
+      <main>
+         <section class="sezione-intro">
+            <div class="presentazione-rivista">
+               <div class="colonna-img-rivista"><button type="button" class="pulsante-copertina"><img class="copertina-rivista-intro" src="articoli/copertina_farfalla.tif" alt="Copertina della rivista La Farfalla"></button></div>
+               <div class="colonna-testo-rivista">
+                  <h1 class="titolo-rivista-intro">La Farfalla</h1>
+                  <p>Fondata a Cagliari da Angelo Sommaruga, «La Farfalla» uscì per la prima volta il 27
+                     febbraio 1876. Si presentava come una rivista «semplice, pulita, senza fregi e senza
+                     fronzoli». Tra i suoi collaboratori figuravano, tra gli altri, Giarelli, Ottone Bacaredda,
+                     Felice Cameroni e Paolo Valera. Nel 1877 Sommaruga trasferì la rivista a Milano, dove
+                     comparve una nuova testata disegnata da Tranquillo Cremona.</p>
+               </div>
+            </div>
+         </section>
+         <hr class="divisore-sezione">
+         <div id="il-progetto" class="legenda">
+            <h2>Il progetto</h2>
+            <p>Il progetto COVerLeSS mira a conservare e analizzare, in un ambiente web integrato
+               e open access, un archivio interrogabile della letteratura secondaria relativa alla
+               produzione letteraria del Verismo italiano. Questa pagina presenta l’edizione digitale
+               di tre contributi pubblicati su «La Farfalla»: la <strong>Bibliografia</strong> del 1877 e le due puntate del 1879 <strong>«Giulio Vallès I Refrattari e Jacques Vingtras»</strong>. </p>
+            <p>Per esplorare i testi codificati, sono disponibili i seguenti strumenti interattivi:</p><button id="alterna-orto" class="pulsante-editoriale">Forma normalizzata</button><button id="alterna-abbr" class="pulsante-editoriale">Scioglimento abbreviazioni</button><button id="alterna-traduzione" class="pulsante-editoriale">Linuga straniera</button><p>Seleziona una o più categorie per evidenziare nel testo le entità nominate, e termini
+               relativi a temi veristi:</p><button id="evidenzia-persone" class="pulsante-editoriale">Persone</button><button id="evidenzia-luoghi" class="pulsante-editoriale">Luoghi</button><button id="evidenzia-org" class="pulsante-editoriale">Organizzazioni</button><button id="evidenzia-opere" class="pulsante-editoriale">Opere</button><button id="evidenzia-verbum-evoluzione_sociale" class="pulsante-editoriale">Evoluzione sociale</button><button id="evidenzia-verbum-vero_verita" class="pulsante-editoriale">Vero / verità</button><button id="evidenzia-verbum-rappresentazione" class="pulsante-editoriale">Rappresentazione</button><button id="evidenzia-verbum-studio_osservazione" class="pulsante-editoriale">Studio / osservazione</button><button id="evidenzia-verbum-arti_visive" class="pulsante-editoriale">Arti visive</button></div>
+         <hr class="divisore-sezione">
+         <section id="bibliografia">
+            <div class="pannello-testo">
+               <div class="intestazione-testo">
+                  <h1 class="titolo-tei">Bibliografia</h1>
+                  <div class="separatore">~~~~~</div>
+               </div>
+               <div class="corpo-con-pagine">
+                  <div class="colonna-pagine"><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1877_3_5_40.tif" alt="Pagina originale (scansione 1877_3_5_40)" loading="lazy"></button><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1877_3_5_42.tif" alt="Pagina originale (scansione 1877_3_5_42)" loading="lazy"></button></div>
+                  <div class="colonna-contenuto">
+                     <div>
+                        <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#emileZola" tabindex="0">Emilio Zola</span>. - 
+                        <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0">L' assommoir</span>. 
+                        Paris. 
+                        <span class="ent-org" data-categoria-entita="organizzazione" data-ref="coverlessListOrganization.xml#charpentier" tabindex="0">Charpentier &amp; Comp. editori</span>
+                        <span class="scelta-editoriale"><span class="testo-abbr">L.</span><span class="testo-espansione">Lire</span></span> 3,50.
+                        
+                        <p>
+                           Avete mai <span class="scelta-editoriale"><span class="testo-orig">veduto</span><span class="testo-regol">visto</span></span> 
+                           un <span class="term-verbum-evoluzione_sociale">padrone-spazzacamino</span>
+                           inferocire contro lo <span class="term-verbum-evoluzione_sociale">sgraziato piccino ch'egli ha comprato</span> 
+                           e cui batte regolarmente ogni mattina ed ogni sera?
+                           </p>
+                        <p>
+                           Avete mai visto il <span class="term-verbum-evoluzione_sociale"><span class="scelta-editoriale"><span class="testo-orig">lenone</span><span class="testo-regol">sfruttatore</span></span> del <span class="scelta-editoriale"><span class="testo-orig">lupanare</span><span class="testo-regol">bordello</span></span></span> 
+                           il quale schiaffeggia impunemente la <span class="term-verbum-evoluzione_sociale">miserabile</span> che non ha 
+                           <span class="scelta-editoriale"><span class="testo-orig">saputa guadagnare</span><span class="testo-regol">saputo guadagnare</span></span> la sua giornata?
+                           </p>
+                        <p>
+                           Avete mai visto un figlio alzar la mano sulla sua vecchia madre, <span class="scelta-editoriale"><span class="testo-orig">vituperando</span><span class="testo-regol">insultando</span></span> 
+                           <span class="scelta-editoriale"><span class="testo-orig">i di lei bianchi capegli colle</span><span class="testo-regol">i suoi capelli bianchi con le</span></span> 
+                           più orrende <span class="scelta-editoriale"><span class="testo-orig">contumelie</span><span class="testo-regol">offese</span></span>?
+                           </p>
+                        <p>
+                           Ebbene se avete <span class="scelta-editoriale"><span class="testo-orig">veduto</span><span class="testo-regol">visto</span></span> tutto questo; ebbene, allora dei tre orrori diversi da voi provati fate un 
+                           orror solo: e questo orrore, in <span class="term-verbum-vero_verita">verità</span> io vi dico, non sarà ancora la millesima parte dell'orrore 
+                           provato da me alla lettura del nuovo romanzo <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0"><em>L'assommoir</em></span>, 
+                           <span class="scelta-editoriale"><span class="testo-orig">testè</span><span class="testo-regol">poco fa</span></span> pubblicato da <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#emileZola" tabindex="0">Emilio Zola</span>, 
+                           il valentissimo caposcuola del genere realista.
+                           </p>
+                        <p>
+                           Dieci volte ho <span class="scelta-editoriale"><span class="testo-orig">gittato</span><span class="testo-regol">gettato</span></span> via il libro, 
+                           perchè, qui, al cuore, mi sentiva un <span class="term-verbum-vero_verita">vero dolor fisico</span>: e dieci volte l'ho ripreso, 
+                           per quel medesimo senso di acre volontà che spinge il ferito a tentare <span class="scelta-editoriale"><span class="testo-orig">coll</span><span class="testo-regol">con l</span></span>'unghia l'epidermide d'una piaga non <span class="scelta-editoriale"><span class="testo-orig">peranco</span><span class="testo-regol">ancora</span></span> cicatrizzata...
+                           </p>
+                        <hr class="interruzione-pagina">
+                        <div class="separatore">*</div>
+                        <p>
+                           Quanto a forma <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0"><em>l'Assommoir</em></span> 
+                           è uno dei libri meglio riusciti. 
+                           <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#lacuree" tabindex="0"><em>La Curée</em></span>, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#ventredeparis" tabindex="0"><em>Ventre de Paris</em></span>, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#rougonmacquart" tabindex="0"><em>i Rougon-Macuart</em></span>
+                           non hanno neppure la metà del movimento dello slancio che vivifica questa primizia che ci manda la letteratura francese... 
+                           </p>
+                        <p>
+                           Oggi l'<span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0">Assommoir</span> è da alcuno portato <span class="scelta-editoriale"><span class="testo-orig">ai sette-cieli</span><span class="testo-regol">al settimo cielo</span></span>: da altri <span class="scelta-editoriale"><span class="testo-orig">adimato</span><span class="testo-regol">sprofondato</span></span> agli abissi.
+                           </p>
+                        <p>
+                           L'avvenire sarà più categorico e deciso. Esso dirà che 
+                           <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0">l'Assommoir</span> era ai giorni nostri un libro necessario.
+                           </p>
+                     </div>
+                     <div>
+                        <p class="chiusura">
+                           <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#nimpha" tabindex="0">Nimpha</span>.
+                           </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <hr class="divisore-sezione">
+         <section id="refrattari-1">
+            <div class="pannello-testo">
+               <div class="intestazione-testo">
+                  <h1 class="titolo-tei"><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Giulio Vallès</span><br><span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0">I REFRATTARI</span>
+                     <span class="richiamo-nota" tabindex="0"><sup>1</sup><span class="testo-nota">
+                           <div class="nota">Nota a piè di pagina</div><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Giulio Vallès</span>, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>I Refrattari</em></span>, traduzione italiana, con prefazione del <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0">Pessimista</span>. Seconda edizione. — <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#MI" tabindex="0">Milano</span>, <span class="ent-org" data-categoria-entita="organizzazione" data-ref="coverlessListOrganization.xml#bignami" tabindex="0"><span class="scelta-editoriale"><span class="testo-abbr">C.</span><span class="testo-espansione">Carlo</span></span> Bignami e <span class="scelta-editoriale"><span class="testo-abbr">Comp.</span><span class="testo-espansione">Compagnia</span></span></span> Prezzo <span class="scelta-editoriale"><span class="testo-abbr">L.</span><span class="testo-espansione">Lire</span></span> 2.</span></span> 
+                     E <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">JACQUES VINGTRAS</span>
+                     <span class="richiamo-nota" tabindex="0"><sup>2</sup><span class="testo-nota">
+                           <div class="nota">Nota a piè di pagina</div><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Jean la Rue</span>, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Jacques Vingtras</em></span>, — <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Paris</span>, <span class="ent-org" data-categoria-entita="organizzazione" data-ref="coverlessListOrganization.xml#charpentier" tabindex="0">Charpentier</span>. Prezzo <span class="scelta-editoriale"><span class="testo-abbr">L.</span><span class="testo-espansione">Lire</span></span> 3.50.</span></span>
+                     </h1>
+                  <div class="separatore">~~~~~~</div>
+                  <h3>CENNI BIOGRAFICI E CRITICI DEL <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0"><em>Pessimista</em></span></h3>
+                  <div class="separatore">~~~</div>
+                  <p><em>
+                        Continuazione al <span class="scelta-editoriale"><span class="testo-abbr">N.</span><span class="testo-espansione">Numero</span></span> 2.
+                        </em></p>
+               </div>
+               <div class="corpo-con-pagine allineamento-pagine">
+                  <div class="colonna-pagine">
+                     <div class="blocco-scansione"><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1879_5_5_31.tif" alt="Pagina originale (scansione 1879_5_5_31)" loading="lazy"></button></div>
+                     <div class="blocco-scansione"><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1879_5_5_32.tif" alt="Pagina originale (scansione 1879_5_5_32)" loading="lazy"></button></div>
+                  </div>
+                  <div class="colonna-contenuto">
+                     <div>
+                        <p>
+                           Nel capolavoro di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span>, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#refrattari" tabindex="0"><em>i refrattari</em></span> li vediamo vender la camicia per un pezzo di pane; calzare, in mancanza d'altro,
+                           stivaletti da donna; rifiutare il saluto per <span class="scelta-editoriale"><span class="testo-orig">non istaccare</span><span class="testo-regol">non staccare</span></span> dal cappello le logore tese; dissimulare agli altri ed a loro stessi gli strazi della
+                           <span class="term-verbum-evoluzione_sociale">miseria</span>; subirla come una fantasia e cercare nello stoicismo quel coraggio e quella virtù,
+                           che li deve trascinare all'<span class="scelta-editoriale"><span class="testo-orig">ospitale</span><span class="testo-regol">ospedale</span></span>.
+                           </p>
+                        <p>
+                           Li vediamo questi avvocati, questi medici, questi poeti, questi filosofi, questi commediografi,
+                           questi giornalisti, <span class="scelta-editoriale"><span class="testo-orig">desinare</span><span class="testo-regol">mangiare</span></span> presso la <span class="scelta-editoriale"><span class="testo-orig">lattivendola</span><span class="testo-regol">lattaia</span></span> con tre soldi, <span class="scelta-editoriale"><span class="testo-orig">gironzare</span><span class="testo-regol">gironzolare</span></span> sulla neve <span class="scelta-editoriale"><span class="testo-orig">colla</span><span class="testo-regol">con la</span></span> <span class="term-verbum-evoluzione_sociale">fame</span> nello stomaco e l'ardore nella mente, morire <span class="scelta-editoriale"><span class="testo-orig">d'inanizione</span><span class="testo-regol">di fame</span></span> in una soffitta, lasciando come spoglia al proprietario, non pagato, un volume di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#pierreJosephProudhon" tabindex="0">Proudhon</span>, gli <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#chatiments" tabindex="0"><em lang="fr">Châtiments</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#victorMarieHugo" tabindex="0">Hugo</span>, od un manoscritto sull'ordinamento economico del genere umano.
+                           </p>
+                        <p>
+                           Quanta <span class="term-verbum-vero_verita">verità</span> nelle tetre pagine, in cui <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> dipinge <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#refrattari" tabindex="0"><em>i refrattari</em></span>, che cercano riposo fra le tombe dei cimiteri e consumano la notte, o nelle fangose
+                           vie di <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Parigi</span>, o in una sala da <span class="scelta-editoriale"><span class="testo-orig">giuoco</span><span class="testo-regol">gioco</span></span>, fingendosi <em lang="fr">parieurs</em>, o sulla poltrona d'un amico, che non teme sporcare i suoi mobili coi cenci del compagno
+                           di studio! Ed i professori di liceo profetizzavano la presidenza d'un tribunale, od
+                           un portafogli da ministro... per questi <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#refrattari" tabindex="0"><em>refrattari</em></span>!
+                           </p>
+                        <p>
+                           Li vediamo invidiare le fatiche dei muratori e dei facchini; chiedere un posto da
+                           pedagogo e non ottenerlo, per mancanza di camicia; farsi arrestare per aver cercato
+                           lavoro senza la medaglia ed il libretto d'operaio.
+                           </p>
+                        <p>
+                           Oggi scrivono in un giornale di mode, domani s'occupano di chimica in un'enciclopedia.
+                           Compongono romanzi e commedie, elegie e prediche, canzoni gaie e necrologie; professano l'industria dei <em lang="fr">passeurs</em> e quella dei <em lang="fr">bondieusards</em>, conducente la prima alla Corte d'<span class="scelta-editoriale"><span class="testo-orig">Assisie</span><span class="testo-regol">Assisi</span></span> e la seconda in sagrestia.
+                           </p>
+                        <p>
+                           La <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#scenesVieBoheme" tabindex="0"><em lang="fr">Bohéme</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#henriMurger" tabindex="0">Mürger</span> sta ai <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>Refrattari</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span>, come il sorriso all'imprecazione. <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#scenesVieBoheme" tabindex="0">La prima</span> è il ditirambo della scapigliatura, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0">i secondi</span> ne costituiscono il martirologio.
+                           </p>
+                        <p>
+                           È nei due capitoli <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>I Refrattari</em></span> ed <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>I Morti</em></span>, che <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> tratteggia in tutta la loro <span class="term-verbum-rappresentazione">evidenza</span> i dolori senza grandezza, i supplizi senza gloria, la morte ignorata.
+                           </p>
+                        <p>
+                           Se non muoiono all'<span class="scelta-editoriale"><span class="testo-orig">ospitale</span><span class="testo-regol">ospedale</span></span>, uccisi dalla <span class="term-verbum-evoluzione_sociale">fame</span> e dalle sventure, i <em lang="fr">déclassés</em> si nascondono in un villaggio, associando l'impiego del maestro a quello dell'organista,
+                           oppure emigrano in <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#US" tabindex="0">America</span>, in cerca d'oro e di libertà.
+                           </p>
+                        <p>
+                           <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> ne conobbe molti di questi <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#refrattari" tabindex="0"><em>irregolari</em></span> e ne volle mostrare alcuni, <em>per far riflettere i temerari e spaventare i felici</em>.
+                           </p>
+                        <p>
+                           <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#fontanCrusoe" tabindex="0">Fontan Crusoe</span> tanto piccino, che tutti i <em lang="fr">gilets</em> potevano servirgli da <em lang="fr">paletot</em>, recatosi a <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Parigi</span> per diventar celebre come <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#victorMarieHugo" tabindex="0">Hugo</span>, comincia la sua gloriosa carriera col vendere persino l'unica camicia rimastagli,
+                           e la continua col <span class="scelta-editoriale"><span class="testo-orig">desinare</span><span class="testo-regol">mangiare</span></span> a tre soldi. Durante il giorno, va girando per <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Parigi</span> in caccia di qualche pezzo di pane perduto sul lastrico, o gettato a terra dai ragazzi;
+                           nella sera, studia trattati di chimica, per conoscere il grado alimentare dei legumi.
+                           Dorme nascosto in un sottoscala, o presso il tronco d'un albero, sopra il portafogli
+                           contenente le <em>sue opere</em> edite ed inedite! Esercita ogni mestiere: garzone da droghiere, direttore, proprietario,
+                           redattore e gerente del <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#boheme" tabindex="0"><em lang="fr">Bohéme</em></span>. Della miseria conosce tutti i gradi; eppure mai un lamento! Ecco un secondo <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#refrattari" tabindex="0"><em>refrattario</em></span> in <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#poupelin" tabindex="0"><em>Poupelin</em></span>, un eccentrico, il quale crede d'aver creato l'Impero. Se non la presidenza del Consiglio,
+                           egli aspetta almeno il posto di sotto controllore provvisorio in un ufficio. Fra tanti
+                           <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#refrattari" tabindex="0"><em>faziosi</em></span>, com'è comica la macchietta d'un maniaco <span class="scelta-editoriale"><span class="testo-orig">pel</span><span class="testo-regol">per il</span></span> trono... e qual trono!... Se il cittadino <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#carloLuigiNapoleoneBonaparte" tabindex="0">Luigi Buonaparte</span> divenne imperatore dei francesi, lo si deve all'appoggio di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#poupelin" tabindex="0">Poupelin</span>, che gli sacrificò tutto: vigne, casolari e la quiete campestre. <span class="scelta-editoriale"><span class="testo-orig">Pur troppo</span><span class="testo-regol">Purtroppo</span></span>, <span class="scelta-editoriale"><span class="testo-orig">ad onta de'</span><span class="testo-regol">nonostante i</span></span> suoi zelanti <span class="scelta-editoriale"><span class="testo-orig">servigi</span><span class="testo-regol">servizi</span></span>, non fu mai chiamato a formar parte d'alcuna combinazione ministeriale: i <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#charlesAugusteLouisJosephDeMorny" tabindex="0">Morny</span> ed i <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jeanGilbertVictorFialin" tabindex="0">Persigny</span> ne temevano il primato. Disgustato dell'ingratitudine ufficiale, cerca un compenso
+                           nella pubblica opinione, estorcendo a tutti quanti lo avvicinano attestati della sua
+                           erudizione, moralità, continenza e bontà di cuore. Come maestro elementare, le <em>sue carte</em> lo qualificano dotato di grande appetito, eredità della professione di cuoco da lui
+                           esercitata con lustro. E dire che l'Impero rovinò senza pagargli il proprio debito!
+                           Pretendeva <span class="scelta-editoriale"><span class="testo-orig">sì</span><span class="testo-regol">così</span></span> poco, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#poupelin" tabindex="0">Poupelin</span>!
+                           </p>
+                        <p>
+                           <span class="scelta-editoriale"><span class="testo-orig">Pel</span><span class="testo-regol">Per</span></span> terzo ci presenta <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#chaque" tabindex="0">Chaque</span>, studente in legge, capitano dei volontari in <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#GR" tabindex="0">Grecia</span>, collaboratore della <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#revueDeuxMondes" tabindex="0"><em lang="fr">Revue des deux mondes</em></span>, <em lang="en">reporter</em> dalla <span class="ent-org" data-categoria-entita="organizzazione" data-ref="coverlessListOrganization.xml#sorbona" tabindex="0">Sorbona</span> a 50 lire al mese, professore a <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#puducherry" tabindex="0">Pondichéry</span>, commensale dei sergenti nelle caserme, di cui tiene la contabilità, Mercurio dei
+                           collegiali che leggono i giornali incendiari, frequentatore assiduo delle sinagoghe,
+                           delle chiese evangeliche e delle sagrestie, oratore nel cimitero di <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#Parnaso" tabindex="0">Monte Parnaso</span>. Nel cappello sdrucito porta una scatola di latta, contenente il <span class="scelta-editoriale"><span class="testo-orig">desinare</span><span class="testo-regol">pranzo</span></span>, nelle tasche qualche pezzo di formaggio. I suoi calzoni formavano parte, un giorno,
+                           dell'uniforme d'un prefetto. Nei momenti d'ozio, lasciatigli dalle svariate sue occupazioni,
+                           affila i rasoi.
+                           </p>
+                        <p>
+                           Il capitolo dedicato a <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jeanBaptisteGustavePlanche" tabindex="0">Gustavo Planche</span>, il celebre critico della <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#revueDeuxMondes" tabindex="0"><em lang="fr">Revue des deux mondes</em></span>, morto come <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#henriMurger" tabindex="0">Mürger</span> all'<span class="scelta-editoriale"><span class="testo-orig">ospitale</span><span class="testo-regol">ospedale</span></span>, non è soltanto un bel lavoro, ma altresì una rivendicazione. Nessuno meglio di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span>, il calunniato dell'oggi, poteva 
+                           
+                           <hr class="interruzione-pagina">celebrare 
+                           la memoria di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jeanBaptisteGustavePlanche" tabindex="0">Planche</span>, il calunniato <span class="scelta-editoriale"><span class="testo-orig">d'jeri</span><span class="testo-regol">di ieri</span></span>.
+                           </p>
+                        <p>
+                           Al <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jeanBaptisteGustavePlanche" tabindex="0"><em>refrattario illustre</em></span> tengono compagnia due ignoti, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#cussot" tabindex="0">Cussot</span> e <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#leclerc" tabindex="0">Leclerc</span>, due vittime della <span class="term-verbum-evoluzione_sociale">miseria</span>, due robusti ingegni uccisi dal dolore. <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#cussot" tabindex="0">Il primo</span> muore il giorno, in cui la sorte permette al suo stomaco di funzionare, dopo tanti
+                           anni di riposo coatto; <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#leclerc" tabindex="0">il secondo</span> <span class="scelta-editoriale"><span class="testo-orig">s'appicca</span><span class="testo-regol">si impicca</span></span> nel <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#pereLachaise" tabindex="0">cimitero del Père-Lachaise</span>, non riconosciuto <span class="scelta-editoriale"><span class="testo-orig">da'</span><span class="testo-regol">dai</span></span> suoi parenti, e senza la postuma gloria del suicida <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#gerardDeNerval" tabindex="0">Gerard De Nerval</span>.
+                           </p>
+                        <p>
+                           Su quella lugubre storia del <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>Baccelliere gigante</em></span>, che ha tutta l'impronta della <span class="term-verbum-vero_verita">verità sorpresa nel fatto</span>, non oso dir parola, perché temerei scemare la profonda impressione, ch'essa dovrebbe
+                           esercitare sui lettori. A mio avviso, la letteratura contemporanea <span class="scelta-editoriale"><span class="testo-orig">novera</span><span class="testo-regol">annovera</span></span> poche pagine, le quali riproducano <span class="scelta-editoriale"><span class="testo-orig">sì</span><span class="testo-regol">così</span></span> esattamente la vita della <em lang="fr">bohème</em>, che sulle piazze e nelle fiere, si sferza le reni, solleva masse pesanti, <em>fa la pertica</em>, spicca salti <em>mortali</em> ed espone nani e colossi, selvaggi dipinti e mostri <em>non mai visti</em>.
+                           </p>
+                        <p>
+                           Mentre ci crediamo originali, le <span class="scelta-editoriale"><span class="testo-orig">gioje</span><span class="testo-regol">gioie</span></span> ed i dolori, le vendette e le risa, le passioni e le colpe, tutto in noi è copiato,
+                           riprodotto sui <em lang="fr">clichés</em> delle opere a noi predilette. «Espressione convinta, o disperata, esclama <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span>, gaia o funebre, che fa ridere o piangere, il libro vi domina! Esso vi segue dalle
+                           ginocchia della madre sui banchi della scuola, dalla scuola all'università, dall'università
+                           all'armata, al palazzo, al foro, sino al letto di morte, e là secondo il volume <span class="scelta-editoriale"><span class="testo-orig">sfogliazzato</span><span class="testo-regol">sfogliato distrattamente</span></span> durante la vita, avrete l'ultima ora cristiana od atea, codarda o coraggiosa.» Passa egli quindi in rivista i libri, che destano di solito le più durature impressioni
+                           nelle diverse fasi della esistenza, da <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#robinsonCrusoe" tabindex="0">Robinson</span> a <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#honoreDeBalzac" tabindex="0">Balzac</span>, da <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jeanBart" tabindex="0">Jean Bart</span> a <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#henriMurger" tabindex="0">Mürger</span>, da <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#georgeGordonByron" tabindex="0">Byron</span> a <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#alfredDeMusset" tabindex="0">Musset</span>, da <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#walterScott" tabindex="0">Walter Scott</span> a <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#alexandreDumasFiglio" tabindex="0">Dumas figlio</span>. <span class="scelta-editoriale"><span class="testo-orig">Collo <em>specillo</em></span><span class="testo-regol">Con la sonda</span></span> della chirurgia tocca le piaghe aperte dalla letteratura in tutti, o quasi tutti
+                           questi cercatori di pericoli, difensori di vessilli, apostoli, tribuni, soldati, vincitori,
+                           vinti, martiri della società, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>vittime del libro</em></span>, insomma!
+                           </p>
+                     </div>
+                     <div>
+                        <p><em>
+                              (Al prossimo <span class="scelta-editoriale"><span class="testo-abbr">num.</span><span class="testo-espansione">numero</span></span> la fine).
+                              </em></p><br><p class="chiusura"><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0"><em>Pessimista</em></span>.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <hr class="divisore-sezione">
+         <section id="refrattari-2">
+            <div class="pannello-testo">
+               <div class="intestazione-testo">
+                  <h1 class="titolo-tei"><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Giulio Vallès</span><br><span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0">I REFRATTARI</span>
+                     <span class="richiamo-nota" tabindex="0"><sup>1</sup><span class="testo-nota">
+                           <div class="nota">Nota a piè di pagina</div><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Giulio Vallès</span>, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>I Refrattari</em></span>, traduzione italiana, con prefazione del <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0">Pessimista</span>. Seconda edizione. - <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#MI" tabindex="0">Milano</span>, <span class="ent-org" data-categoria-entita="organizzazione" data-ref="coverlessListOrganization.xml#bignami" tabindex="0"><span class="scelta-editoriale"><span class="testo-abbr">C.</span><span class="testo-espansione">Carlo</span></span> Bignami e <span class="scelta-editoriale"><span class="testo-abbr">Comp.</span><span class="testo-espansione">Compagnia</span></span></span> Prezzo <span class="scelta-editoriale"><span class="testo-abbr">L.</span><span class="testo-espansione">Lire</span></span> 2.</span></span>
+                     E <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">JACQUES VINGTRAS</span><span class="richiamo-nota" tabindex="0"><sup>2</sup><span class="testo-nota">
+                           <div class="nota">Nota a piè di pagina</div><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Jean la Rue</span>, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Jacques Vingtras</em></span>. - <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Paris</span>, <span class="ent-org" data-categoria-entita="organizzazione" data-ref="coverlessListOrganization.xml#charpentier" tabindex="0">Charpentier</span>. Prezzo <span class="scelta-editoriale"><span class="testo-abbr">L.</span><span class="testo-espansione">Lire</span></span> 4.</span></span>
+                     </h1>
+                  <div class="separatore">~~~~~~</div>
+                  <h3>CENNI BIOGRAFICI E CRITICI DEL <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0"><em>Pessimista</em></span></h3>
+                  <div class="separatore">~~~</div>
+                  <p><em>
+                        (Continuazione e fine. <span class="scelta-editoriale"><span class="testo-abbr">V.</span><span class="testo-espansione">Vedi</span></span> <span class="scelta-editoriale"><span class="testo-abbr">N.</span><span class="testo-espansione">Numero</span></span> 2).
+                        </em></p>
+               </div>
+               <div class="corpo-con-pagine allineamento-pagine">
+                  <div class="colonna-pagine">
+                     <div class="blocco-scansione"><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1879_5_6_42.tif" alt="Pagina originale (scansione 1879_5_6_42)" loading="lazy"></button></div>
+                     <div class="blocco-scansione"><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1879_5_6_43.tif" alt="Pagina originale (scansione 1879_5_6_43)" loading="lazy"></button></div>
+                     <div class="blocco-scansione"><button type="button" class="pulsante-pagina"><img src="articoli/Farfalla_1879_5_6_44.tif" alt="Pagina originale (scansione 1879_5_6_44)" loading="lazy"></button></div>
+                  </div>
+                  <div class="colonna-contenuto">
+                     <div>
+                        <p>
+                           <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0">I <em>Refrattari</em></span> costituiscono una galleria di ritratti, l'uno più curioso, anzi più strano dell'altro; <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Jacques Vingtras</em></span> si risolve nella semplice narrazione dell'adolescenza d'<span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">un povero provinciale</span>; è probabile quindi, che per la natura stessa dell'argomento <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">il nuovo lavoro</span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> abbia a sembrare meno dilettevole <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0">del primo</span>, alla maggioranza dei lettori. Dal canto mio invece, come <span class="term-verbum-studio_osservazione">studio naturalista</span> e come lavoro letterario, il <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Vingtras</em></span> lo preferisco ai <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>Refrattari</em></span>, per le difficoltà del soggetto di gran lunga maggiori, e per la meravigliosa intensità degli effetti, raggiunta
+                           con una naturalezza di mezzi, parimenti meravigliosa. A dozzine si contano i libri,
+                           che tentano commuovere <span class="scelta-editoriale"><span class="testo-orig">cogli</span><span class="testo-regol">con gli</span></span> esposti, <span class="scelta-editoriale"><span class="testo-orig">cogli</span><span class="testo-regol">con gli</span></span> orfani, <span class="scelta-editoriale"><span class="testo-orig">coi</span><span class="testo-regol">con i</span></span> fanciulli, a cui manca la tenerezza dei genitori; ma dal <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#martinTrovatello" tabindex="0"><em>Trovatello</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#eugeneSue" tabindex="0">Sue</span> al <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#petitChose" tabindex="0"><em>Petit chose</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#alphonseDaudet" tabindex="0">Daudet</span>, più o meno fa capolino la <em lang="fr">sensiblerie</em> piagnucolosa. Anche nei minimi particolari è <span class="term-verbum-vero_verita">vero sino allo scrupolo</span> il <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Vingtras</em></span>, eminentemente caratteristico in tutto e per tutto.
+                           </p>
+                        <p>
+                           E pensare, che in <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#IT" tabindex="0">Italia</span> si sciupano bellissimi soggetti intorno l'infanzia e la giovinezza, mentre la <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#FR" tabindex="0">Francia</span> ci dà deliziose miniature veriste con i <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#bebesDroz" tabindex="0"><em lang="fr">bébés</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#antoineGustaveDroz" tabindex="0">Droz</span>, la piccola <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#soeurPhilomenePersonaggio" tabindex="0"><em>Sœur Philomène</em></span> dei <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#fratelliDeGoncourt" tabindex="0">De Goncourt</span>, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#sorelleJoyeuse" tabindex="0">le sorelline <em>Joyeuse</em></span> ed il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#petitChosePersonaggio" tabindex="0"><em>Petit-chose</em></span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#alphonseDaudet" tabindex="0">Daudet</span>, e l'isterica fanciulla della <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#pageAmour" tabindex="0"><em>Page d'amour</em></span>!
+                           </p>
+                        <p>
+                           Nè come <span class="term-verbum-studio_osservazione">osservatore</span>, nè come artista, il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> non si lascia trattenere da alcun pregiudizio e nello stesso tempo non ricorre alle
+                           inutili temerità di forma, ora in voga a <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Parigi</span>, presso certi giovani realisti. <span class="term-verbum-vero_verita">La verità, tutta la verità, niente altro che la verità</span>, anche a costo di spaventare i timidi amatori del vero. È un uomo di cuore ed un
+                           temperamento d'acciaio, il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0"><em>Vallès</em></span>. Non vano tenerume, che si sfoga <span class="scelta-editoriale"><span class="testo-orig">colle</span><span class="testo-regol">con le</span></span> lagrime e s'accascia nella rassegnazione, ma virilità, energia. Anzi non mi sorprenderebbe
+                           punto, se la stoica sua impassibilità nel sorridere delle proprie sofferenze, venisse
+                           qualificata cinismo.
+                           </p>
+                        <p>
+                           Finora, sui fanciulli, è il <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Vingtras</em></span> il libro più commovente ch'<span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0">io</span> conosca, una delle poche opere veramente <em>vissute</em>. Altro che le variazioni ottimiste intorno la <em>primavera della vita</em>! Se le infinite amarezze della prima età, lungi dall'infiacchirne o dal corromperne
+                           il carattere, lo ritemprarono, bisogna conchiudere, che i <span class="scelta-editoriale"><span class="testo-orig">principii</span><span class="testo-regol">principi</span></span> radicali professati e 
+                           <hr class="interruzione-pagina">propugnati dal <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> siano un'indomabile difesa contro le debolezze, o peggio ancora, le transazioni.
+                           Supponetelo spiritualista il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0"><em>Vingtras</em></span>, e dopo la triste sua giovinezza avrete un'ombra d'uomo, oppure un ipocrita, tutto
+                           umiltà avanti la forza e tutto bile contro i deboli, su cui vorrebbe sfogare le immeritate
+                           torture giovanili. Avvenne precisamente il contrario di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span>. Appunto perchè la sua infanzia fu una lunga serie di dolori e d'umiliazioni, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">egli</span> fece del <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Vingtras</em></span> un'eloquente difesa dei diritti del fanciullo. Appunto perchè nell'età adulta, giorno
+                           per giorno, ebbe a lottare contro ogni specie di ostacoli e di ingiustizie, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">egli</span> fece dei <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#refrattari" tabindex="0"><em>Refrattari</em></span> un libro di rivendicazione <span class="scelta-editoriale"><span class="testo-orig">pei</span><span class="testo-regol">per i</span></span> giovani.
+                           </p>
+                        <p>
+                           Non ha mai imitato nessuno il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> e lo dimostra ciascuna delle sue pagine, personali in sommo grado. Per ottenere la
+                           massima <span class="term-verbum-rappresentazione">evidenza</span>, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">egli</span> ricorre, senza esitanza, anche ad espressioni che possono sembrar triviali agli schifiltosi, ma non cade nelle ostentate volgarità <em>cambronniane</em> delle <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#soeursVatard" tabindex="0"><em>Sœurs Vatard</em></span> e dei <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#vicesParisiens" tabindex="0"><em>Vices Parisiens</em></span>. Al contrario di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#emileZola" tabindex="0">Zola</span>, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">egli</span> <span class="scelta-editoriale"><span class="testo-orig">servesi</span><span class="testo-regol">si serve</span></span> assai di frequente dell'umorismo, stranamente associa l'impeto dell'indignazione
+                           alla causticità del frizzo, l'effusione del cuore all'inesorabile verismo dell'osservatore, fatto pessimista dall'esperienza. Sembra, che si compiaccia nello
+                           sviscerare le maggiori tristezze dell'esistenza, nell'età che generalmente reputasi
+                           felice.
+                           </p>
+                        <p>
+                           Non le intuisce, no, a freddo, come tanti scrittori, che fingono d'aver molto sofferto,
+                           ma le <span class="term-verbum-rappresentazione">riproduce</span> <span class="scelta-editoriale"><span class="testo-orig">colla</span><span class="testo-regol">con la</span></span> precisione dell'uomo, che le ha veramente libate, ad una ad una. Dalla prima all'ultima
+                           pagina, null'altro contiene il grosso volume del <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Vingtras</em></span>, se non la oscura esistenza d'<span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">un povero fanciullo</span>; nessun intreccio, quindi, nell'azione; un <em>ambiente</em> tutt'altro che simpatico; episodi per loro stessi comunissimi; volgarità di figure, di sensazioni e di sentimenti, direbbe un idealista; eppure, quale capolavoro di <span class="term-verbum-vero_verita">verità</span> e d'arte! E tutto ciò, conservando la propria impronta particolare, nelle descrizioni
+                           e nelle narrazioni, nei ritratti e nei paesaggi, quando parla al cuore e quando ricorre all'umorismo, nelle scene desolanti ed in quelle buffonesche.
+                           </p>
+                        <p>
+                           Da qual seno sia stato nutrito, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques Vingtras</span> non lo sa, ma possiede la certezza assoluta di non aver mai ricevuto una carezza,
+                           nella sua infanzia.
+                           </p>
+                        <p>
+                           <span lang="fr"><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Je</span> n'ai pas été dorloté, tapoté, baisotté; <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">j'</span>ai été beaucoup fouetté. <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">Ma mère</span> dit, qu'il ne faut pas gâter les enfants, et elle me fouette tous les matins; quand'elle
+                              n'a pas le temps le matin, c'est pour midi, rarement plus tard que quatre heures.</span>
+                           </p>
+                        <p>
+                           Le strida del <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">fanciullo sculacciato</span> sostituiscono l'orologio a pendolo, <span class="scelta-editoriale"><span class="testo-orig">pei</span><span class="testo-regol">per i</span></span> vicini di casa, tanto sono frequenti ed a scadenza fissa, giorno per giorno, gli
+                           scapellotti. Ecco il più lontano ricordo di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Vingtras</span>! A cinque anni, la <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">mamma</span> lo tratta quasi fosse un parricida, perchè il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">papà</span> s'è ferito un dito, tagliando per l'unico suo rampollo, un pezzo di legno, come <span class="scelta-editoriale"><span class="testo-orig">giocatolo</span><span class="testo-regol">giocattolo</span></span>.
+                           </p>
+                        <p>
+                           A titolo di distrazione, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#genitoriJacquesVingtras" tabindex="0">i teneri suoi parenti</span> lo conducono qualche volta alla prigione della loro borgata, <span lang="fr">« parce que c'est plus gai. »</span> A quei galeotti, le mamme, o le mogli, regalano qualche volta aranci, o dolci. <span lang="fr">« Moi, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">je</span> suis tout petit, et je n'ai jamais ni gateaux, ni oranges. »</span>
+                           </p>
+                        <p>
+                           Fortuna, che gli restava la piccola cuginetta, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#poloniaVingtras" tabindex="0">Polonia</span>.
+                           </p>
+                        <p>
+                           <span lang="fr">Elle vient quelquefois m'agacer le cou, me menacer les côtes de ses doigts longs.
+                              Elle rit, me caresse et m'embrasse. <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Je</span> frotte mon museau contre ses joues roses et <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">je</span> le plonge dans son cou blanc, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">je</span> le laisse traîner sur sa gorge veinés de bleu.</span>
+                           </p>
+                        <p>
+                           Neppure lo <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#emileZola" tabindex="0">Zola</span> nei <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#contesNinon" tabindex="0"><em lang="fr">Contes à Ninon</em></span> ha scritto qualcosa <span class="scelta-editoriale"><span class="testo-orig">dippiù</span><span class="testo-regol">di più</span></span> grazioso, che la gita di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Vingtras</span> al mulino, sulla groppa di un vecchio cavallo, <span class="scelta-editoriale"><span class="testo-orig">colle</span><span class="testo-regol">con le</span></span> mani serrate ai fianchi della sua <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#poloniaVingtras" tabindex="0">Polonia</span>.
+                           </p>
+                        <p>
+                           <span lang="fr">Quand'elle m'a regardé en tournant la tête, les lèvres ouvertes et le cou rengorgé,
+                              le sang m'est monté au crâne, a grillé mes cheveux.</span>
+                           </p>
+                        <p>
+                           Cento volte fu dipinta la vita della scuola, eppure <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> sa essere originale anche in questa raccolta di bozzetti, con la <span class="term-verbum-arti_visive">vivacità del colorito</span> ed un rilievo meraviglioso. Povero <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques</span>! <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">Suo padre</span> era maestro nel collegio e non sapeva farsi amare. Gli allievi lo schernivano in
+                           ogni guisa, lo rendevano ridicolo agli occhi di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">suo figlio</span>, condannato a soffrire in silenzio.
+                           </p>
+                        <p>
+                           <span lang="fr">Il me brutalise. — Qu'est-ce que tu as donc? Comme il a l'air nigaud ! — <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Je</span> viens de l'entendre insulter et <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">j'</span>étais en train de dévorer un gros soupir, une vilaine larme.</span>
+                           </p>
+                        <p>
+                           Dopo i ritratti del provveditore e del professore di filosofia (<span lang="fr">trois cheveux et un filet de vinaigre dans la voix</span>), che voleva dimostrare l'esistenza di Dio, persino <span class="scelta-editoriale"><span class="testo-orig">coi</span><span class="testo-regol">con i</span></span> pezzi di legno e <span class="scelta-editoriale"><span class="testo-orig">coi</span><span class="testo-regol">con i</span></span> <span class="scelta-editoriale"><span class="testo-orig">fagiuoli</span><span class="testo-regol">fagioli</span></span>, disposti in una certa guisa, vanno succedendosi svariatissime scene sulla vita di provincia, a cui potrebbe apporre la sua firma lo stesso <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#honoreDeBalzac" tabindex="0">Balzac</span>.
+                           </p>
+                        <p>
+                           Ecco il mercato degli strumenti di pesca, <span class="scelta-editoriale"><span class="testo-orig">colle</span><span class="testo-regol">con le</span></span> sue tinte vivaci, suscitanti fantastiche aspirazioni alle avventure del <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jamesCook" tabindex="0">capitano Cook</span>. Ecco il giardino del direttore del collegio, <span class="scelta-editoriale"><span class="testo-orig">coi</span><span class="testo-regol">con i</span></span> <span class="scelta-editoriale"><span class="testo-orig">giuochi</span><span class="testo-regol">giochi</span></span> ginnastici permessi a tutti i ragazzi, tranne a <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Vingtras</span>, perchè la <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">mamma</span> non lo vuole.
+                           </p>
+                        <p>
+                           <span lang="fr">Pourquoi me priver d'une joie? Suis-<span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">je</span> donc plus cassant, que mes camarades? <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">J'</span>ai peut-être le derrière plus lourd, que la tête! <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Je</span> ne peux pas le peser à part, pour être sur. Vous me fouetterez après, si vous voulez.</span>
+                           </p>
+                        <p>
+                           Se lo vedeste, com'è carino il piccolo <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques</span>, sotto gli abiti, scelti a bella posta dalla <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">mamma</span>, per distinguerlo, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">lui il figlio d'un professore</span>, dalla plebe rurale!
+                           </p>
+                        <p>
+                           <span lang="fr"><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Je</span> suis en noir, souvent — rien ne habille comme le noir — et en habit, en frac, avec
+                              un chapeau haut de forme, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">j'</span>ai l'air d'un poêle. Tous les jeux de mon enfance me sont interdits. Il m'est donné,
+                              au sein même de ma ville natale, a douxe ans, de connaître, isolé dans ce pantalon,
+                              les douleurs sourdes de l'exil.</span>
+                           </p>
+                        <p>
+                           Invitato ad un ballo di ragazzi, lo credono un lavapiatti e vien messo alla porta,
+                           dopo l'esercizio di tali funzioni <span lang="fr">« comme on tire le rideau sur une curiosité. »</span> La descrizione della distribuzione dei premi e della tollette di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Vingtras</span> per quella festa non ha nulla ad invidiare alle scene più buffe del repertorio di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#eugeneLabiche" tabindex="0">Labiche</span>.
+                           </p>
+                        <hr class="interruzione-pagina">
+                        <p>
+                           <span lang="fr">Celui qui recevait les cartes, faillit tomber de son haut et me chercha sous mon chapeau,
+                              interrogea ma redingote, leva les mains au ciel. C'etait bien <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">moi</span>, il n'y avait pas à s'y tromper et je ne pus jamais, dans la suite, invoquer un alibi.</span>
+                           </p>
+                        <p>
+                           Dalla pagina 44 alla pagina 49, un parigino direbbe, che <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> è <em><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#emileZola" tabindex="0">Zola</span> <span lang="fr">doublé par</span> <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#henriMeilhac" tabindex="0">Meilhac</span></em>. Il cantuccio più gaio della sala per i premi, cioè del dormitorio, era formato da
+                           una piramide di vasi, tolti di sotto ai letti, durante le vacanze.
+                           </p>
+                        <p>
+                           <span lang="fr">Un malin petit rayon de soleil avait choisi le ventre d'un de ces vases pour y fair
+                              des siennes, s'y mirer, coqueter, danser, le mutin, et il s'en donnait à cœur joie!</span>
+                           </p>
+                        <p>
+                           Che belle distrazioni durante le vacanze! Le verdi praterie dei dintorni, il quotidiano
+                           arrivo della diligenza, il desinare dei contadini.
+                           </p>
+                        <p>
+                           Quanto sarebbe contento il piccolo <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Vingtras</span> di vivere là, in mezzo alla campagna, da lavoratore, invece di esser condannato a
+                           divenir un <em lang="fr">Monsieur</em>!
+                           </p>
+                        <p>
+                           Sfido <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0">io</span>! sono così felici i contadini, in confronto al signor <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">professore Vingtras</span>!
+                           </p>
+                        <p>
+                           <span lang="fr">Ils n'ont pas besoin de porter des gilets boutonnés jusqu'en haut, pour cacher une
+                              chemise de trois jours. Ils ont au derrière de leur culotte une pièce qui a l'air
+                              d'un emplâtre, mais c'est la couleur de la terre et des feuilles. <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">Mon père</span> ménage avec des frissonnements qui font mal, un pantalon de casimir noir, qui a avalé
+                              dejà dix éscheveaux de fil, tué vingt aiguilles, mais qui reste grêlé, fragile et
+                              mou.</span>
+                           </p>
+                        <p>
+                           Dopo aver dato un'idea delle prime cinquanta pagine del <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">Vingtras</span>, magari lo spazio mi permettesse d'accompagnare il lettore, attraverso le altre trecento!
+                           </p>
+                        <p>
+                           Per il rilievo da stereoscopio di tutti gli incidenti, <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">il capitolo del viaggio ad <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#orleans" tabindex="0">Orléans</span> (<span class="scelta-editoriale"><span class="testo-abbr">N.</span><span class="testo-espansione">Numero</span></span> 18)</span> e <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">quello del breve soggiorno di Madama Vingtras a <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Parigi</span> (<span class="scelta-editoriale"><span class="testo-abbr">N.</span><span class="testo-espansione">Numero</span></span> 23)</span> meritano d'essere paragonati alla celebre descrizione delle nozze di Gervaise nell'<span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0"><em>Assommoir</em></span>; ma <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> supera <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#emileZola" tabindex="0">Zola</span> nell'effetto comico, pur conservandosi parimenti <span class="term-verbum-vero_verita">fedele alla realtà</span>. E gli schizzi sulle serve, che espiano le loro colpe <span class="scelta-editoriale"><span class="testo-orig">colla</span><span class="testo-regol">con la</span></span> spilorceria della <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">signora Vingtras</span>? E la scena alla <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#charlesPaulDeKock" tabindex="0"><span class="scelta-editoriale"><span class="testo-abbr">P.</span><span class="testo-espansione">Paul</span></span> De-Kock</span>, quando <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">il giovane protagonista</span> fa il suo primo ingresso nel mondo, rendendo sè stesso ridicolo e danneggiando la
+                           carriera del <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">padre</span>? E le feste di gala, presso il professore David, di <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#nantes" tabindex="0">Nantes</span>, <span class="scelta-editoriale"><span class="testo-orig">colla</span><span class="testo-regol">con la</span></span> macchietta della <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">mamma di Jacques</span>, degna del <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#palaisRoyal" tabindex="0">Palais Royal</span>? <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">Il lugubre capitolo della povera Louisette</span> non è meno straziante di <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0">quello su Lalia</span> nell'<span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#assommoir" tabindex="0"><em>Assommoir</em></span>. A ragione, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span> schernisce il feticismo Greco-Latino, che tuttora domina nelle scuole, ad esclusivo
+                           beneficio delle mummie archeologiche e con grave danno della gioventù studiosa. È
+                           divertente l'episodio di Madama Devino, una provocante brunotta, che assume verso
+                           l'ingenuo <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques</span> la parte di Madama Putifarre, <span class="scelta-editoriale"><span class="testo-orig">collo</span><span class="testo-regol">con lo</span></span> stesso risultato negativo. Alla fisiologia della vita da collegio in provincia fa
+                           degno riscontro quella della vita da studente, a <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#PAR" tabindex="0">Parigi</span>, nella pensione Degnagna; agli episodi campestri, succedono quelli delle prime relazioni
+                           di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques</span> <span class="scelta-editoriale"><span class="testo-orig">coi</span><span class="testo-regol">con i</span></span> buontemponi del <span class="ent-luogo" data-categoria-entita="luogo" data-ref="coverlessListPlace.xml#quartierelatino" tabindex="0">Quartiere latino</span> e <span class="scelta-editoriale"><span class="testo-orig">cogli</span><span class="testo-regol">con gli</span></span> operai repubblicani.
+                           </p>
+                        <p>
+                           Sembra di leggere un brano della <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#comedieHumaine" tabindex="0"><em>Comédie humaine</em></span>, non già con intendimenti monarchico-costituzionali, ma con aspirazioni rivoluzionarie.
+                           Ritornato, per forza, sotto il tetto paterno, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques</span> s'ostina nel voler divenire un buon operaio, anzichè un meschino maestro di rettorica,
+                           ed il buon <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">papà</span> lo tratta in tal guisa, da ridurlo alla disperazione. Sono queste le <span class="scelta-editoriale"><span class="testo-orig">pagini</span><span class="testo-regol">pagine</span></span> più tristi di tutto quanto <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">il volume</span> di <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#julesValles" tabindex="0">Vallès</span>; l'abuso dell'autorità paterna non venne mai trattato con pari efficacia.
+                           </p>
+                        <p>
+                           Potrebbe il <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0"><em>Vingtras</em></span> terminare in modo tragico, se <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">il figlio</span> non dimenticasse i suoi giusti risentimenti contro il <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#padreJacquesVingtras" tabindex="0">padre</span>, per vendicarlo dell'offesa recatagli dai parenti di un allievo. Giovanetto ancora
+                           si batte in duello <span class="scelta-editoriale"><span class="testo-orig">pell'uomo</span><span class="testo-regol">per l'uomo</span></span> che tanto lo ha reso infelice. Ferito, viene trasportato a casa, grondante sangue
+                           sui calzoni. E la <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#madreJacquesVingtras" tabindex="0">mamma</span>, assai più avara che tenera, persino in quel momento, altro non sa dargli, se non
+                           un consiglio di economia domestica: <span lang="fr">« Une autre fois, <span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">Jacques</span>, mets au moins, ton vieux pantalon. »</span>
+                           </p>
+                        <p>
+                           Se <span class="ent-opera" data-categoria-entita="opera" data-ref="coverlessListWork.xml#jacquesvingtras" tabindex="0">questo</span> non è un <span class="term-verbum-vero_verita">capolavoro di verità</span> e di arte, bisogna eliminare tale qualificativo dal vocabolario. Un solo difetto
+                           saprei trovarvi, la sovrabbondanza degli episodi, uno per uno verissimi e svolti stupendamente, ma troppo numerosi per l'esistenza
+                           d'<span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" tabindex="0">un giovanetto di sedici anni</span>.
+                           </p>
+                     </div>
+                     <div>
+                        <p class="chiusura"><span class="ent-persona" data-categoria-entita="persona" data-ref="coverlessListPerson.xml#feliceCameroni" tabindex="0"><em>Pessimista</em></span>.</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+      </main>
+      <footer>
+         <p>Pagina realizzata da Federico Oneta (matricola 671761) seguendo le specifiche del
+            modello COVerLeSS e lo standard XML-TEI P5.</p>
+      </footer>
+      <div hidden id="lista-entita-persona"><span data-tei="listPerson" data-id="ListPerson" data-tipo=""><span data-tei="person" data-id="nimpha" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="addName" data-id="" data-tipo="pseudonym">Nimpha</span>
+                  						</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Pseudonimo utilizzato dal redattore che ha firmato l'ampia e appassionata recensione
+                     de L'Assommoir di Zola nella rubrica bibliografica della rivista La Farfalla.</span></span></span><span data-tei="person" data-id="emileZola" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Emile</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Zola</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1840</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1902</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">
+                     								Scrittore francese (Parigi 1840 - ivi 1902). Affermatosi dapprima come critico
+                     d'arte, difese l'impressionismo. Teorico del naturalismo, ne offrì un modello esemplare
+                     nella sua opera narrativa: da Teresa Raquin (1868) al ciclo Les Rougon-Macquart, histoire
+                     naturelle et sociale d'une famille sous le Second Empire (1871-93), che comprende
+                     L'assommoir (1877) e Germinal (1885)
+                     							</span>
+                  						</span></span><span data-tei="person" data-id="feliceCameroni" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Felice</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Cameroni</span>
+                  							<span data-tei="addName" data-id="" data-tipo="pseudonym">Pessimista</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1844</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Milano</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1913</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Milano</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">
+                     								Giornalista e critico letterario italiano, noto per le sue recensioni e articoli
+                     pubblicati in varie riviste dell'epoca con lo pseudonimo "Pessimista".
+                     							</span>
+                  						</span></span><span data-tei="person" data-id="julesValles" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Jules</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Vallès</span>
+                  							<span data-tei="addName" data-id="" data-tipo="pseudonym">Jean La Rue</span>
+                  						</span><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="forename" data-id="" data-tipo="">Giulio</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Vallès</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1832</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1885</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">
+                     								Scrittore e giornalista francese. Attivo nella politica e nel giornalismo,
+                     fu autore di numerosi articoli e romanzi (utilizzando a volte lo pseudonimo Jean La
+                     Rue), tra cui I refrattari e Jacques Vingtras.
+                     							</span>
+                  						</span></span><span data-tei="person" data-id="pierreJosephProudhon" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Pierre</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Joseph</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Proudhon</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1809</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1865</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">
+                     								Uomo politico, pensatore ed economista. Eletto nel 1848 all'Assemblea nazionale
+                     fu tenace oppositore di Napoleone III, fu incarcerato (1849-52) e in seguito esiliato.
+                     Fu un critico del sistema capitalistico, teorizzò la diffusione della proprietà privata
+                     tra tutti i lavoratori, in una società composta da una pluralità di associazioni autonome.
+                     							</span>
+                  						</span></span><span data-tei="person" data-id="victorMarieHugo" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Victor</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Hugo</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1802</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1885</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">
+                     								Scrittore, poeta, drammaturgo e politico francese, figura di riferimento del
+                     Romanticismo. Tra le sue opere più celebri figurano i romanzi "Notre-Dame de Paris"
+                     (1831) e "Les Misérables" (1862), la raccolta poetica di protesta "Les Châtiments"
+                     (1853).
+                     							</span>
+                  						</span></span><span data-tei="personGrp" data-id="refrattari" data-tipo=""><span data-tei="note" data-id="" data-tipo="">Gruppo degli scontenti, bohémiens ed emarginati descritti da Jules Vallès</span></span><span data-tei="person" data-id="henriMurger" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Henri</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Mürger</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1822</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1861</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Scrittore francese, fu segretario del conte Tolstoj all'ambasciata di Russia a Parigi,
+                     volle seguire nella vita le sue tendenze d'artista libero e scapigliato, contando
+                     unicamente sul proprio lavoro di scrittore, e conobbe un'esistenza di privazioni e
+                     di stenti, ch'egli rese celebre col nome di "vie de Bohème"..</span>
+                  						</span></span><span data-tei="person" data-id="fontanCrusoe" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="forename" data-id="" data-tipo="">Fontan</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Crusoé</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</span></span></span><span data-tei="person" data-id="poupelin" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="surname" data-id="" data-tipo="">Poupelin</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</span></span></span><span data-tei="person" data-id="carloLuigiNapoleoneBonaparte" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Carlo</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Luigi</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Napoleone</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Bonaparte</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">Napoleone III</span>
+                  						</span><span data-tei="persName" data-id="" data-tipo="real"> 
+                  							<span data-tei="forename" data-id="" data-tipo="">Luigi</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Buonaparte</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1808</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1873</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Presidente della Repubblica francese (1848) e poi imperatore dei francesi (1852-1870)
+                     durante il Secondo Impero.</span>
+                  						</span></span><span data-tei="person" data-id="charlesAugusteLouisJosephDeMorny" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Charles</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Auguste</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Louis</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Joseph</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">de Morny</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1811</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1865</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo=""> 
+                  							<span data-tei="p" data-id="" data-tipo="">Uomo politico francese, fratellastro di Napoleone III e figura di primo piano del
+                     Secondo Impero.</span>
+                  						</span></span><span data-tei="person" data-id="jeanGilbertVictorFialin" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Jean</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Gilbert</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Victor</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Fialin</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">duca di Persigny</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1808</span></span><span data-tei="death" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1872</span></span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Uomo politico francese, ministro dell'Interno sotto Napoleone III.</span>
+                  						</span></span><span data-tei="person" data-id="chaque" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">Chaque</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</span></span></span><span data-tei="person" data-id="jeanBaptisteGustavePlanche" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Jean</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Baptiste</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Gustave</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Planche</span>
+                  						</span><span data-tei="persName" data-id="" data-tipo="real"> 
+                  							<span data-tei="forename" data-id="" data-tipo="">Gustavo</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Planche</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1808</span></span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1857</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Planche è stato un critico letterario francese del XIX secolo, noto per le sue collaborazioni
+                     con la Revue des Deux Mondes.</span>
+                  						</span></span><span data-tei="person" data-id="cussot" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="surname" data-id="" data-tipo="">Cussot</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</span></span></span><span data-tei="person" data-id="leclerc" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="surname" data-id="" data-tipo="">Leclerc</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta;
+                     morto suicida nel cimitero del Père-Lachaise.</span></span></span><span data-tei="person" data-id="gerardDeNerval" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Gérard</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">De Nerval</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1808</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1855</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Poeta e scrittore romantico francese dall'animo visionario e tormentato, celebre per
+                     le sue opere oniriche e simboliche che hanno anticipato il decadentismo e il surrealismo.</span>
+                  						</span></span><span data-tei="person" data-id="danielDefoe" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Daniel</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Defoe</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1660</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Londra</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1731</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Londra</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Poliedrico scrittore, giornalista e agente segreto britannico, considerato il padre
+                     del romanzo borghese moderno per la sua capacità di rappresentare con straordinario
+                     realismo e spirito capitalistico l'esperienza individuale.</span>
+                  						</span></span><span data-tei="person" data-id="honoreDeBalzac" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Honoré</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">de Balzac</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1799</span></span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1850</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Honoré de Balzac è stato uno dei più grandi e prolifici romanzieri francesi del XIX
+                     secolo, celebre per il suo acceso realismo e per *La Comédie humaine*, opera monumentale
+                     concepita per ritrarre l'intera società del suo tempo.</span>
+                  						</span></span><span data-tei="person" data-id="jeanBart" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Jean</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Bart</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1650</span></span><span data-tei="death" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1702</span></span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Celebre ammiraglio e corsaro francese al servizio di Luigi XIV.</span>
+                  						</span></span><span data-tei="person" data-id="georgeGordonByron" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">George</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Gordon</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Byron</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1788</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Londra</span>
+                  						</span><span data-tei="death" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1824</span></span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Celebre poeta britannico e figura simbolo del Romanticismo, noto per le sue opere
+                     ribelli e per la sua vita avventurosa conclusasi lottando per l'indipendenza greca.</span>
+                  						</span></span><span data-tei="person" data-id="alfredDeMusset" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Alfred</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">de Musset</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1810</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1857</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Poeta, drammaturgo e narratore romantico francese, celebre per la sua lirica passionale,
+                     le sue commedie raffinate e la tormentata relazione con George Sand.</span>
+                  						</span></span><span data-tei="person" data-id="walterScott" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Walter</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Scott</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1771</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Edimburgo</span>
+                  						</span><span data-tei="death" data-id="" data-tipo=""><span data-tei="date" data-id="" data-tipo="">1832</span></span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Celebre poeta e romanziere scozzese, considerato il padre del moderno romanzo storico
+                     grazie a capolavori come 'Ivanhoe' e 'Waverley'.</span>
+                  						</span></span><span data-tei="person" data-id="alexandreDumasFiglio" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Alexandre</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Dumas</span>
+                  							<span data-tei="addName" data-id="" data-tipo="epithet">figlio</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1824</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1895</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Scrittore e drammaturgo francese, noto soprattutto per il romanzo 'La signora delle
+                     camelie' da cui è tratta 'La traviata' di Giuseppe Verdi.</span>
+                  						</span></span><span data-tei="person" data-id="eugeneSue" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Eugène</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Sue</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1804</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1857</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Romanziere francese, autore di romanzi d'appendice a sfondo sociale e umanitario,
+                     tra cui 'Les misères des enfants trouvés' e 'Les Mystères de Paris'; fu anche deputato
+                     socialista ed esule in Savoia.</span>
+                  						</span></span><span data-tei="person" data-id="alphonseDaudet" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Alphonse</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Daudet</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1840</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1897</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Romanziere e drammaturgo francese. Tra le sue opere narrative figurano <span data-tei="title" data-id="" data-tipo="">Le Petit Chose</span> e <span data-tei="title" data-id="" data-tipo="">Le Nabab</span>.</span>
+                  						</span></span><span data-tei="person" data-id="antoineGustaveDroz" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Antoine</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Gustave</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Droz</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1832</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1895</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Pittore e scrittore francese, noto per le sue cronache della vita familiare e per
+                     il volume <span data-tei="title" data-id="" data-tipo="">Monsieur, Madame et Bébé</span>.</span>
+                  						</span></span><span data-tei="personGrp" data-id="fratelliDeGoncourt" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							Fratelli de Goncourt
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Gruppo composto dai fratelli e scrittori francesi Edmond Huot de Goncourt e Jules
+                     Huot de Goncourt.</span>
+                  						</span></span><span data-tei="person" data-id="jamesCook" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">James</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Cook</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1728</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Regno Unito</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1779</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Stati Uniti</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Esploratore e navigatore britannico della Royal Navy, compì tre spedizioni nel Pacifico
+                     e cartografò vaste aree dell'oceano; morì durante il suo terzo viaggio alle Hawaii.</span>
+                  						</span></span><span data-tei="person" data-id="eugeneLabiche" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Eugène</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Labiche</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1815</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1888</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Commediografo francese e membro dell'Académie française. Nelle sue opere, elevò il
+                     vaudeville a commedia di costume.</span>
+                  						</span></span><span data-tei="person" data-id="henriMeilhac" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Henri</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Meilhac</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1831</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1897</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Autore drammatico francese, noto per i suoi libretti e le commedie; fu eletto all'Académie
+                     française nel 1888.</span>
+                  						</span></span><span data-tei="person" data-id="charlesPaulDeKock" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Charles</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Paul</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">de Kock</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1793</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Francia</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1871</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Romanziere francese, divenuto popolare per i romanzi umoristici che descrivono la
+                     vita e i costumi della piccola borghesia parigina.</span>
+                  						</span></span><span data-tei="person" data-id="jorisKarlHuysmans" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Joris</span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Karl</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Huysmans</span>							
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="birth" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1848</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="death" data-id="" data-tipo="">
+                  							<span data-tei="date" data-id="" data-tipo="">1907</span>
+                  							<span data-tei="placeName" data-id="" data-tipo="">Parigi</span>
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Scrittore e critico d'arte francese, inizialmente vicino al naturalismo di Zola e
+                     in seguito legato alla letteratura decadente.</span>
+                  						</span></span><span data-tei="personGrp" data-id="vastRicouard" data-tipo=""><span data-tei="persName" data-id="" data-tipo="real">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							Vast-Ricouard
+                  						</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Pseudonimo collettivo degli autori francesi Raoul Vast (1850-1889) e Gustave Ricouard
+                     (1852-1887), usato per la pubblicazione di opere narrative e teatrali.</span>
+                  						</span></span><span data-tei="person" data-id="jacquesVingtrasPersonaggio" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">
+                  							<span data-tei="ref" data-id="" data-tipo=""></span>
+                  							<span data-tei="forename" data-id="" data-tipo="">Jacques</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Vingtras</span>
+                  						</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Protagonista e narratore del romanzo di Jules Vallès, alter ego dell'autore ma distinto
+                     dall'opera omonima.</span></span></span><span data-tei="person" data-id="madreJacquesVingtras" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">
+                  							<span data-tei="addName" data-id="" data-tipo="role">Madre di Jacques Vingtras</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">Madama Vingtras</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">Signora Vingtras</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">F</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Madre di Jacques Vingtras e personaggio del romanzo <span data-tei="title" data-id="" data-tipo="">Jacques Vingtras</span>; nel racconto è chiamata anche Madama o Signora Vingtras.</span>
+                  						</span></span><span data-tei="person" data-id="padreJacquesVingtras" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">
+                  							<span data-tei="addName" data-id="" data-tipo="role">Padre di Jacques Vingtras</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">Professore Vingtras</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">Papà</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Padre di Jacques Vingtras e professore nel collegio frequentato dal figlio; è un personaggio
+                     del romanzo <span data-tei="title" data-id="" data-tipo="">Jacques Vingtras</span>.</span>
+                  						</span></span><span data-tei="personGrp" data-id="genitoriJacquesVingtras" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">Madre di Jacques Vingtras</span><span data-tei="persName" data-id="" data-tipo="fictional">Padre di Jacques Vingtras</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">I genitori di Jacques Vingtras, personaggi del romanzo <span data-tei="title" data-id="" data-tipo="">Jacques Vingtras</span>: la madre, chiamata Madama o Signora Vingtras, e il padre, professore nel collegio.</span>
+                  						</span></span><span data-tei="person" data-id="poloniaVingtras" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">Polonia</span><span data-tei="sex" data-id="" data-tipo="">F</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Cugina di Jacques nel romanzo <span data-tei="title" data-id="" data-tipo="">Jacques Vingtras</span>.</span>
+                  						</span></span><span data-tei="personGrp" data-id="bebesDroz" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">I bébés</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Gruppo di personaggi del volume <span data-tei="title" data-id="" data-tipo="">Monsieur, Madame et Bébé</span> di Gustave Droz, richiamati nella recensione come i bébés di Droz.</span>
+                  						</span></span><span data-tei="person" data-id="soeurPhilomenePersonaggio" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">Sœur Philomène</span><span data-tei="sex" data-id="" data-tipo="">F</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Personaggio eponimo del romanzo <span data-tei="title" data-id="" data-tipo="">Sœur Philomène</span> dei fratelli Goncourt.</span>
+                  						</span></span><span data-tei="person" data-id="petitChosePersonaggio" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">
+                  							<span data-tei="forename" data-id="" data-tipo="">Daniel</span>
+                  							<span data-tei="surname" data-id="" data-tipo="">Eyssette</span>
+                  							<span data-tei="addName" data-id="" data-tipo="alias">Petit-Chose</span>
+                  						</span><span data-tei="sex" data-id="" data-tipo="">M</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Protagonista del romanzo <span data-tei="title" data-id="" data-tipo="">Le Petit Chose</span> di Alphonse Daudet.</span>
+                  						</span></span><span data-tei="personGrp" data-id="sorelleJoyeuse" data-tipo=""><span data-tei="persName" data-id="" data-tipo="fictional">Le sorelle Joyeuse</span><span data-tei="note" data-id="" data-tipo="">
+                  							<span data-tei="p" data-id="" data-tipo="">Gruppo delle quattro sorelle Aline, Élise, Henriette e Yaia (detta Zaza), personaggi
+                     del romanzo <span data-tei="title" data-id="" data-tipo="">Le Nabab</span> di Alphonse Daudet.</span>
+                  						</span></span></span></div>
+      <div hidden id="lista-entita-luogo"><span data-tei="listPlace" data-id="ListPlace" data-tipo=""><span data-tei="place" data-id="RM" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Roma</span><span data-tei="country" data-id="" data-tipo="">Italia</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Capitale della Repubblica Italiana, capoluogo della regione Lazio e dell'omonima città
+                     metropolitana.</span></span></span><span data-tei="place" data-id="CT" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Catania</span><span data-tei="country" data-id="" data-tipo="">Italia</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Città capoluogo dell'omonima città metropolitana in Sicilia. Sorge ai piedi del versante
+                     meridionale dell'Etna.</span></span></span><span data-tei="place" data-id="CA" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Cagliari</span><span data-tei="country" data-id="" data-tipo="">Italia</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Comune della Sardegna meridionale, città metropolitana e capoluogo di regione; sede
+                     del governo regionale sardo.</span></span></span><span data-tei="place" data-id="PAR" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="country" data-id="" data-tipo="">Francia</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Capitale della Francia, situata nella regione dell'Île-de-France.</span></span></span><span data-tei="place" data-id="MI" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Milano</span><span data-tei="country" data-id="" data-tipo="">Italia</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Comune della Lombardia, città metropolitana e capoluogo di regione; centro economico
+                     e culturale di rilievo.</span></span></span><span data-tei="place" data-id="FR" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Francia</span></span><span data-tei="place" data-id="BRU" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Bruxelles</span><span data-tei="country" data-id="" data-tipo="">Belgio</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Capitale del Belgio e sede della Commissione della Comunità economica europea.</span></span></span><span data-tei="place" data-id="US" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Stati uniti d'america</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Stato situato nel continente americano meta dell'emigrazione italiana; nel testo indicata
+                     con la generalizzazione "America".</span></span></span><span data-tei="place" data-id="GR" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Grecia</span></span><span data-tei="place" data-id="puducherry" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Puducherry </span><span data-tei="country" data-id="" data-tipo="">India</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Città dell'India, all'epoca possedimento coloniale francese e nomianta Pondichéry.</span></span></span><span data-tei="place" data-id="Parnaso" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="natural">
+                  <span data-tei="geogName" data-id="" data-tipo=""><span data-tei="geogFeat" data-id="" data-tipo="">Monte</span> Parnaso</span>
+                  </span><span data-tei="country" data-id="" data-tipo="">Grecia</span></span><span data-tei="place" data-id="pereLachaise" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Cimitero del Père-Lachaise</span><span data-tei="location" data-id="" data-tipo=""><span data-tei="placeName" data-id="" data-tipo="">Parigi</span></span><span data-tei="country" data-id="" data-tipo="">Francia</span><span data-tei="note" data-id="" data-tipo="">
+                  <span data-tei="p" data-id="" data-tipo="">Il cimitero di Père-Lachaise è il più grande e celebre cimitero intra muros di Parigi,
+                     famoso per la sua architettura a giardino e per le sepolture di numerosi personaggi
+                     illustri.</span>
+                  </span></span><span data-tei="place" data-id="LON" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Londra</span><span data-tei="country" data-id="" data-tipo="">Regno Unito</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Capitale del Regno Unito e importante centro culturale, economico e politico.</span></span></span><span data-tei="place" data-id="edimburgo" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Edimburgo</span><span data-tei="country" data-id="" data-tipo="">Regno Unito</span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Capitale della Scozia e importante centro culturale e politico.</span></span></span><span data-tei="place" data-id="IT" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Italia</span></span><span data-tei="place" data-id="orleans" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Orléans</span><span data-tei="country" data-id="" data-tipo="">Francia</span><span data-tei="note" data-id="" data-tipo="">
+                  <span data-tei="p" data-id="" data-tipo="">Orléans è una storica città della Francia centrale adagiata sulla Loira, celebre per
+                     il suo ruolo nella guerra dei Cent'anni e per la liberazione guidata da Giovanna d'Arco.</span>
+                  </span></span><span data-tei="place" data-id="nantes" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Nantes</span><span data-tei="country" data-id="" data-tipo="">Francia</span><span data-tei="note" data-id="" data-tipo="">
+                  <span data-tei="p" data-id="" data-tipo="">Sstorica città portuale della Francia occidentale sulla Loira, ex capitale del Ducato
+                     di Bretagna e celebre per l'Editto del 1598 sulla libertà di culto.</span>
+                  </span></span><span data-tei="place" data-id="quartierelatino" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Quartiere latino</span><span data-tei="location" data-id="" data-tipo=""><span data-tei="placeName" data-id="" data-tipo="">Parigi</span></span><span data-tei="country" data-id="" data-tipo="">Francia</span><span data-tei="note" data-id="" data-tipo="">
+                  <span data-tei="p" data-id="" data-tipo="">Il Quartiere latino è uno storico settore di Parigi sulla riva sinistra della Senna,
+                     celebre centro universitario e culturale animato fin dal Medioevo da studenti e intellettuali.</span>
+                  </span></span><span data-tei="place" data-id="palaisRoyal" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Palais Royal</span><span data-tei="location" data-id="" data-tipo=""><span data-tei="placeName" data-id="" data-tipo="">Parigi</span></span><span data-tei="country" data-id="" data-tipo="">Francia</span><span data-tei="note" data-id="" data-tipo="">
+                  <span data-tei="p" data-id="" data-tipo="">Storico complesso monumentale di Parigi, noto per i suoi giardini e per la sua importanza
+                     culturale e politica.</span>
+                  </span></span><span data-tei="place" data-id="GB" data-tipo="real"><span data-tei="placeName" data-id="" data-tipo="">Regno Unito</span></span></span></div>
+      <div hidden id="lista-entita-organizzazione"><span data-tei="listOrg" data-id="listorg" data-tipo=""><span data-tei="org" data-id="CNR" data-tipo="institution"><span data-tei="orgName" data-id="" data-tipo="">Consiglio Nazionale delle Ricerche</span><span data-tei="placeName" data-id="" data-tipo="">Roma</span><span data-tei="desc" data-id="" data-tipo="">Consiglio Nazionale delle Ricerche. Ente nazionale di ricerca con competenza scientifica
+                  generale, istituito nel 1923.</span></span><span data-tei="org" data-id="UniCT" data-tipo="university"><span data-tei="orgName" data-id="" data-tipo="">Università degli Studi di Catania</span><span data-tei="placeName" data-id="" data-tipo="">Catania</span><span data-tei="desc" data-id="" data-tipo="">Ateneo italiano co-promotore del progetto COVerLeSS e polo fondamentale per gli studi
+                  sul Verismo.</span></span><span data-tei="org" data-id="ISTC" data-tipo="institution"><span data-tei="orgName" data-id="" data-tipo="">Istituto di Scienze e Tecnologie della Cognizione</span><span data-tei="placeName" data-id="" data-tipo="">Roma</span><span data-tei="desc" data-id="" data-tipo="">Istituto del CNR specializzato in scienze cognitive, linguistica computazionale e
+                  humanities digitali.</span></span><span data-tei="org" data-id="timon" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">Tipografia Timon</span><span data-tei="placeName" data-id="" data-tipo="">Cagliari</span><span data-tei="desc" data-id="" data-tipo="">Storica tipografia sarda presso la quale veniva stampata la rivista "La Farfalla".</span></span><span data-tei="org" data-id="charpentier" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">Charpentier &amp; Comp. editori</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">(Gervais Charpentier): Editore (Parigi 1805 - ivi 1871). Fondò nel 1838 la "Bibliothèque
+                  Charpentier", che diffuse a basso prezzo i capolavori.</span></span><span data-tei="org" data-id="bignami" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">Carlo Bignami e Compagnia</span><span data-tei="placeName" data-id="" data-tipo="">Milano</span><span data-tei="desc" data-id="" data-tipo="">Casa editrice italiana attiva nel XIX secolo a Milano.</span></span><span data-tei="org" data-id="henriSamuel" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">Henri Samuel et Cie</span><span data-tei="placeName" data-id="" data-tipo="">Bruxelles</span><span data-tei="desc" data-id="" data-tipo="">Stamperia e casa editrice belga particolarmente attiva nella pubblicazione di periodici
+                  e opere di intellettuali ed esuli francesi durante il Secondo Impero</span></span><span data-tei="org" data-id="hetzel" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">J. Hetzel</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">Casa editrice parigina fondata nel 1837 e diretta da Pierre-Jules Hetzel.</span></span><span data-tei="org" data-id="bourdilliat" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">A. Bourdilliat</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">Editore attivo a Parigi.</span></span><span data-tei="org" data-id="lacroix" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">A. Lacroix</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">Editore parigino.</span></span><span data-tei="org" data-id="furne" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">Furne</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">Editore parigino che partecipò con Dubochet, Hetzel e Charpentier alla pubblicazione
+                  della prima edizione collettiva della Comédie humaine di Balzac.</span></span><span data-tei="org" data-id="dubochet" data-tipo="publisher"><span data-tei="orgName" data-id="" data-tipo="">Dubochet</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">Editore parigino  che partecipò con Furne, Hetzel e Charpentier  alla pubblicazione
+                  della prima edizione collettiva della Comédie humaine di Balzac.</span></span><span data-tei="org" data-id="sorbona" data-tipo="university"><span data-tei="orgName" data-id="" data-tipo="">Sorbona</span><span data-tei="placeName" data-id="" data-tipo="">Parigi</span><span data-tei="desc" data-id="" data-tipo="">Fondata nel 1257 dal teologo Robert de Sorbon come collegio di teologia, la Sorbona
+                  è una storica sede universitaria di Parigi oggi articolata in più atenei.</span></span></span></div>
+      <div hidden id="lista-entita-opera"><span data-tei="listBibl" data-id="bibliografiaPrimaria" data-tipo=""><span data-tei="biblStruct" data-id="assommoir" data-tipo=""><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="">L'Assommoir</span><span data-tei="author" data-id="" data-tipo="">Émile Zola</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1877</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Romanzo (1877) dello scrittore francese É. Zola. Settimo del ciclo dei Rougon-Macquart,
+                     vi si narra la vita e la fine misera della lavandaia Gervaise e del marito Coupeau.</span>
+                  					</span></span><span data-tei="biblStruct" data-id="lacuree" data-tipo=""><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="">La Curée</span><span data-tei="author" data-id="" data-tipo="">Émile Zola</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1871</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Secondo romanzo del ciclo dei Rougon-Macquart, focalizzato sulla speculazione edilizia
+                     parigina sotto il Secondo Impero e sulla corruzione della borghesia arricchita.</span>
+                  					</span></span><span data-tei="biblStruct" data-id="ventredeparis" data-tipo=""><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="">Ventre de Paris</span><span data-tei="author" data-id="" data-tipo="">Émile Zola</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1873</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Terzo romanzo del ciclo dei Rougon-Macquart, celebre per le sue vivide descrizioni
+                     delle Halles (i grandi mercati coperti di Parigi) e per l'indagine dello scontro tra
+                     classi abbienti ("i grassi") e classi povere ("i magri").</span>
+                  					</span></span><span data-tei="biblStruct" data-id="rougonmacquart" data-tipo=""><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="">Les Rougon-Macquart</span><span data-tei="author" data-id="" data-tipo="">Émile Zola</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1871-1893</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Ciclo di 20 romanzi (1871-93) dello scrittore fr. É. Zola, nei quali l'autore ha inteso
+                     scrivere la storia naturale e sociale di una famiglia sotto il Secondo Impero.</span></span></span><span data-tei="biblStruct" data-id="refrattari" data-tipo="raccoltaDiArticoli"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="author" data-id="" data-tipo="">Giulio Vallès</span><span data-tei="title" data-id="" data-tipo="main">I Refrattari</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="publisher" data-id="" data-tipo="">C. Bignami e Comp.</span><span data-tei="pubPlace" data-id="" data-tipo="">Milano</span><span data-tei="date" data-id="" data-tipo="">1879</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Seconda edizione italiana del volume contenente diversi articoli scritti da Giulio
+                     Vallès in vari periodi e raccolti nel 1865. Felice Cameroni (con lo pseudonimo “Il
+                     Pessimista”) ne iniziò la traduzione pubblicando questi articoli tra il 1871 e il
+                     1872.</span>
+                  					</span></span><span data-tei="biblStruct" data-id="jacquesvingtras" data-tipo=""><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Jacques Vingtras</span><span data-tei="title" data-id="" data-tipo="uniform">L'enfant</span><span data-tei="author" data-id="" data-tipo="">Jean La Rue</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1879</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Primo volume della trilogia autobiografica di Jules Vallès – a cui faranno seguito
+                     Le bachelier (1881) e l'opera postuma L'insurgé (1886) –, L'enfant fu edito per la
+                     prima volta nel 1879 sotto lo pseudonimo di Jean La Rue. Il testo apparve originariamente
+                     con il titolo Jacques Vingtras (denominazione oggi impiegata per designare l'intero
+                     ciclo), per poi affermarsi definitivamente con l'odierna intitolazione.</span>
+                  					</span></span></span><span data-tei="listBibl" data-id="bibliografiaSecondaria" data-tipo=""><span data-tei="biblStruct" data-id="chatiments" data-tipo="saggio"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Les Châtiments</span><span data-tei="title" data-id="" data-tipo="alternative">I castighi</span><span data-tei="author" data-id="" data-tipo="">Victor Hugo</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Bruxelles</span><span data-tei="publisher" data-id="" data-tipo="">Henri Samuel et Cie</span><span data-tei="date" data-id="" data-tipo="">1853</span></span></span></span><span data-tei="biblStruct" data-id="scenesVieBoheme" data-tipo="saggio"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Scènes de la vie de bohème</span><span data-tei="title" data-id="" data-tipo="alternative">Bohéme</span><span data-tei="author" data-id="" data-tipo="">Henri Murger</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="date" data-id="" data-tipo="">1851</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Romanzo dello scrittore francese Henri Murger, pubblicato per la prima volta in Francia
+                     nel 1851. Il romanzo è stato tradotto anche con il titolo Scene di vita della Bohème.
+                     Tratta della vita degli artisti poveri parigini.</span>
+                  					</span></span><span data-tei="biblStruct" data-id="boheme" data-tipo="fictional"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="">Bohème</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="date" data-id="" data-tipo="">unknown</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Giornale diretto, redatto e gestito da Fontan-Crusoé secondo il ritratto di Vallès.</span></span></span><span data-tei="biblStruct" data-id="revueDeuxMondes" data-tipo="rivista"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="">Revue des deux Mondes</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="date" data-id="" data-tipo="">dal 1829</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Rivista letteraria e politica francese, la più antica europea ancora in attività,
+                     fondata a Parigi il 1º agosto 1829.</span>
+                  					</span></span><span data-tei="biblStruct" data-id="robinsonCrusoe" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">La vita e le strane sorprendenti avventure di Robinson Crusoe</span><span data-tei="title" data-id="" data-tipo="alternative">Robinson Crusoe</span><span data-tei="author" data-id="" data-tipo="">Daniel Defoe</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Londra</span><span data-tei="date" data-id="" data-tipo="">1719</span></span></span><span data-tei="note" data-id="" data-tipo="">
+                  						<span data-tei="p" data-id="" data-tipo="">Scritto nel 1719 da Daniel Defoe, *Robinson Crusoe* è il capolavoro della letteratura
+                     d'avventura che narra la storia del naufrago più famoso di sempre, capace di sopravvivere
+                     per oltre ventotto anni su un'isola deserta grazie alla propria ingegnosità.</span>
+                  					</span></span><span data-tei="biblStruct" data-id="martinTrovatello" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Martin, l'enfant trouvé</span><span data-tei="title" data-id="" data-tipo="alternative">Martino il trovatello</span><span data-tei="author" data-id="" data-tipo="">Eugène Sue</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="date" data-id="" data-tipo="">1846-1847</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Romanzo pubblicato a puntate nel 1846-1847 e successivamente in dodici volumi.</span></span></span><span data-tei="biblStruct" data-id="petitChose" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Le Petit Chose</span><span data-tei="author" data-id="" data-tipo="">Alphonse Daudet</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">J. Hetzel</span><span data-tei="date" data-id="" data-tipo="">1868</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Romanzo di Alphonse Daudet.</span></span></span><span data-tei="biblStruct" data-id="soeurPhilomene" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Sœur Philomène</span><span data-tei="author" data-id="" data-tipo="">Edmond e Jules de Goncourt</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">A. Bourdilliat</span><span data-tei="date" data-id="" data-tipo="">1861</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Romanzo dei fratelli Goncourt, pubblicato a Parigi da A. Bourdilliat nel 1861.</span></span></span><span data-tei="biblStruct" data-id="pageAmour" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Une page d'amour</span><span data-tei="author" data-id="" data-tipo="">Émile Zola</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1878</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Romanzo del ciclo dei Rougon-Macquart di Emile Zola, pubblicato a Parigi da Charpentier
+                     nel 1878.</span></span></span><span data-tei="biblStruct" data-id="soeursVatard" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Les Sœurs Vatard</span><span data-tei="author" data-id="" data-tipo="">Joris-Karl Huysmans</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1879</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Romanzo di Joris-Karl Huysmans.</span></span></span><span data-tei="biblStruct" data-id="vicesParisiens" data-tipo="raccoltaDiRomanzi"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Vices parisiens</span><span data-tei="author" data-id="" data-tipo="">Vast-Ricouard</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="date" data-id="" data-tipo="">1879-1880</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Opera di Vast-Ricouard, pubblicata a Parigi da Derveaux in tre serie tra il 1879 e
+                     il 1880.</span></span></span><span data-tei="biblStruct" data-id="contesNinon" data-tipo="raccoltaDiRacconti"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Contes à Ninon</span><span data-tei="author" data-id="" data-tipo="">Émile Zola</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">A. Lacroix</span><span data-tei="date" data-id="" data-tipo="">1864</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Raccolta di racconti di Émile Zola.</span></span></span><span data-tei="biblStruct" data-id="comedieHumaine" data-tipo="raccoltaDiNovelle"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">La Comédie humaine</span><span data-tei="author" data-id="" data-tipo="">Honoré de Balzac</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Furne</span><span data-tei="publisher" data-id="" data-tipo="">Dubochet</span><span data-tei="publisher" data-id="" data-tipo="">Hetzel</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1842-1848</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Prima edizione collettiva delle opere di Balzac, pubblicata a Parigi da Furne, Dubochet,
+                     Hetzel e Paulin tra il 1842 e il 1848.</span></span></span><span data-tei="biblStruct" data-id="monsieurMadameBebe" data-tipo="raccoltaDiRacconti"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Monsieur, Madame et Bébé</span><span data-tei="author" data-id="" data-tipo="">Gustave Droz</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">J. Hetzel</span><span data-tei="date" data-id="" data-tipo="">1866</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Raccolta di scene familiari nella quale compare il personaggio di Bébé.</span></span></span><span data-tei="biblStruct" data-id="leNabab" data-tipo="romanzo"><span data-tei="monogr" data-id="" data-tipo=""><span data-tei="title" data-id="" data-tipo="main">Le Nabab</span><span data-tei="author" data-id="" data-tipo="">Alphonse Daudet</span><span data-tei="imprint" data-id="" data-tipo=""><span data-tei="pubPlace" data-id="" data-tipo="">Parigi</span><span data-tei="publisher" data-id="" data-tipo="">Charpentier</span><span data-tei="date" data-id="" data-tipo="">1877</span></span></span><span data-tei="note" data-id="" data-tipo=""><span data-tei="p" data-id="" data-tipo="">Romanzo di Alphonse Daudet, pubblicato a Parigi da G. Charpentier nel 1877.</span></span></span></span></div>
+   </body>
+</html>

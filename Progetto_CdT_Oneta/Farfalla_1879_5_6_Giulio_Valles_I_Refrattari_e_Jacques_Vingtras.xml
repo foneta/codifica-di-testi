@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<?xml-stylesheet type="text/xsl" href="stile_coverless.xsl"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="it">
+    <fileDesc>
+        <titleStmt>
+            <title>Giulio Vallès I REFRATTARI E JACQUES VINGTRAS. CENNI BIOGRAFICI E CRITICI DEL PESSIMISTA</title>
+            <author ref="coverlessListPerson.xml#feliceCameroni">Pessimista</author>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name xml:id="FO">Federico Oneta</name>
+            </respStmt>
+        </titleStmt>
+        <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-10">Ottobre 2026</date></edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name xml:id="DS">Daria Spampinato</name>
+               <name xml:id="ADS">Antonio Di Silvestro</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name xml:id="LM">Laura Mazzagufo</name>
+               <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+               <name xml:id="DB">Denise Bruno</name>
+            </respStmt>
+            <funder>NextGenerationEU</funder>
+            <funder>Ministero dell'Università e della Ricerca</funder>
+            <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+            <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+            <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+        </editionStmt>
+        <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+            <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+            <date when="2026">2026</date>
+            <availability status="free">
+               <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+            </availability>
+            <idno type="filename">Farfalla_1879_5_6_Giulio_Valles_I_Refrattari_e_Jacques_Vingtras.xml</idno>
+        </publicationStmt>
+        <sourceDesc>
+            <listBibl>
+               <biblStruct>
+                    <analytic>
+                        <title level="a">Giulio Vallès I REFRATTARI E JACQUES VINGTRAS</title>
+                        <author ref="coverlessListPerson.xml#feliceCameroni">Pessimista</author>
+                    </analytic>
+                    <monogr>
+                        <title level="j" xml:id="farfalla">La Farfalla</title>
+                        <imprint>
+                            <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                            <publisher ref="coverlessListOrganization.xml#timon">Tipografia Timon</publisher>
+                            <date when="1879">1879</date>
+                        </imprint>
+                        <biblScope unit="volume">5</biblScope>
+                        <biblScope unit="issue">6</biblScope>
+                        <biblScope unit="page">42-44</biblScope>
+                    </monogr>
+                    <relatedItem type="reviewOf">
+                        <biblStruct>
+                            <monogr>
+                                <title level="m" ref="coverlessListWork.xml#refrattari">I Refrattari</title>
+                                <author ref="coverlessListPerson.xml#julesValles">Giulio Vallès</author>
+                                <imprint>
+                                    <pubPlace ref="coverlessListPlace.xml#MI">Milano</pubPlace>
+                                    <publisher ref="coverlessListOrganization.xml#bignami">C. Bignami e Comp.</publisher>
+                                </imprint>
+                            </monogr>
+                        </biblStruct>
+                    </relatedItem>
+                    <relatedItem type="reviewOf">
+                        <biblStruct>
+                            <monogr>
+                                <title level="m" ref="coverlessListWork.xml#jacquesvingtras">Jacques Vingtras</title>
+                                <author ref="coverlessListPerson.xml#julesValles">Jean La Rue</author>
+                                <imprint>
+                                    <pubPlace ref="coverlessListPlace.xml#PAR">Paris</pubPlace>
+                                    <publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+                                </imprint>
+                            </monogr>
+                        </biblStruct>
+                    </relatedItem>
+                </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <projectDesc>
+                <p>Codifica realizzata per il progetto PRIN PNRR COVerLeSS.</p>
+            </projectDesc>
+            <editorialDecl>
+                <normalization>
+                    <p>Spazi normalizzati. Le grafie arcaiche sono state mantenute e affiancate dalla forma normalizzata e tradotta tramite tag choice e orig/reg.</p>
+                </normalization>
+                <interpretation>
+                    <p>Il lessico è codificato semanticamente mediante gli attributi verbum e subtype. Le sezioni bibliografiche sono codificate mediante listBibl.</p>
+                </interpretation>
+            </editorialDecl>
+        </encodingDesc>
+
+        <profileDesc>
+            <textClass>
+                <keywords>
+                    <term type="text">Recensione</term>
+                </keywords>
+                <keywords scheme="#themesTaxonomy"> <!--focus su jacquas sull'istruzione e marginalità + esplicitazioni su scelte stilistiche-->
+                    <term type="themes" ref="coverlessTassonomia.xml#istruzione">Istruzione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#vitaRurale">Vita rurale</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#classiUmili">Classi umili</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#conflittoSociale">Conflitto sociale</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#rappresentazione">Rappresentazione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#vero_verita">Vero e verità</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#studio_osservazione">Studio e osservazione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#autorialita_narrativita">Forma e autorialità</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#narrazione">Narrazione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#ismi">Ismi letterari</term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1879">1879</date> <!--perchè le due opere che recensisce sono state pubblicate tale anno-->
+            </creation>
+            <langUsage>
+                <language ident="it">Italiano</language>
+                <language ident="it-x-800">Italiano di fine Ottocento</language>
+                <language ident="fr">Francese</language>
+            </langUsage>
+        </profileDesc>
+
+        <revisionDesc>
+            <change when="2026-10" resp="#FO">First draft Ottobre 2026</change>
+            <change when="2026-11" resp="#FO">Final draft Novembre 2026</change>
+        </revisionDesc>
+    </teiHeader>
+    <facsimile>
+        <surface xml:id="surface_p42">
+            <graphic url='articoli/Farfalla_1879_5_6_42.tif' width='3330.4px' height='5083.4px' />
+            <zone xml:id="zona_titolo" ulx="1780" uly="350" lrx="3079" lry="678" />
+            <zone xml:id="zona_primo_divisorio" ulx="2250" uly="701" lrx="2601" lry="750" />
+            <zone xml:id="zona_sottotitolo" ulx="1908" uly="811" lrx="2958" lry="890" />
+            <zone xml:id="zona_secondo_divisorio" ulx="2306" uly="910" lrx="2548" lry="942" />
+            <zone xml:id="zona_continuazione" ulx="2085" uly="1013" lrx="2763" lry="1079" />
+            <zone xml:id="zona_testo_colonna_42" ulx="1778" uly="1098" lrx="3067" lry="4226" />
+            <zone xml:id="zona_note_pie_di_pagina" ulx="1775" uly="4339" lrx="3055" lry="4578" />
+        </surface>
+        <surface xml:id="surface_p43">
+            <graphic url='articoli/Farfalla_1879_5_6_43.tif' width='3325.4px' height='5069.4px' />
+            <zone xml:id="zona_testo_prima_colonna_43" ulx="376" uly="369" lrx="1683" lry="4633" />
+            <zone xml:id="zona_testo_seconda_colonna_43" ulx="1707" uly="365" lrx="3017" lry="4591" />
+        </surface>
+        <surface xml:id="surface_p44">
+            <graphic url='articoli/Farfalla_1879_5_6_44.tif' width='3300.4px' height='5074.4px' />
+            <zone xml:id="zona_testo_prima_colonna_44" ulx="327" uly="398" lrx="1635" lry="4587" />
+            <zone xml:id="zona_testo_seconda_colonna_44" ulx="1681" uly="398" lrx="2950" lry="2198" />
+            <zone xml:id="zona_firma_44" ulx="2454" uly="2222" lrx="2898" lry="2378" />
+        </surface>
+    </facsimile>
+    <text type="recensione">
+        <body>
+            <pb n="42" xml:id="Farfalla_1879_5_6_42" facs="#surface_p42"/>
+            <cb n="1" xml:id="col_2-p.42"/>
+            <div type="intestazione">
+                <head type="main" facs="#zona_titolo"><persName type="real" ref="coverlessListPerson.xml#julesValles" rend="gothic">Giulio Vallès</persName><lb/><title ref="coverlessListWork.xml#refrattari" rend="uppercase">I REFRATTARI</title>
+                    <note type="footnote" rend="first-line-indented" facs="#zona_note_pie_di_pagina"><hi><persName type="real" ref="coverlessListPerson.xml#julesValles">Giulio Vallès</persName>, <title ref="coverlessListWork.xml#refrattari" rend="italic">I Refrattari</title>, traduzione italiana, con prefazione del <persName type="real" ref="coverlessListPerson.xml#feliceCameroni">Pessimista</persName>. Seconda edizione. - <placeName type="real" ref="coverlessListPlace.xml#MI">Milano</placeName>, <orgName type="publisher" ref="coverlessListOrganization.xml#bignami"><choice><abbr>C<am>.</am></abbr><expan resp="#FO">C<ex>arlo</ex></expan></choice> Bignami e <choice><abbr>Comp<am>.</am></abbr><expan resp="#FO">Comp<ex>agnia</ex></expan></choice></orgName> Prezzo <choice><abbr>L<am>.</am></abbr><expan resp="#FO">L<ex>ire</ex></expan></choice> 2.</hi></note>
+                    <hi rend="uppercase">E</hi> <title ref="coverlessListWork.xml#jacquesvingtras" rend="uppercase">JACQUES VINGTRAS</title><note type="footnote" rend="first-line-indented" facs="#zona_note_pie_di_pagina"><hi><persName type="real" ref="coverlessListPerson.xml#julesValles">Jean la Rue</persName>, <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Jacques Vingtras</title>. - <placeName type="real" ref="coverlessListPlace.xml#PAR">Paris</placeName>, <orgName type="publisher" ref="coverlessListOrganization.xml#charpentier">Charpentier</orgName>. Prezzo <choice><abbr>L<am>.</am></abbr><expan resp="#FO">L<ex>ire</ex></expan></choice> 4.</hi></note>
+                </head>
+                <metamark function="sectionDivider" facs="#zona_primo_divisorio">~~~~~~</metamark>
+                <head type="subtitle" facs="#zona_sottotitolo"><hi rend="uppercase">CENNI BIOGRAFICI E CRITICI DEL</hi> <persName type="real" ref="coverlessListPerson.xml#feliceCameroni" rend="italic">Pessimista</persName></head>
+                <metamark function="sectionDivider" facs="#zona_secondo_divisorio">~~~</metamark>
+                <p rend="italic" facs="#zona_continuazione">
+                    (Continuazione e fine. <choice><abbr>V<am>.</am></abbr><expan resp="#FO">V<ex>edi</ex></expan></choice> <choice><abbr>N<am>.</am></abbr><expan resp="#FO">N<ex>umero</ex></expan></choice> 2).
+                </p>
+            </div>
+            <div type="text" facs="#zona_testo_colonna_42 #zona_testo_prima_colonna_43 #zona_testo_seconda_colonna_43 #zona_testo_prima_colonna_44 #zona_testo_seconda_colonna_44">
+                <p xml:id="p_1" facs="#zona_testo_colonna_42">
+                    <title ref="coverlessListWork.xml#refrattari"><hi rend="initial">I</hi> <hi rend="italic">Refrattari</hi></title> costituiscono una <term type="forma_letteraria" subtype="narrazione">galleria di ritratti</term>, l'uno più curioso, anzi più strano dell'altro; <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Jacques Vingtras</title> si risolve nella semplice <term type="forma_letteraria" subtype="narrazione">narrazione dell'adolescenza</term> d'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">un povero provinciale</rs>; è probabile quindi, che per la natura stessa dell'<term type="forma_letteraria" subtype="autorialita_narrativita">argomento</term> <rs type="work" ref="coverlessListWork.xml#jacquesvingtras">il nuovo lavoro</rs> di <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> abbia a sembrare meno dilettevole <rs type="work" ref="coverlessListWork.xml#refrattari">del primo</rs>, alla maggioranza dei lettori. Dal canto mio invece, come <term type="verbum" subtype="studio_osservazione">studio <term type="forma_letteraria" subtype="ismi">naturalista</term></term> e come lavoro letterario, il <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Vingtras</title> lo preferisco ai <title ref="coverlessListWork.xml#refrattari" rend="italic">Refrattari</title>, per le difficoltà del <term type="forma_letteraria" subtype="autorialita_narrativita">soggetto</term> di gran lunga maggiori, e per la meravigliosa intensità degli effetti, raggiunta con una naturalezza di mezzi, parimenti meravigliosa. A dozzine si contano i libri, che tentano commuovere <choice><orig>cogli</orig><reg>con gli</reg></choice> esposti, <choice><orig>cogli</orig><reg>con gli</reg></choice> orfani, <choice><orig>coi</orig><reg>con i</reg></choice> fanciulli, a cui manca la tenerezza dei genitori; ma dal <title ref="coverlessListWork.xml#martinTrovatello" rend="italic">Trovatello</title> di <persName type="real" ref="coverlessListPerson.xml#eugeneSue">Sue</persName> al <title ref="coverlessListWork.xml#petitChose" rend="italic">Petit chose</title> di <persName type="real" ref="coverlessListPerson.xml#alphonseDaudet">Daudet</persName>, più o meno fa capolino la <foreign xml:lang="fr" rend="italic">sensiblerie</foreign> piagnucolosa. Anche nei minimi particolari è <term type="verbum" subtype="vero_verita">vero sino allo scrupolo</term> il <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Vingtras</title>, eminentemente caratteristico in tutto e per tutto.
+                </p>
+                <p xml:id="p_2" facs="#zona_testo_colonna_42" rend="first-line-indented">
+                    E pensare, che in <placeName type="real" ref="coverlessListPlace.xml#IT">Italia</placeName> si sciupano bellissimi soggetti intorno l'infanzia e la giovinezza, mentre la <placeName type="real" ref="coverlessListPlace.xml#FR">Francia</placeName> ci dà deliziose miniature <term type="forma_letteraria" subtype="ismi">veriste</term> con i <persName type="fictional" ref="coverlessListPerson.xml#bebesDroz" rend="italic" xml:lang="fr">bébés</persName> di <persName type="real" ref="coverlessListPerson.xml#antoineGustaveDroz">Droz</persName>, la piccola <persName type="fictional" ref="coverlessListPerson.xml#soeurPhilomenePersonaggio" rend="italic">Sœur Philomène</persName> dei <persName type="family" ref="coverlessListPerson.xml#fratelliDeGoncourt">De Goncourt</persName>, <persName type="family" ref="coverlessListPerson.xml#sorelleJoyeuse">le sorelline <hi rend="italic">Joyeuse</hi></persName> ed il <persName type="fictional" ref="coverlessListPerson.xml#petitChosePersonaggio" rend="italic">Petit-chose</persName> di <persName type="real" ref="coverlessListPerson.xml#alphonseDaudet">Daudet</persName>, e l'isterica fanciulla della <title ref="coverlessListWork.xml#pageAmour" rend="italic">Page d'amour</title>!
+                </p>
+                <p xml:id="p_3" facs="#zona_testo_colonna_42" rend="first-line-indented">
+                    Nè come <term type="verbum" subtype="studio_osservazione">osservatore</term>, nè come artista, il <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> non si lascia trattenere da alcun pregiudizio e nello stesso tempo non ricorre alle inutili temerità di <term type="forma_letteraria" subtype="autorialita_narrativita">forma</term>, ora in voga a <placeName type="real" ref="coverlessListPlace.xml#PAR">Parigi</placeName>, presso certi giovani <term type="forma_letteraria" subtype="ismi">realisti</term>. <term type="verbum" subtype="vero_verita">La verità, tutta la verità, niente altro che la verità</term>, anche a costo di spaventare i timidi amatori del vero. È un uomo di cuore ed un temperamento d'acciaio, il <persName type="real" ref="coverlessListPerson.xml#julesValles" rend="italic">Vallès</persName>. Non vano tenerume, che si sfoga <choice><orig>colle</orig><reg>con le</reg></choice> lagrime e s'accascia nella rassegnazione, ma virilità, energia. Anzi non mi sorprenderebbe punto, se la stoica sua impassibilità nel sorridere delle proprie sofferenze, venisse qualificata cinismo.
+                </p>
+                <p xml:id="p_4" facs="#zona_testo_colonna_42 #zona_testo_prima_colonna_43" rend="first-line-indented">
+                    Finora, sui fanciulli, è il <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Vingtras</title> il libro più commovente ch'<rs type="person" subtype="real" ref="coverlessListPerson.xml#feliceCameroni">io</rs> conosca, una delle poche opere veramente <hi rend="italic">vissute</hi>. Altro che le variazioni ottimiste intorno la <hi rend="italic">primavera della vita</hi>! Se le infinite amarezze della prima età, lungi dall'infiacchirne o dal corromperne il carattere, lo ritemprarono, bisogna conchiudere, che i <choice><orig>principii</orig><reg>principi</reg></choice> radicali professati e <w lemma="propugnati">pro
+                        <pb n="43" xml:id="Farfalla_1879_5_6_43" facs="#surface_p43"/>
+                        <cb n="2" xml:id="col_1-p.43"/>
+                    pugnati</w> dal <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> siano un'indomabile difesa contro le debolezze, o peggio ancora, le transazioni. Supponetelo spiritualista il <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio" rend="italic">Vingtras</persName>, e dopo la triste sua giovinezza avrete un'ombra d'uomo, oppure un ipocrita, tutto umiltà avanti la forza e tutto bile contro i deboli, su cui vorrebbe sfogare le immeritate torture giovanili. Avvenne precisamente il contrario di <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName>. Appunto perchè la sua infanzia fu una lunga serie di dolori e d'umiliazioni, <rs type="person" subtype="real" ref="coverlessListPerson.xml#julesValles">egli</rs> fece del <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Vingtras</title> un'eloquente difesa dei diritti del fanciullo. Appunto perchè nell'età adulta, giorno per giorno, ebbe a lottare contro ogni specie di ostacoli e di ingiustizie, <rs type="person" subtype="real" ref="coverlessListPerson.xml#julesValles">egli</rs> fece dei <title ref="coverlessListWork.xml#refrattari" rend="italic">Refrattari</title> un libro di rivendicazione <choice><orig>pei</orig><reg>per i</reg></choice> giovani.
+                </p>
+                <p xml:id="p_5" facs="#zona_testo_prima_colonna_43" rend="first-line-indented">
+                    Non ha mai imitato nessuno il <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> e lo dimostra ciascuna delle sue pagine, personali in sommo grado. Per ottenere la massima <term type="verbum" subtype="rappresentazione">evidenza</term>, <rs type="person" subtype="real" ref="coverlessListPerson.xml#julesValles">egli</rs> ricorre, senza esitanza, anche ad <term type="stile" subtype="registro">espressioni che possono sembrar triviali</term> agli schifiltosi, ma non cade nelle <term type="stile" subtype="registro">ostentate volgarità <hi rend="italic">cambronniane</hi></term> delle <title ref="coverlessListWork.xml#soeursVatard" rend="italic">Sœurs Vatard</title> e dei <title ref="coverlessListWork.xml#vicesParisiens" rend="italic">Vices Parisiens</title>. Al contrario di <persName type="real" ref="coverlessListPerson.xml#emileZola">Zola</persName>, <rs type="person" subtype="real" ref="coverlessListPerson.xml#julesValles">egli</rs> <choice><orig>servesi</orig><reg>si serve</reg></choice> assai di frequente dell'umorismo, stranamente associa l'impeto dell'indignazione alla causticità del frizzo, l'effusione del cuore all'inesorabile <term type="forma_letteraria" subtype="ismi">verismo</term> dell'osservatore, fatto pessimista dall'esperienza. Sembra, che si compiaccia nello sviscerare le maggiori tristezze dell'esistenza, nell'età che generalmente reputasi felice.
+                </p>
+                <p xml:id="p_6" facs="#zona_testo_prima_colonna_43" rend="first-line-indented">
+                    Non le intuisce, no, a freddo, come tanti scrittori, che fingono d'aver molto sofferto, ma le <term type="verbum" subtype="rappresentazione">riproduce</term> <choice><orig>colla</orig><reg>con la</reg></choice> precisione dell'uomo, che le ha veramente libate, ad una ad una. Dalla prima all'ultima pagina, null'altro contiene il grosso volume del <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Vingtras</title>, se non la oscura esistenza d'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">un povero fanciullo</rs>; nessun <term type="forma_letteraria" subtype="narrazione">intreccio</term>, quindi, nell'<term type="forma_letteraria" subtype="narrazione">azione</term>; un <hi rend="italic">ambiente</hi> tutt'altro che simpatico; <term type="forma_letteraria" subtype="narrazione">episodi</term> per loro stessi comunissimi; <term type="stile" subtype="registro">volgarità di figure, di sensazioni e di sentimenti</term>, direbbe un <term type="forma_letteraria" subtype="ismi">idealista</term>; eppure, quale capolavoro di <term type="verbum" subtype="vero_verita">verità</term> e d'arte! E tutto ciò, conservando la propria impronta particolare, nelle descrizioni e nelle <term type="forma_letteraria" subtype="narrazione">narrazioni</term>, nei <term type="forma_letteraria" subtype="narrazione">ritratti</term> e nei paesaggi, quando parla al cuore e quando ricorre all'umorismo, nelle <term type="forma_letteraria" subtype="narrazione">scene desolanti</term> ed in quelle buffonesche.
+                </p>
+                <p xml:id="p_7" facs="#zona_testo_prima_colonna_43" rend="first-line-indented">
+                    Da qual seno sia stato nutrito, <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques Vingtras</persName> non lo sa, ma possiede la certezza assoluta di non aver mai ricevuto una carezza, nella sua infanzia.
+                </p>
+                <p xml:id="p_8" facs="#zona_testo_prima_colonna_43" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO"><rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Je</rs> n'ai pas été dorloté, tapoté, baisotté; <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">j'</rs>ai été beaucoup fouetté. <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">Ma mère</rs> dit, qu'il ne faut pas gâter les enfants, et elle me fouette tous les matins; quand'elle n'a pas le temps le matin, c'est pour midi, rarement plus tard que quatre heures.</quote>
+                </p>
+                <p xml:id="p_9" facs="#zona_testo_prima_colonna_43" rend="first-line-indented">
+                    Le strida del <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">fanciullo sculacciato</rs> sostituiscono l'orologio a pendolo, <choice><orig>pei</orig><reg>per i</reg></choice> vicini di casa, tanto sono frequenti ed a scadenza fissa, giorno per giorno, gli scapellotti. Ecco il più lontano ricordo di <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Vingtras</persName>! A cinque anni, la <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">mamma</rs> lo tratta quasi fosse un parricida, perchè il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">papà</rs> s'è ferito un dito, tagliando per l'unico suo rampollo, un pezzo di legno, come <choice><orig>giocatolo</orig><reg>giocattolo</reg></choice>.
+                </p>
+                <p xml:id="p_10" facs="#zona_testo_prima_colonna_43 #zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    A titolo di distrazione, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#genitoriJacquesVingtras">i teneri suoi parenti</rs> lo conducono qualche volta alla prigione della loro borgata, <q xml:lang="fr">« parce que c'est plus gai. »</q> A quei <w lemma="galeotti">ga
+                        <cb n="3" xml:id="col_2-p.43"/>
+                    leotti</w>, le mamme, o le mogli, regalano qualche volta aranci, o dolci. <q xml:lang="fr">« Moi, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">je</rs> suis tout petit, et je n'ai jamais ni gateaux, ni oranges. »</q>
+                </p>
+                <p xml:id="p_11" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Fortuna, che gli restava la piccola cuginetta, <persName type="fictional" ref="coverlessListPerson.xml#poloniaVingtras">Polonia</persName>.
+                </p>
+                <p xml:id="p_12" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Elle vient quelquefois m'agacer le cou, me menacer les côtes de ses doigts longs. Elle rit, me caresse et m'embrasse. <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Je</rs> frotte mon museau contre ses joues roses et <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">je</rs> le plonge dans son cou blanc, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">je</rs> le laisse traîner sur sa gorge veinés de bleu.</quote>
+                </p>
+                <p xml:id="p_13" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Neppure lo <persName type="real" ref="coverlessListPerson.xml#emileZola">Zola</persName> nei <title ref="coverlessListWork.xml#contesNinon" rend="italic" xml:lang="fr">Contes à Ninon</title> ha scritto qualcosa <choice><orig>dippiù</orig><reg>di più</reg></choice> grazioso, che la gita di <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Vingtras</persName> al mulino, sulla groppa di un vecchio cavallo, <choice><orig>colle</orig><reg>con le</reg></choice> mani serrate ai fianchi della sua <persName type="fictional" ref="coverlessListPerson.xml#poloniaVingtras">Polonia</persName>.
+                </p>
+                <p xml:id="p_14" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Quand'elle m'a regardé en tournant la tête, les lèvres ouvertes et le cou rengorgé, le sang m'est monté au crâne, a grillé mes cheveux.</quote>
+                </p>
+                <p xml:id="p_15" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Cento volte fu dipinta la vita della scuola, eppure <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> sa essere originale anche in questa raccolta di bozzetti, con la <term type="verbum" subtype="arti_visive">vivacità del colorito</term> ed un rilievo meraviglioso. Povero <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques</persName>! <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">Suo padre</rs> era maestro nel collegio e non sapeva farsi amare. Gli allievi lo schernivano in ogni guisa, lo rendevano ridicolo agli occhi di <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">suo figlio</rs>, condannato a soffrire in silenzio.
+                </p>
+                <p xml:id="p_16" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Il me brutalise. — <q>Qu'est-ce que tu as donc? Comme il a l'air nigaud !</q> — <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Je</rs> viens de l'entendre insulter et <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">j'</rs>étais en train de dévorer un gros soupir, une vilaine larme.</quote>
+                </p>
+                <p xml:id="p_17" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Dopo i ritratti del provveditore e del professore di filosofia (<quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">trois cheveux et un filet de vinaigre dans la voix</quote>), che voleva dimostrare l'esistenza di Dio, persino <choice><orig>coi</orig><reg>con i</reg></choice> pezzi di legno e <choice><orig>coi</orig><reg>con i</reg></choice> <choice><orig>fagiuoli</orig><reg>fagioli</reg></choice>, disposti in una certa guisa, vanno succedendosi svariatissime <term type="forma_letteraria" subtype="narrazione">scene</term> sulla vita di provincia, a cui potrebbe apporre la sua firma lo stesso <persName type="real" ref="coverlessListPerson.xml#honoreDeBalzac">Balzac</persName>.
+                </p>
+                <p xml:id="p_18" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Ecco il mercato degli strumenti di pesca, <choice><orig>colle</orig><reg>con le</reg></choice> sue tinte vivaci, suscitanti fantastiche aspirazioni alle avventure del <persName type="real" ref="coverlessListPerson.xml#jamesCook">capitano Cook</persName>. Ecco il giardino del direttore del collegio, <choice><orig>coi</orig><reg>con i</reg></choice> <choice><orig>giuochi</orig><reg>giochi</reg></choice> ginnastici permessi a tutti i ragazzi, tranne a <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Vingtras</persName>, perchè la <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">mamma</rs> non lo vuole.
+                </p>
+                <p xml:id="p_19" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Pourquoi me priver d'une joie? Suis-<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">je</rs> donc plus cassant, que mes camarades? <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">J'</rs>ai peut-être le derrière plus lourd, que la tête! <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Je</rs> ne peux pas le peser à part, pour être sur. Vous me fouetterez après, si vous voulez.</quote>
+                </p>
+                <p xml:id="p_20" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Se lo vedeste, com'è carino il piccolo <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques</persName>, sotto gli abiti, scelti a bella posta dalla <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">mamma</rs>, per distinguerlo, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">lui il figlio d'un professore</rs>, dalla plebe rurale!
+                </p>
+                <p xml:id="p_21" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO"><rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Je</rs> suis en noir, souvent — rien ne habille comme le noir — et en habit, en frac, avec un chapeau haut de forme, <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">j'</rs>ai l'air d'un poêle. Tous les jeux de mon enfance me sont interdits. Il m'est donné, au sein même de ma ville natale, a douxe ans, de connaître, isolé dans ce pantalon, les douleurs sourdes de l'exil.</quote>
+                </p>
+                <p xml:id="p_22" facs="#zona_testo_seconda_colonna_43" rend="first-line-indented">
+                    Invitato ad un ballo di ragazzi, lo credono un lavapiatti e vien messo alla porta, dopo l'esercizio di tali funzioni <quote xml:lang="fr">« comme on tire le rideau sur une curiosité. »</quote> La descrizione della distribuzione dei premi e della tollette di <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Vingtras</persName> per quella festa non ha nulla ad invidiare alle <term type="forma_letteraria" subtype="narrazione">scene più buffe</term> del repertorio di <persName type="real" ref="coverlessListPerson.xml#eugeneLabiche">Labiche</persName>.
+                </p>
+                <pb n="44" xml:id="Farfalla_1879_5_6_44" facs="#surface_p44"/>
+                <cb n="4" xml:id="col_1-p.44"/>
+                <p xml:id="p_23" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Celui qui recevait les cartes, faillit tomber de son haut et me chercha sous mon chapeau, interrogea ma redingote, leva les mains au ciel. C'etait bien <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">moi</rs>, il n'y avait pas à s'y tromper et je ne pus jamais, dans la suite, invoquer un alibi.</quote>
+                </p>
+                <p xml:id="p_24" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    Dalla pagina 44 alla pagina 49, un parigino direbbe, che <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> è <hi rend="italic"><persName type="real" ref="coverlessListPerson.xml#emileZola">Zola</persName> <foreign xml:lang="fr">doublé par</foreign> <persName type="real" ref="coverlessListPerson.xml#henriMeilhac">Meilhac</persName></hi>. Il cantuccio più gaio della sala per i premi, cioè del dormitorio, era formato da una piramide di vasi, tolti di sotto ai letti, durante le vacanze.
+                </p>
+                <p xml:id="p_25" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Un malin petit rayon de soleil avait choisi le ventre d'un de ces vases pour y fair des siennes, s'y mirer, coqueter, danser, le mutin, et il s'en donnait à cœur joie!</quote>
+                </p>
+                <p xml:id="p_26" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    Che belle distrazioni durante le vacanze! Le verdi praterie dei dintorni, il quotidiano arrivo della diligenza, il desinare dei contadini.
+                </p>
+                <p xml:id="p_27" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    Quanto sarebbe contento il piccolo <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Vingtras</persName> di vivere là, in mezzo alla campagna, da lavoratore, invece di esser condannato a divenir un <foreign xml:lang="fr" rend="italic">Monsieur</foreign>!
+                </p>
+                <p xml:id="p_28" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    Sfido <rs type="person" subtype="real" ref="coverlessListPerson.xml#feliceCameroni">io</rs>! sono così felici i contadini, in confronto al signor <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">professore Vingtras</rs>!
+                </p>
+                <p xml:id="p_29" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    <quote xml:lang="fr" source="coverlessListWork.xml#jacquesvingtras" resp="#FO">Ils n'ont pas besoin de porter des gilets boutonnés jusqu'en haut, pour cacher une chemise de trois jours. Ils ont au derrière de leur culotte une pièce qui a l'air d'un emplâtre, mais c'est la couleur de la terre et des feuilles. <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">Mon père</rs> ménage avec des frissonnements qui font mal, un pantalon de casimir noir, qui a avalé dejà dix éscheveaux de fil, tué vingt aiguilles, mais qui reste grêlé, fragile et mou.</quote>
+                </p>
+                <p xml:id="p_30" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    Dopo aver dato un'idea delle prime cinquanta pagine del <title ref="coverlessListWork.xml#jacquesvingtras">Vingtras</title>, magari lo spazio mi permettesse d'accompagnare il lettore, attraverso le altre trecento!
+                </p>
+                <p xml:id="p_31" facs="#zona_testo_prima_colonna_44" rend="first-line-indented">
+                    Per il rilievo da stereoscopio di tutti gli <term type="forma_letteraria" subtype="narrazione">incidenti</term>, <rs type="work" subtype="chapter" ref="coverlessListWork.xml#jacquesvingtras">il capitolo del viaggio ad <placeName type="real" ref="coverlessListPlace.xml#orleans">Orléans</placeName> (<choice><abbr>N<am>.</am></abbr><expan resp="#FO">N<ex>umero</ex></expan></choice> 18)</rs> e <rs type="work" subtype="chapter" ref="coverlessListWork.xml#jacquesvingtras">quello del breve soggiorno di Madama Vingtras a <placeName type="real" ref="coverlessListPlace.xml#PAR">Parigi</placeName> (<choice><abbr>N<am>.</am></abbr><expan resp="#FO">N<ex>umero</ex></expan></choice> 23)</rs> meritano d'essere paragonati alla celebre descrizione delle nozze di Gervaise nell'<title ref="coverlessListWork.xml#assommoir" rend="italic">Assommoir</title>; ma <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> supera <persName type="real" ref="coverlessListPerson.xml#emileZola">Zola</persName> nell'effetto <term type="forma_letteraria" subtype="genere_letterario">comico</term>, pur conservandosi parimenti <term type="verbum" subtype="vero_verita">fedele alla realtà</term>. E gli schizzi sulle serve, che espiano le loro colpe <choice><orig>colla</orig><reg>con la</reg></choice> spilorceria della <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">signora Vingtras</rs>? E la scena alla <persName type="real" ref="coverlessListPerson.xml#charlesPaulDeKock"><choice><abbr>P<am>.</am></abbr><expan resp="#FO">P<ex>aul</ex></expan></choice> De-Kock</persName>, quando <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">il giovane protagonista</rs> fa il suo primo ingresso nel mondo, rendendo sè stesso ridicolo e danneggiando la carriera del <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">padre</rs>? E le feste di gala, presso il professore David, di <placeName type="real" ref="coverlessListPlace.xml#nantes">Nantes</placeName>, <choice><orig>colla</orig><reg>con la</reg></choice> macchietta della <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">mamma di Jacques</rs>, degna del <placeName type="real" ref="coverlessListPlace.xml#palaisRoyal">Palais Royal</placeName>? <rs type="work" subtype="chapter" ref="coverlessListWork.xml#jacquesvingtras">Il lugubre capitolo della povera Louisette</rs> non è meno straziante di <rs type="work" ref="coverlessListWork.xml#assommoir">quello su Lalia</rs> nell'<title ref="coverlessListWork.xml#assommoir" rend="italic">Assommoir</title>. A ragione, <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> schernisce il feticismo Greco-Latino, che tuttora domina nelle scuole, ad esclusivo beneficio delle mummie archeologiche e con grave danno della gioventù studiosa. È divertente l'episodio di Madama Devino, una provocante brunotta, che assume verso l'ingenuo <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques</persName> la parte di Madama Putifarre, <choice><orig>collo</orig><reg>con lo</reg></choice> stesso risultato negativo. Alla fisiologia della vita da collegio in provincia fa degno riscontro quella della vita da studente, a <placeName type="real" ref="coverlessListPlace.xml#PAR">Parigi</placeName>, nella pensione Degnagna; agli episodi campestri, succedono quelli delle prime relazioni di <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques</persName> <choice><orig>coi</orig><reg>con i</reg></choice> buontemponi del <placeName type="real" ref="coverlessListPlace.xml#quartierelatino">Quartiere latino</placeName> e <choice><orig>cogli</orig><reg>con gli</reg></choice> operai repubblicani.
+                </p>
+                <cb n="5" xml:id="col_2-p.44"/>
+                <p xml:id="p_32" facs="#zona_testo_seconda_colonna_44" rend="first-line-indented">
+                    Sembra di leggere un brano della <title ref="coverlessListWork.xml#comedieHumaine" rend="italic">Comédie humaine</title>, non già con intendimenti monarchico-costituzionali, ma con aspirazioni rivoluzionarie. Ritornato, per forza, sotto il tetto paterno, <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques</persName> s'ostina nel voler divenire un buon operaio, anzichè un meschino maestro di rettorica, ed il buon <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">papà</rs> lo tratta in tal guisa, da ridurlo alla disperazione. Sono queste le <choice><orig>pagini</orig><reg>pagine</reg></choice> più tristi di tutto quanto <rs type="work" ref="coverlessListWork.xml#jacquesvingtras">il volume</rs> di <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName>; l'abuso dell'autorità paterna non venne mai trattato con pari efficacia.
+                </p>
+                <p xml:id="p_33" facs="#zona_testo_seconda_colonna_44" rend="first-line-indented">
+                    Potrebbe il <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Vingtras</title> terminare in modo tragico, se <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">il figlio</rs> non dimenticasse i suoi giusti risentimenti contro il <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#padreJacquesVingtras">padre</rs>, per vendicarlo dell'offesa recatagli dai parenti di un allievo. Giovanetto ancora si batte in duello <choice><orig>pell'uomo</orig><reg>per l'uomo</reg></choice> che tanto lo ha reso infelice. Ferito, viene trasportato a casa, grondante sangue sui calzoni. E la <rs type="person" subtype="fictional" ref="coverlessListPerson.xml#madreJacquesVingtras">mamma</rs>, assai più avara che tenera, persino in quel momento, altro non sa dargli, se non un consiglio di economia domestica: <q xml:lang="fr">« Une autre fois, <persName type="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">Jacques</persName>, mets au moins, ton vieux pantalon. »</q>
+                </p>
+                <p xml:id="p_34" facs="#zona_testo_seconda_colonna_44" rend="first-line-indented">
+                    Se <rs type="work" ref="coverlessListWork.xml#jacquesvingtras">questo</rs> non è un <term type="verbum" subtype="vero_verita">capolavoro di verità</term> e di arte, bisogna eliminare tale qualificativo dal vocabolario. Un solo difetto saprei trovarvi, la sovrabbondanza degli <term type="forma_letteraria" subtype="narrazione">episodi</term>, uno per uno verissimi e svolti stupendamente, ma troppo numerosi per l'esistenza d'<rs type="person" subtype="fictional" ref="coverlessListPerson.xml#jacquesVingtrasPersonaggio">un giovanetto di sedici anni</rs>.
+                </p>
+            </div>
+
+            <div type="closer">
+                <signed facs="#zona_firma_44"><persName type="real" ref="coverlessListPerson.xml#feliceCameroni" rend="italic">Pessimista</persName>.</signed>
+            </div>
+        </body>
+    </text>
+
+</TEI>

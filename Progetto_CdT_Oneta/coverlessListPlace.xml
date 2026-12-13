@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Lista di entità nominate per i testi codificati in COVerLeSS: i luoghi</title>
+         </titleStmt>
+         <editionStmt>
+            <edition n="1">Digital edition - <date when="2024-10">October 2024</date></edition>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name xml:id="MP">Mariagiusi Polizzi</name>
+				<name xml:id="GZ">Giuseppe Zappalà</name>
+            </respStmt>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name xml:id="DS">Daria Spampinato</name>
+               <name xml:id="ADS">Antonio Di Silvestro</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name resp="#DS">Daria Spampinato</name>
+               <name xml:id="LM">Laura Mazzagufo</name>
+               <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+               <name xml:id="DB">Denise Bruno</name>
+            </respStmt>
+            <funder>NextGenerationEU</funder>
+            <funder>Ministero dell'Università e della Ricerca</funder>
+            <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+            <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+            <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+         </editionStmt>
+         <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+            <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+            <date when="2025">2025</date>
+            <availability status="free">
+               <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+            </availability>
+            <idno type="filename">coverlessListPlace.xml</idno>
+         </publicationStmt>
+         <sourceDesc>
+
+            <listPlace xml:id="ListPlace"> 
+                  
+               <place xml:id="RM" type="real">
+                  <placeName ref="https://www.geonames.org/3169070/">Roma</placeName>
+                    <country key="IT">Italia</country>
+                    <note source="https://www.treccani.it/enciclopedia/roma/"><p>Capitale della Repubblica Italiana, capoluogo della regione Lazio e dell'omonima città metropolitana.</p></note>
+               </place>
+               <place xml:id="CT" type="real">
+                  <placeName ref="https://www.geonames.org/2525068/">Catania</placeName>
+                  <country key="IT">Italia</country>
+                  <note source="https://www.treccani.it/enciclopedia/catania/"><p>Città capoluogo dell'omonima città metropolitana in Sicilia. Sorge ai piedi del versante meridionale dell'Etna.</p></note>
+               </place>
+               <place xml:id="CA" type="real">
+                  <placeName ref="https://www.geonames.org/2525473/">Cagliari</placeName>
+                  <country key="IT">Italia</country>
+                  <note source="https://www.treccani.it/enciclopedia/cagliari/"><p>Comune della Sardegna meridionale, città metropolitana e capoluogo di regione; sede del governo regionale sardo.</p></note>
+               </place>
+               <place xml:id="PAR" type="real">
+                  <placeName ref="https://www.geonames.org/2988507">Parigi</placeName>
+                  <country key="FR">Francia</country>
+                  <note source="https://www.treccani.it/enciclopedia/parigi/"><p>Capitale della Francia, situata nella regione dell'Île-de-France.</p></note>
+               </place>
+               <place xml:id="MI" type="real">
+                  <placeName ref="https://www.geonames.org/3173435/">Milano</placeName>
+                  <country key="IT">Italia</country>
+                  <note source="https://www.treccani.it/enciclopedia/milano/"><p>Comune della Lombardia, città metropolitana e capoluogo di regione; centro economico e culturale di rilievo.</p></note>
+               </place>
+               <place xml:id="FR" type="real">
+                  <placeName ref="https://www.geonames.org/3017382/">Francia</placeName>
+               </place>
+               <place xml:id="BRU" type="real">
+                  <placeName ref="https://www.geonames.org/2800866/">Bruxelles</placeName>
+                  <country key="BE">Belgio</country>
+                  <note source="https://www.treccani.it/enciclopedia/bruxelles/"><p>Capitale del Belgio e sede della Commissione della Comunità economica europea.</p></note>
+               </place>
+               <place xml:id="US" type="real">
+                  <placeName ref="https://www.geonames.org/6252001/">Stati uniti d'america</placeName>
+                  <note><p>Stato situato nel continente americano meta dell'emigrazione italiana; nel testo indicata con la generalizzazione "America".</p></note>
+               </place>
+               <place xml:id="GR" type="real">
+                  <placeName ref="https://www.geonames.org/390903/">Grecia</placeName>
+               </place>
+               <place xml:id="puducherry" type="real">
+                  <placeName ref="https://www.geonames.org/1259425/">Puducherry </placeName>
+                  <country key="IN">India</country>
+                  <note><p>Città dell'India, all'epoca possedimento coloniale francese e nomianta Pondichéry.</p></note>
+               </place>
+               <place xml:id="Parnaso" type="real">
+                  <placeName ref="https://www.geonames.org/255730/" type="natural" subtype="mountain">
+                     <geogName><geogFeat>Monte</geogFeat> Parnaso</geogName>
+                  </placeName>
+                  <country key="GR">Grecia</country>
+               </place>
+               <place xml:id="pereLachaise" type="real">
+                  <placeName ref="https://www.geonames.org/6452891/">Cimitero del Père-Lachaise</placeName>
+                  <location><placeName ref="#PAR">Parigi</placeName></location>
+                  <country key="FR">Francia</country>
+                  <note source="https://it.wikipedia.org/wiki/Cimitero_di_P%C3%A8re-Lachaise">
+                     <p>Il cimitero di Père-Lachaise è il più grande e celebre cimitero intra muros di Parigi, famoso per la sua architettura a giardino e per le sepolture di numerosi personaggi illustri.</p>
+                  </note>
+               </place>
+               <place xml:id="LON" type="real">
+                  <placeName ref="https://www.geonames.org/2643743/">Londra</placeName>
+                  <country key="GB">Regno Unito</country>
+                  <note source="https://www.treccani.it/enciclopedia/londra/"><p>Capitale del Regno Unito e importante centro culturale, economico e politico.</p></note>
+               </place>
+               <place xml:id="edimburgo" type="real">
+                  <placeName ref="https://www.geonames.org/2650225/">Edimburgo</placeName>
+                  <country key="GB">Regno Unito</country>
+                  <note source="https://www.treccani.it/enciclopedia/edimburgo/"><p>Capitale della Scozia e importante centro culturale e politico.</p></note>
+               </place>
+               <place xml:id="IT" type="real">
+                  <placeName ref="https://www.geonames.org/3175395/">Italia</placeName>
+               </place>
+               <place xml:id="orleans" type="real">
+                  <placeName ref="https://www.geonames.org/2989317/">Orléans</placeName>
+                  <country key="FR">Francia</country>
+                  <note source="https://www.treccani.it/enciclopedia/orleans/">
+                     <p>Orléans è una storica città della Francia centrale adagiata sulla Loira, celebre per il suo ruolo nella guerra dei Cent'anni e per la liberazione guidata da Giovanna d'Arco.</p>
+                  </note>
+               </place>
+               <place xml:id="nantes" type="real">
+                  <placeName ref="https://www.geonames.org/2990969/">Nantes</placeName>
+                  <country key="FR">Francia</country>
+                  <note source="https://www.treccani.it/enciclopedia/nantes/">
+                     <p>Sstorica città portuale della Francia occidentale sulla Loira, ex capitale del Ducato di Bretagna e celebre per l'Editto del 1598 sulla libertà di culto.</p>
+                  </note>
+               </place>
+               <place xml:id="quartierelatino" type="real">
+                  <placeName ref="https://www.geonames.org/6452726/">Quartiere latino</placeName>
+                  <location><placeName ref="#PAR">Parigi</placeName></location>
+                  <country key="FR">Francia</country>
+                  <note source="https://it.wikipedia.org/wiki/Quartiere_latino_(Parigi)">
+                     <p>Il Quartiere latino è uno storico settore di Parigi sulla riva sinistra della Senna, celebre centro universitario e culturale animato fin dal Medioevo da studenti e intellettuali.</p>
+                  </note>
+               </place>
+               <place xml:id="palaisRoyal" type="real">
+                  <placeName ref="https://www.geonames.org/11592069/">Palais Royal</placeName>
+                  <location><placeName ref="#PAR">Parigi</placeName></location>
+                  <country key="FR">Francia</country>
+                  <note source="https://it.wikipedia.org/wiki/Palais_Royal">
+                     <p>Storico complesso monumentale di Parigi, noto per i suoi giardini e per la sua importanza culturale e politica.</p>
+                  </note>
+               </place>
+               <place xml:id="GB" type="real">
+                  <placeName ref="https://www.geonames.org/2635167/">Regno Unito</placeName>
+               </place>
+            </listPlace>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <p>Questo file contiene la lista completa dei luoghi codificati per il progetto COVerLeSS.</p>
+      </body>
+   </text>
+</TEI>

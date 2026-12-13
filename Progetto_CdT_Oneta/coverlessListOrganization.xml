@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>
+					Lista di entità nominate per i testi codificati in COVerLeSS: gli enti e le istituzioni
+				</title>
+			</titleStmt>
+			<editionStmt>
+				<edition n="1">Digital edition - <date when="2024-10">October 2024</date></edition>
+				<respStmt>
+					<resp>Digital edition project coordineted by</resp>
+					<name xml:id="DS">Daria Spampinato</name>
+					<name xml:id="ADS">Antonio Di Silvestro</name>
+				</respStmt>
+				<respStmt>
+					<resp>Encoding model by</resp>
+					<name resp="#DS">Daria Spampinato</name>
+					<name xml:id="LM">Laura Mazzagufo</name>
+					<name xml:id="AMDG">Angelo Mario Del Grosso</name>
+					<name xml:id="DB">Denise Bruno</name>
+				</respStmt>
+				<funder>NextGenerationEU</funder>
+				<funder>Ministero dell'Università e della Ricerca</funder>
+				<funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+				<funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+				<funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+			</editionStmt>
+			<publicationStmt>
+				<!-- Dati di diffusione e distribuzione dell'edizione -->
+                <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+                <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+                <date when="2025">2025</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+                </availability>
+                <idno type="filename">coverlessListOrganization.xml</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<listOrg xml:id="listorg"> 
+					<org xml:id="CNR" type="institution">
+						<orgName>Consiglio Nazionale delle Ricerche</orgName>
+						<placeName ref="coverlessListPlace.xml#RM">Roma</placeName>
+						<desc source="https://www.treccani.it/enciclopedia/consiglio-nazionale-delle-ricerche/">Consiglio Nazionale delle Ricerche. Ente nazionale di ricerca con competenza scientifica generale, istituito nel 1923.</desc>
+					</org>
+					<org xml:id="UniCT" type="university">
+						<orgName>Università degli Studi di Catania</orgName>
+						<placeName ref="coverlessListPlace.xml#CT">Catania</placeName>
+						<desc>Ateneo italiano co-promotore del progetto COVerLeSS e polo fondamentale per gli studi sul Verismo.</desc>
+					</org>
+					<org xml:id="ISTC" type="institution">
+						<orgName>Istituto di Scienze e Tecnologie della Cognizione</orgName>
+						<placeName ref="coverlessListPlace.xml#RM">Roma</placeName>
+						<desc>Istituto del CNR specializzato in scienze cognitive, linguistica computazionale e humanities digitali.</desc>
+					</org>
+					<org xml:id="timon" type="publisher">
+						<orgName>Tipografia Timon</orgName>
+						<placeName ref="coverlessListPlace.xml#CA">Cagliari</placeName>
+						<desc>Storica tipografia sarda presso la quale veniva stampata la rivista "La Farfalla".</desc>
+					</org>
+					<org xml:id="charpentier" type="publisher">
+						<orgName>Charpentier &amp; Comp. editori</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://www.treccani.it/enciclopedia/gervais-charpentier/">(Gervais Charpentier): Editore (Parigi 1805 - ivi 1871). Fondò nel 1838 la "Bibliothèque Charpentier", che diffuse a basso prezzo i capolavori.</desc>
+					</org>
+					<org xml:id="bignami" type="publisher">
+						<orgName>Carlo Bignami e Compagnia</orgName>
+						<placeName ref="coverlessListPlace.xml#MI">Milano</placeName>
+						<desc>Casa editrice italiana attiva nel XIX secolo a Milano.</desc>
+					</org>
+					<org type="publisher" xml:id="henriSamuel">
+						<orgName>Henri Samuel et Cie</orgName>
+						<placeName ref="#coverlessListPlace.xml#BRU">Bruxelles</placeName>
+						<desc>Stamperia e casa editrice belga particolarmente attiva nella pubblicazione di periodici e opere di intellettuali ed esuli francesi durante il Secondo Impero</desc>
+					</org>
+					<org xml:id="hetzel" type="publisher">
+						<orgName>J. Hetzel</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://it.wikipedia.org/wiki/Pierre-Jules_Hetzel">Casa editrice parigina fondata nel 1837 e diretta da Pierre-Jules Hetzel.</desc>
+					</org>
+					<org xml:id="bourdilliat" type="publisher">
+						<orgName>A. Bourdilliat</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://fr.wikipedia.org/wiki/Achille_Bourdilliat">Editore attivo a Parigi.</desc>
+					</org>
+					<org xml:id="lacroix" type="publisher">
+						<orgName>A. Lacroix</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://fr.wikipedia.org/wiki/Albert_Lacroix">Editore parigino.</desc>
+					</org>
+					<org xml:id="furne" type="publisher">
+						<orgName>Furne</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://fr.wikipedia.org/wiki/Charles_Furne">Editore parigino che partecipò con Dubochet, Hetzel e Charpentier alla pubblicazione della prima edizione collettiva della Comédie humaine di Balzac.</desc>
+					</org>
+					<org xml:id="dubochet" type="publisher">
+						<orgName>Dubochet</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://fr.wikipedia.org/wiki/Jacques-Julien_Dubochet">Editore parigino  che partecipò con Furne, Hetzel e Charpentier  alla pubblicazione della prima edizione collettiva della Comédie humaine di Balzac.</desc>
+					</org>
+
+					<org type="university" xml:id="sorbona">
+						<orgName>Sorbona</orgName>
+						<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						<desc source="https://www.treccani.it/enciclopedia/sorbona/">Fondata nel 1257 dal teologo Robert de Sorbon come collegio di teologia, la Sorbona è una storica sede universitaria di Parigi oggi articolata in più atenei.</desc>
+					</org>
+				</listOrg>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<p>This is a template for a minimal TEI header with the mandatory components</p>
+		</body>
+	</text>
+</TEI>

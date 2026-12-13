@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<?xml-stylesheet type="text/xsl" href="stile_coverless.xsl"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="it">
+    <fileDesc>
+        <titleStmt>
+            <title>Giulio Vallès I REFRATTARI E JACQUES VINGTRAS. CENNI BIOGRAFICI E CRITICI DEL PESSIMISTA</title>
+            <author ref="coverlessListPerson.xml#feliceCameroni">Pessimista</author>
+            <respStmt>
+               <resp>Conversione TEI P5 a cura di</resp>
+               <name xml:id="FO">Federico Oneta</name>
+            </respStmt>
+        </titleStmt>
+        <editionStmt>
+            <edition n="1">Digital edition - <date when="2026-10">Ottobre 2026</date></edition>
+            <respStmt>
+               <resp>Digital edition project coordinated by</resp>
+               <name xml:id="DS">Daria Spampinato</name>
+               <name xml:id="ADS">Antonio Di Silvestro</name>
+            </respStmt>
+            <respStmt>
+               <resp>Encoding model by</resp>
+               <name xml:id="LM">Laura Mazzagufo</name>
+               <name xml:id="AMDG">Angelo Mario Del Grosso</name>
+               <name xml:id="DB">Denise Bruno</name>
+            </respStmt>
+            <funder>NextGenerationEU</funder>
+            <funder>Ministero dell'Università e della Ricerca</funder>
+            <funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+            <funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+            <funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+        </editionStmt>
+        <publicationStmt>
+            <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+            <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+            <date when="2026">2026</date>
+            <availability status="free">
+               <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+            </availability>
+            <idno type="filename">Farfalla_1879_5_5_Giulio_Valles_I_Refrattari_e_Jacques_Vingtras.xml</idno>
+        </publicationStmt>
+        <sourceDesc>
+            <listBibl>
+               <biblStruct>
+                    <analytic>
+                        <title level="a">Giulio Vallès I REFRATTARI E JACQUES VINGTRAS</title>
+                        <author ref="coverlessListPerson.xml#feliceCameroni">Pessimista</author>
+                    </analytic>
+                    <monogr>
+                        <title level="j" xml:id="farfalla">La Farfalla</title>
+                        <imprint>
+                            <pubPlace ref="coverlessListPlace.xml#CA">Cagliari</pubPlace>
+                            <publisher ref="coverlessListOrganization.xml#timon">Tipografia Timon</publisher>
+                            <date when="1879">1879</date>
+                        </imprint>
+                        <biblScope unit="volume">5</biblScope>
+                        <biblScope unit="issue">5</biblScope>
+                        <biblScope unit="page">31-32</biblScope>
+                    </monogr>
+                    <relatedItem type="reviewOf">
+                        <biblStruct>
+                            <monogr>
+                                <title level="m" ref="coverlessListWork.xml#refrattari">I Refrattari</title>
+                                <author ref="coverlessListPerson.xml#julesValles">Giulio Vallès</author>
+                                <imprint>
+                                    <pubPlace ref="coverlessListPlace.xml#MI">Milano</pubPlace>
+                                    <publisher ref="coverlessListOrganization.xml#bignami">C. Bignami e Comp.</publisher>
+                                </imprint>
+                            </monogr>
+                        </biblStruct>
+                    </relatedItem>
+                    <relatedItem type="reviewOf">
+                        <biblStruct>
+                            <monogr>
+                                <title level="m" ref="coverlessListWork.xml#jacquesvingtras">Jacques Vingtras</title>
+                                <author ref="coverlessListPerson.xml#julesValles">Jean La Rue</author>
+                                <imprint>
+                                    <pubPlace ref="coverlessListPlace.xml#PAR">Paris</pubPlace>
+                                    <publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+                                </imprint>
+                            </monogr>
+                        </biblStruct>
+                    </relatedItem>
+                </biblStruct>
+                </listBibl>
+            </sourceDesc>
+        </fileDesc>
+
+        <encodingDesc>
+            <projectDesc>
+                <p>Codifica realizzata per il progetto PRIN PNRR COVerLeSS.</p>
+            </projectDesc>
+            <editorialDecl>
+                <normalization>
+                    <p>Spazi normalizzati. Le grafie arcaiche sono state mantenute e affiancate dalla forma normalizzata e tradotta tramite tag choice e orig/reg.</p>
+                </normalization>
+                <interpretation>
+                    <p>Il lessico è codificato semanticamente mediante gli attributi verbum e subtype. Le sezioni bibliografiche sono codificate mediante listBibl.</p>
+                </interpretation>
+            </editorialDecl>
+        </encodingDesc>
+
+        <profileDesc>
+            <textClass>
+                <keywords>
+                    <term type="text">Recensione</term>
+                </keywords>
+                <keywords scheme="#themesTaxonomy"> <!--focus su i refrattari e la loro vita precaria-->
+                    <term type="themes" ref="coverlessTassonomia.xml#emarginazioneEdEsclusione">Emarginazione ed esclusione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#lavoro">Lavoro</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#rappresentazione">Rappresentazione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#vero_verita">Vero e verità</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#studio_osservazione">Studio e osservazione</term>
+                    <term type="themes" ref="coverlessTassonomia.xml#ismi">Ismi letterari</term>
+                </keywords>
+            </textClass>
+            <creation>
+                <date when="1879">1879</date> <!--perchè le due opere che recensisce sono state pubblicate tale anno-->
+            </creation>
+            <langUsage>
+                <language ident="it">Italiano</language>
+                <language ident="it-x-800">Italiano di fine Ottocento</language>
+                <language ident="fr">Francese</language>
+                <language ident="en">Inglese</language>
+            </langUsage>
+        </profileDesc>
+
+        <revisionDesc>
+            <change when="2026-10" resp="#FO">First draft Ottobre 2026</change>
+            <change when="2026-11" resp="#FO">Final draft Novembre 2026</change>
+        </revisionDesc>
+    </teiHeader>
+    <facsimile>
+        <surface xml:id="surface_p31">
+            <graphic url='articoli/Farfalla_1879_5_5_31.tif' width='3329.4px' height='5070.4px' />
+            <zone xml:id="zona_titolo" ulx="416" uly="347" lrx="1689" lry="667" />
+            <zone xml:id="zona_primo_divisorio" ulx="880" uly="694" lrx="1231" lry="733" />
+            <zone xml:id="zona_sottotitolo" ulx="543" uly="805" lrx="1578" lry="870" />
+            <zone xml:id="zona_secondo_divisorio" ulx="941" uly="898" lrx="1179" lry="919" />
+            <zone xml:id="zona_continuazione" ulx="819" uly="990" lrx="1300" lry="1050" />
+            <zone xml:id="zona_testo_prima_colonna_31" ulx="405" uly="1105" lrx="1691" lry="4182" />
+            <zone xml:id="zona_note_pie_di_pagina" ulx="433" uly="4290" lrx="1671" lry="4531" />
+            <zone xml:id="zona_testo_seconda_colonna_31" ulx="1739" uly="339" lrx="3029" lry="4528" />
+        </surface>
+        <surface xml:id="surface_p32">
+            <graphic url='articoli/Farfalla_1879_5_5_32.tif' width='3318.4px' height='5096.4px' />
+            <zone xml:id="zona_testo_prima_colonna_32" ulx="379" uly="375" lrx="1642" lry="3112" />
+            <zone xml:id="zona_trailer_32" ulx="450" uly="3129" lrx="1177" lry="3203" />
+            <zone xml:id="zona_firma_32" ulx="1166" uly="3214" lrx="1580" lry="3362" />
+        </surface>
+    </facsimile>
+    <text type="recensione">
+        <body>
+            <pb n="31" xml:id="Farfalla_1879_5_5_31" facs="#surface_p31"/>
+            <cb n="1" xml:id="col_1-p.31"/>
+            <div type="intestazione">
+                <head type="main" facs="#zona_titolo"><persName type="real" ref="coverlessListPerson.xml#julesValles" rend="gothic">Giulio Vallès</persName><lb/><title ref="coverlessListWork.xml#refrattari" rend="uppercase">I REFRATTARI</title>
+                    <note type="footnote" rend="first-line-indented" facs="#zona_note_pie_di_pagina"><hi><persName type="real" ref="coverlessListPerson.xml#julesValles">Giulio Vallès</persName>, <title ref="coverlessListWork.xml#refrattari" rend="italic">I Refrattari</title>, traduzione italiana, con prefazione del <persName type="real" ref="coverlessListPerson.xml#feliceCameroni">Pessimista</persName>. Seconda edizione. — <placeName type="real" ref="coverlessListPlace.xml#MI">Milano</placeName>, <orgName type="publisher" ref="coverlessListOrganization.xml#bignami"><choice><abbr>C<am>.</am></abbr><expan resp="#FO">C<ex>arlo</ex></expan></choice> Bignami e <choice><abbr>Comp<am>.</am></abbr><expan resp="#FO">Comp<ex>agnia</ex></expan></choice></orgName> Prezzo <choice><abbr>L<am>.</am></abbr><expan resp="#FO">L<ex>ire</ex></expan></choice> 2.</hi></note> 
+                    <hi rend="uppercase">E</hi> <title ref="coverlessListWork.xml#jacquesvingtras" rend="uppercase">JACQUES VINGTRAS</title>
+                    <note type="footnote" rend="first-line-indented" facs="#zona_note_pie_di_pagina"><hi><persName type="real" ref="coverlessListPerson.xml#julesValles">Jean la Rue</persName>, <title ref="coverlessListWork.xml#jacquesvingtras" rend="italic">Jacques Vingtras</title>, — <placeName type="real" ref="coverlessListPlace.xml#PAR">Paris</placeName>, <orgName type="publisher" ref="coverlessListOrganization.xml#charpentier">Charpentier</orgName>. Prezzo <choice><abbr>L<am>.</am></abbr><expan resp="#FO">L<ex>ire</ex></expan></choice> 3.50.</hi></note>
+                </head>
+                <metamark function="sectionDivider" facs="#zona_primo_divisorio">~~~~~~</metamark>
+                <head type="subtitle" facs="#zona_sottotitolo"><hi rend="uppercase">CENNI BIOGRAFICI E CRITICI DEL</hi> <persName type="real" ref="coverlessListPerson.xml#feliceCameroni" rend="italic">Pessimista</persName></head>
+                <metamark function="sectionDivider" facs="#zona_secondo_divisorio">~~~</metamark>
+                <p rend="italic" facs="#zona_continuazione">
+                    Continuazione al <choice><abbr>N<am>.</am></abbr><expan resp="#FO">N<ex>umero</ex></expan></choice> 2.
+                </p>
+            </div>
+            <div type="text" facs="#zona_testo_prima_colonna_31 #zona_testo_seconda_colonna_31 #zona_testo_prima_colonna_32">
+                <p xml:id="p_1" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    <hi rend="initial">N</hi>el capolavoro di <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName>, <persName type="real" ref="coverlessListPerson.xml#refrattari" rend="italic">i refrattari</persName> li vediamo vender la camicia per un pezzo di pane; calzare, in mancanza d'altro, stivaletti da donna; rifiutare il saluto per <choice><orig>non istaccare</orig><reg>non staccare</reg></choice> dal cappello le logore tese; dissimulare agli altri ed a loro stessi gli strazi della <term type="verbum" subtype="evoluzione_sociale">miseria</term>; subirla come una fantasia e cercare nello stoicismo quel coraggio e quella virtù, che li deve trascinare all'<choice><orig>ospitale</orig><reg>ospedale</reg></choice>.
+                </p>
+                <p xml:id="p_2" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    Li vediamo questi avvocati, questi medici, questi poeti, questi filosofi, questi commediografi, questi giornalisti, <choice><orig>desinare</orig><reg>mangiare</reg></choice> presso la <choice><orig>lattivendola</orig><reg>lattaia</reg></choice> con tre soldi, <choice><orig>gironzare</orig><reg>gironzolare</reg></choice> sulla neve <choice><orig>colla</orig><reg>con la</reg></choice> <term type="verbum" subtype="evoluzione_sociale">fame</term> nello stomaco e l'ardore nella mente, morire <choice><orig>d'inanizione</orig><reg>di fame</reg></choice> in una soffitta, lasciando come spoglia al proprietario, non pagato, un <term type="forma_letteraria" subtype="genere_letterario">volume</term> di <persName type="real" ref="coverlessListPerson.xml#pierreJosephProudhon">Proudhon</persName>, gli <title ref="coverlessListWork.xml#chatiments" rend="italic" xml:lang="fr">Châtiments</title> di <persName type="real" ref="coverlessListPerson.xml#victorMarieHugo">Hugo</persName>, od un manoscritto sull'ordinamento economico del genere umano.
+                </p>
+                <p xml:id="p_3" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    Quanta <term type="verbum" subtype="vero_verita">verità</term> nelle tetre pagine, in cui <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> dipinge <persName type="real" ref="coverlessListPerson.xml#refrattari" rend="italic">i refrattari</persName>, che cercano riposo fra le tombe dei cimiteri e consumano la notte, o nelle fangose vie di <placeName type="real" ref="coverlessListPlace.xml#PAR">Parigi</placeName>, o in una sala da <choice><orig>giuoco</orig><reg>gioco</reg></choice>, fingendosi <foreign xml:lang="fr" rend="italic">parieurs</foreign>, o sulla poltrona d'un amico, che non teme sporcare i suoi mobili coi cenci del compagno di studio! Ed i professori di liceo profetizzavano la presidenza d'un tribunale, od un portafogli da ministro... per questi <persName type="real" ref="coverlessListPerson.xml#refrattari" rend="italic">refrattari</persName>!
+                </p>
+                <p xml:id="p_4" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    Li vediamo invidiare le fatiche dei muratori e dei facchini; chiedere un posto da pedagogo e non ottenerlo, per mancanza di camicia; farsi arrestare per aver cercato lavoro senza la medaglia ed il libretto d'operaio.
+                </p>
+                <p xml:id="p_5" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    Oggi scrivono in un giornale di mode, domani s'occupano di chimica in un'enciclopedia. Compongono <term type="forma_letteraria" subtype="genere_letterario">romanzi</term> e <term type="forma_letteraria" subtype="genere_letterario">commedie</term>, <term type="forma_letteraria" subtype="genere_letterario">elegie</term> e <term type="forma_letteraria" subtype="genere_letterario">prediche</term>, <term type="forma_letteraria" subtype="genere_letterario">canzoni gaie</term> e <term type="forma_letteraria" subtype="genere_letterario">necrologie</term>; professano l'industria dei <foreign xml:lang="fr" rend="italic">passeurs</foreign> e quella dei <foreign xml:lang="fr" rend="italic">bondieusards</foreign>, conducente la prima alla Corte d'<choice><orig>Assisie</orig><reg>Assisi</reg></choice> e la seconda in sagrestia.
+                </p>
+                <p xml:id="p_6" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    La <title ref="coverlessListWork.xml#scenesVieBoheme" rend="italic" xml:lang="fr">Bohéme</title> di <persName type="real" ref="coverlessListPerson.xml#henriMurger">Mürger</persName> sta ai <title ref="coverlessListWork.xml#refrattari" rend="italic">Refrattari</title> di <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName>, come il sorriso all'imprecazione. <rs type="work" ref="coverlessListWork.xml#scenesVieBoheme">La prima</rs> è il <term type="forma_letteraria" subtype="genere_letterario">ditirambo</term> della <term type="forma_letteraria" subtype="ismi">scapigliatura</term>, <rs type="work" ref="coverlessListWork.xml#refrattari">i secondi</rs> ne costituiscono il <term type="stile" subtype="lessico">martirologio</term>.
+                </p>
+                <p xml:id="p_7" facs="#zona_testo_prima_colonna_31" rend="first-line-indented">
+                    È nei due capitoli <title level="a" ref="coverlessListWork.xml#refrattari" rend="italic">I Refrattari</title> ed <title level="a" ref="coverlessListWork.xml#refrattari" rend="italic">I Morti</title>, che <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> tratteggia in tutta la loro <term type="verbum" subtype="rappresentazione">evidenza</term> i dolori senza grandezza, i supplizi senza gloria, la morte ignorata.
+                </p>
+                <cb n="2" xml:id="col_2-p.31"/>
+                <p xml:id="p_8" facs="#zona_testo_seconda_colonna_31" rend="first-line-indented">
+                    Se non muoiono all'<choice><orig>ospitale</orig><reg>ospedale</reg></choice>, uccisi dalla <term type="verbum" subtype="evoluzione_sociale">fame</term> e dalle sventure, i <foreign xml:lang="fr" rend="italic">déclassés</foreign> si nascondono in un villaggio, associando l'impiego del maestro a quello dell'organista, oppure emigrano in <placeName type="real" ref="coverlessListPlace.xml#US">America</placeName>, in cerca d'oro e di libertà.
+                </p>
+                <p xml:id="p_9" facs="#zona_testo_seconda_colonna_31" rend="first-line-indented">
+                    <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName> ne conobbe molti di questi <rs type="group" ref="coverlessListPerson.xml#refrattari" subtype="real" rend="italic">irregolari</rs> e ne volle mostrare alcuni, <q rend="italic" resp="#FO">per far riflettere i temerari e spaventare i felici</q>.
+                </p>
+                <p xml:id="p_10" facs="#zona_testo_seconda_colonna_31" rend="first-line-indented">
+                    <persName type="real" ref="coverlessListPerson.xml#fontanCrusoe">Fontan Crusoe</persName> tanto piccino, che tutti i <foreign xml:lang="fr" rend="italic">gilets</foreign> potevano servirgli da <foreign xml:lang="fr" rend="italic">paletot</foreign>, recatosi a <placeName type="real" ref="coverlessListPlace.xml#PAR">Parigi</placeName> per diventar celebre come <persName type="real" ref="coverlessListPerson.xml#victorMarieHugo">Hugo</persName>, comincia la sua gloriosa carriera col vendere persino l'unica camicia rimastagli, e la continua col <choice><orig>desinare</orig><reg>mangiare</reg></choice> a tre soldi. Durante il giorno, va girando per <placeName type="real" ref="coverlessListPlace.xml#PAR">Parigi</placeName> in caccia di qualche pezzo di pane perduto sul lastrico, o gettato a terra dai ragazzi; nella sera, studia trattati di chimica, per conoscere il grado alimentare dei legumi. Dorme nascosto in un sottoscala, o presso il tronco d'un albero, sopra il portafogli contenente le <hi rend="italic">sue opere</hi> edite ed inedite! Esercita ogni mestiere: garzone da droghiere, direttore, proprietario, redattore e gerente del <title type="fictional" level="j" ref="coverlessListWork.xml#boheme" rend="italic" xml:lang="fr">Bohéme</title>. Della miseria conosce tutti i gradi; eppure mai un lamento! Ecco un secondo <persName type="real" ref="coverlessListPerson.xml#refrattari" rend="italic">refrattario</persName> in <persName type="real" ref="coverlessListPerson.xml#poupelin" rend="italic">Poupelin</persName>, un eccentrico, il quale crede d'aver creato l'Impero. Se non la presidenza del Consiglio, egli aspetta almeno il posto di sotto controllore provvisorio in un ufficio. Fra tanti <rs type="group" subtype="real" ref="coverlessListPerson.xml#refrattari" rend="italic">faziosi</rs>, com'è comica la macchietta d'un maniaco <choice><orig>pel</orig><reg>per il</reg></choice> trono... e qual trono!... Se il cittadino <persName type="real" ref="coverlessListPerson.xml#carloLuigiNapoleoneBonaparte">Luigi Buonaparte</persName> divenne imperatore dei francesi, lo si deve all'appoggio di <persName type="real" ref="coverlessListPerson.xml#poupelin">Poupelin</persName>, che gli sacrificò tutto: vigne, casolari e la quiete campestre. <choice><orig>Pur troppo</orig><reg>Purtroppo</reg></choice>, <choice><orig>ad onta de'</orig><reg>nonostante i</reg></choice> suoi zelanti <choice><orig>servigi</orig><reg>servizi</reg></choice>, non fu mai chiamato a formar parte d'alcuna combinazione ministeriale: i <persName type="real" ref="coverlessListPerson.xml#charlesAugusteLouisJosephDeMorny">Morny</persName> ed i <persName type="real" ref="coverlessListPerson.xml#jeanGilbertVictorFialin">Persigny</persName> ne temevano il primato. Disgustato dell'ingratitudine ufficiale, cerca un compenso nella pubblica opinione, estorcendo a tutti quanti lo avvicinano attestati della sua erudizione, moralità, continenza e bontà di cuore. Come maestro elementare, le <hi rend="italic">sue carte</hi> lo qualificano dotato di grande appetito, eredità della professione di cuoco da lui esercitata con lustro. E dire che l'Impero rovinò senza pagargli il proprio debito! Pretendeva <choice><orig>sì</orig><reg>così</reg></choice> poco, <persName type="real" ref="coverlessListPerson.xml#poupelin">Poupelin</persName>!
+                </p>
+                <p xml:id="p_11" facs="#zona_testo_seconda_colonna_31" rend="first-line-indented">
+                    <choice><orig>Pel</orig><reg>Per</reg></choice> terzo ci presenta <persName type="real" ref="coverlessListPerson.xml#chaque">Chaque</persName>, studente in legge, capitano dei volontari in <placeName type="real" ref="coverlessListPlace.xml#GR">Grecia</placeName>, collaboratore della <title level="j" ref="coverlessListWork.xml#revueDeuxMondes" rend="italic" xml:lang="fr">Revue des deux mondes</title>, <foreign xml:lang="en" rend="italic">reporter</foreign> dalla <orgName type="university" ref="coverlessListOrganization.xml#sorbona">Sorbona</orgName> a 50 lire al mese, professore a <placeName type="real" ref="coverlessListPlace.xml#puducherry">Pondichéry</placeName>, commensale dei sergenti nelle caserme, di cui tiene la contabilità, Mercurio dei collegiali che leggono i giornali incendiari, frequentatore assiduo delle sinagoghe, delle chiese evangeliche e delle sagrestie, oratore nel cimitero di <placeName type="real" ref="coverlessListPlace.xml#Parnaso">Monte Parnaso</placeName>. Nel cappello sdrucito porta una scatola di latta, contenente il <choice><orig>desinare</orig><reg>pranzo</reg></choice>, nelle tasche qualche pezzo di formaggio. I suoi calzoni formavano parte, un giorno, dell'uniforme d'un prefetto. Nei momenti d'ozio, lasciatigli dalle svariate sue occupazioni, affila i rasoi.
+                </p>
+                <p xml:id="p_12" facs="#zona_testo_seconda_colonna_31 #zona_testo_prima_colonna_32" rend="first-line-indented">
+                    Il capitolo dedicato a <persName type="real" ref="coverlessListPerson.xml#jeanBaptisteGustavePlanche">Gustavo Planche</persName>, il celebre critico della <title level="j" ref="coverlessListWork.xml#revueDeuxMondes" rend="italic" xml:lang="fr">Revue des deux mondes</title>, morto come <persName type="real" ref="coverlessListPerson.xml#henriMurger">Mürger</persName> all'<choice><orig>ospitale</orig><reg>ospedale</reg></choice>, non è soltanto un bel lavoro, ma altresì una rivendicazione. Nessuno meglio di <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName>, il calunniato dell'oggi, poteva 
+                    <w lemma="celebrare">ce
+                        <pb n="32" xml:id="Farfalla_1879_5_5_32" facs="#surface_p32"/>
+                        <cb n="3" xml:id="col_1-p.32"/>
+                    lebrare</w> 
+                    la memoria di <persName type="real" ref="coverlessListPerson.xml#jeanBaptisteGustavePlanche">Planche</persName>, il calunniato <choice><orig>d'jeri</orig><reg>di ieri</reg></choice>.
+                </p>
+                <p xml:id="p_13" facs="#zona_testo_prima_colonna_32" rend="first-line-indented">
+                    Al <rs type="person" ref="coverlessListPerson.xml#jeanBaptisteGustavePlanche" rend="italic">refrattario illustre</rs> tengono compagnia due ignoti, <persName type="real" ref="coverlessListPerson.xml#cussot">Cussot</persName> e <persName type="real" ref="coverlessListPerson.xml#leclerc">Leclerc</persName>, due vittime della <term type="verbum" subtype="evoluzione_sociale">miseria</term>, due robusti ingegni uccisi dal dolore. <rs type="person" ref="coverlessListPerson.xml#cussot">Il primo</rs> muore il giorno, in cui la sorte permette al suo stomaco di funzionare, dopo tanti anni di riposo coatto; <rs type="person" ref="coverlessListPerson.xml#leclerc">il secondo</rs> <choice><orig>s'appicca</orig><reg>si impicca</reg></choice> nel <placeName type="real" ref="coverlessListPlace.xml#pereLachaise">cimitero del Père-Lachaise</placeName>, non riconosciuto <choice><orig>da'</orig><reg>dai</reg></choice> suoi parenti, e senza la postuma gloria del suicida <persName type="real" ref="coverlessListPerson.xml#gerardDeNerval">Gerard De Nerval</persName>.
+                </p>
+                <p xml:id="p_14" facs="#zona_testo_prima_colonna_32" rend="first-line-indented">
+                    Su quella lugubre storia del <title level="a" ref="coverlessListWork.xml#refrattari" rend="italic">Baccelliere gigante</title>, che ha tutta l'impronta della <term type="verbum" subtype="vero_verita">verità sorpresa nel fatto</term>, non oso dir parola, perché temerei scemare la profonda impressione, ch'essa dovrebbe esercitare sui lettori. A mio avviso, la letteratura contemporanea <choice><orig>novera</orig><reg>annovera</reg></choice> poche pagine, le quali riproducano <choice><orig>sì</orig><reg>così</reg></choice> esattamente la vita della <foreign xml:lang="fr" rend="italic">bohème</foreign>, che sulle piazze e nelle fiere, si sferza le reni, solleva masse pesanti, <hi rend="italic">fa la pertica</hi>, spicca salti <hi rend="italic">mortali</hi> ed espone nani e colossi, selvaggi dipinti e mostri <hi rend="italic">non mai visti</hi>.
+                </p>
+                <p xml:id="p_15" facs="#zona_testo_prima_colonna_32" rend="first-line-indented">
+                    Mentre ci crediamo originali, le <choice><orig>gioje</orig><reg>gioie</reg></choice> ed i dolori, le vendette e le risa, le passioni e le colpe, tutto in noi è copiato, riprodotto sui <foreign xml:lang="fr" rend="italic">clichés</foreign> delle opere a noi predilette. <quote>«Espressione convinta, o disperata, esclama <persName type="real" ref="coverlessListPerson.xml#julesValles">Vallès</persName>, gaia o funebre, che fa ridere o piangere, il libro vi domina! Esso vi segue dalle ginocchia della madre sui banchi della scuola, dalla scuola all'università, dall'università all'armata, al palazzo, al foro, sino al letto di morte, e là secondo il volume <choice><orig>sfogliazzato</orig><reg>sfogliato distrattamente</reg></choice> durante la vita, avrete l'ultima ora cristiana od atea, codarda o coraggiosa.»</quote> Passa egli quindi in rivista i libri, che destano di solito le più durature impressioni nelle diverse fasi della esistenza, da <rs type="work" ref="coverlessListWork.xml#robinsonCrusoe">Robinson</rs> a <persName type="real" ref="coverlessListPerson.xml#honoreDeBalzac">Balzac</persName>, da <persName type="real" ref="coverlessListPerson.xml#jeanBart">Jean Bart</persName> a <persName type="real" ref="coverlessListPerson.xml#henriMurger">Mürger</persName>, da <persName type="real" ref="coverlessListPerson.xml#georgeGordonByron">Byron</persName> a <persName type="real" ref="coverlessListPerson.xml#alfredDeMusset">Musset</persName>, da <persName type="real" ref="coverlessListPerson.xml#walterScott">Walter Scott</persName> a <persName type="real" ref="coverlessListPerson.xml#alexandreDumasFiglio">Dumas figlio</persName>. <choice><orig>Collo <hi rend="italic">specillo</hi></orig><reg>Con la sonda</reg></choice> della chirurgia tocca le piaghe aperte dalla letteratura in tutti, o quasi tutti questi cercatori di pericoli, difensori di vessilli, apostoli, tribuni, soldati, vincitori, vinti, martiri della società, <title level="a" ref="coverlessListWork.xml#refrattari" rend="italic">vittime del libro</title>, insomma!
+                </p>
+            </div>
+
+            <div type="closer">
+                <p rend="italic" facs="#zona_trailer_32">
+                    (Al prossimo <choice><abbr>num<am>.</am></abbr><expan resp="#FO">num<ex>ero</ex></expan></choice> la fine).
+                </p>
+                <lb/>
+                <signed facs="#zona_firma_32"><persName type="real" ref="coverlessListPerson.xml#feliceCameroni" rend="italic">Pessimista</persName>.</signed>
+            </div>
+        </body>
+    </text>
+
+</TEI>

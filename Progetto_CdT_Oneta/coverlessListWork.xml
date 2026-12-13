@@ -1,0 +1,327 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>
+					Lista di entità nominate per i testi codificati in COVerLeSS: le opere del Verismo
+				</title>
+				<respStmt>
+					<resp>Conversione TEI P5</resp>
+					<persName xml:id="FO">Federico Oneta</persName>
+				</respStmt>
+			</titleStmt>
+			<editionStmt>
+				<edition n="1">Digital edition - <date when="2026-10">October 2026</date></edition>
+				<respStmt>
+					<resp>Digital edition project coordineted by</resp>
+					<name xml:id="DS">Daria Spampinato</name>
+					<name xml:id="ADS">Antonio Di Silvestro</name>
+				</respStmt>
+				<respStmt>
+					<resp>Encoding model by</resp>
+					<name resp="#DS">Daria Spampinato</name>
+					<name xml:id="LM">Laura Mazzagufo</name>
+					<name xml:id="AMDG">Angelo Mario Del Grosso</name>
+					<name xml:id="DB">Denise Bruno</name>
+				</respStmt>
+				<funder>NextGenerationEU</funder>
+				<funder>Ministero dell'Università e della Ricerca</funder>
+				<funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+				<funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle Ricerche</funder>
+				<funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+			</editionStmt>
+			<publicationStmt>
+				<!-- Dati di diffusione e distribuzione dell'edizione -->
+                <authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+                <authority ref="coverlessListOrganization.xml#UniCT">Università di Catania</authority>
+                <date when="2025">2025</date>
+                <availability status="free">
+                    <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+                </availability>
+                <idno type="filename">coverlessListWork.xml</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<p>Born digital.</p>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<listBibl xml:id="bibliografiaPrimaria"> 
+				<biblStruct xml:id="assommoir">
+					<monogr>
+						<title level="m">L'Assommoir</title>
+						<author ref="coverlessListPerson.xml#emileZola">Émile Zola</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1877">1877</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.treccani.it/enciclopedia/l-assommoir/">
+						<p>Romanzo (1877) dello scrittore francese É. Zola. Settimo del ciclo dei Rougon-Macquart, vi si narra la vita e la fine misera della lavandaia Gervaise e del marito Coupeau.</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="lacuree">
+					<monogr>
+						<title level="m">La Curée</title>
+						<author ref="coverlessListPerson.xml#emileZola">Émile Zola</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1871">1871</date>
+						</imprint>
+					</monogr>
+					<note>
+						<p>Secondo romanzo del ciclo dei Rougon-Macquart, focalizzato sulla speculazione edilizia parigina sotto il Secondo Impero e sulla corruzione della borghesia arricchita.</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="ventredeparis">
+					<monogr>
+						<title level="m">Ventre de Paris</title>
+						<author ref="coverlessListPerson.xml#emileZola">Émile Zola</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1873">1873</date>
+						</imprint>
+					</monogr>
+					<note>
+						<p>Terzo romanzo del ciclo dei Rougon-Macquart, celebre per le sue vivide descrizioni delle Halles (i grandi mercati coperti di Parigi) e per l'indagine dello scontro tra classi abbienti ("i grassi") e classi povere ("i magri").</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="rougonmacquart">
+					<monogr>
+						<title level="s">Les Rougon-Macquart</title>
+						<author ref="coverlessListPerson.xml#emileZola">Émile Zola</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date from="1871" to="1893">1871-1893</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.treccani.it/enciclopedia/les-rougon-macquart/"><p>Ciclo di 20 romanzi (1871-93) dello scrittore fr. É. Zola, nei quali l'autore ha inteso scrivere la storia naturale e sociale di una famiglia sotto il Secondo Impero.</p></note>
+				</biblStruct>
+				<biblStruct type="raccoltaDiArticoli" xml:id="refrattari">
+					<monogr>
+						<author ref="coverlessListPerson.xml#julesValles">Giulio Vallès</author>
+						<title type="main" level="m">I Refrattari</title>
+						<imprint>
+							<publisher ref="coverlessListOrganization.xml#bignami">C. Bignami e Comp.</publisher>
+							<pubPlace ref="coverlessListPlace.xml#MI">Milano</pubPlace>
+							<date when="1879">1879</date>							
+						</imprint>
+					</monogr>
+					<note source="https://liberliber.it/autori/autori-v/jules-valles/i-refrattari/">
+						<p>Seconda edizione italiana del volume contenente diversi articoli scritti da Giulio Vallès in vari periodi e raccolti nel 1865. Felice Cameroni (con lo pseudonimo “Il Pessimista”) ne iniziò la traduzione pubblicando questi articoli tra il 1871 e il 1872.</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="jacquesvingtras" >
+					<monogr>
+						<title level="m" type="main">Jacques Vingtras</title>
+						<title type="uniform" xml:lang="fr">L'enfant</title> <!--titolo con cui è conosciuta oggi l'opera--> 
+						<author ref="coverlessListPerson.xml#julesValles">Jean La Rue</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1879">1879</date>
+						</imprint>
+					</monogr>
+					<note source="https://it.wikisource.org/wiki/Autore:Jules_Vall%C3%A8s">
+						<p>Primo volume della trilogia autobiografica di Jules Vallès – a cui faranno seguito Le bachelier (1881) e l'opera postuma L'insurgé (1886) –, L'enfant fu edito per la prima volta nel 1879 sotto lo pseudonimo di Jean La Rue. Il testo apparve originariamente con il titolo Jacques Vingtras (denominazione oggi impiegata per designare l'intero ciclo), per poi affermarsi definitivamente con l'odierna intitolazione.</p>
+					</note>
+				</biblStruct>
+			</listBibl>
+
+			<listBibl xml:id="bibliografiaSecondaria"> 				
+				<biblStruct xml:id="chatiments" type="saggio">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Les Châtiments</title>
+						<title type="alternative" xml:lang="it">I castighi</title> <!-- titolo con cui è conosciuta in italia oggi-->
+						<author ref="coverlessListPerson.xml#victorMarieHugo">Victor Hugo</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#BRU">Bruxelles</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#henriSamuel">Henri Samuel et Cie</publisher>
+							<date when="1853">1853</date>
+						</imprint>
+					</monogr>
+				</biblStruct>
+				
+				<biblStruct xml:id="scenesVieBoheme" type="saggio">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Scènes de la vie de bohème</title>
+						<title type="alternative">Bohéme</title> <!--titolo come indicata nel testo dell'articolo-->
+						<author ref="coverlessListPerson.xml#henriMurger">Henri Murger</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<date when="1851">1851</date>
+						</imprint>
+					</monogr>
+					<note source="https://it.wikipedia.org/wiki/Scene_della_vita_di_Boh%C3%A8me">
+						<p>Romanzo dello scrittore francese Henri Murger, pubblicato per la prima volta in Francia nel 1851. Il romanzo è stato tradotto anche con il titolo Scene di vita della Bohème. Tratta della vita degli artisti poveri parigini.</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="boheme" type="fictional">
+					<monogr>
+						<title level="j">Bohème</title>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<date>unknown</date>
+						</imprint>
+					</monogr>
+					<note><p>Giornale diretto, redatto e gestito da Fontan-Crusoé secondo il ritratto di Vallès.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="revueDeuxMondes" type="rivista">
+					<monogr>
+						<title level="j" xml:lang="fr">Revue des deux Mondes</title>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<date from="1829">dal 1829</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.treccani.it/enciclopedia/revue-des-deux-mondes/">
+						<p>Rivista letteraria e politica francese, la più antica europea ancora in attività, fondata a Parigi il 1º agosto 1829.</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="robinsonCrusoe" type="romanzo">
+					<monogr>
+						<title level="m" type="main">La vita e le strane sorprendenti avventure di Robinson Crusoe</title>
+						<title type="alternative">Robinson Crusoe</title>
+						<author ref="coverlessListPerson.xml#danielDefoe">Daniel Defoe</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#LON">Londra</pubPlace>
+							<date when="1719">1719</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.treccani.it/enciclopedia/robinson-crusoe_(Enciclopedia-dei-ragazzi)/">
+						<p>Scritto nel 1719 da Daniel Defoe, *Robinson Crusoe* è il capolavoro della letteratura d'avventura che narra la storia del naufrago più famoso di sempre, capace di sopravvivere per oltre ventotto anni su un'isola deserta grazie alla propria ingegnosità.</p>
+					</note>
+				</biblStruct>
+				<biblStruct xml:id="martinTrovatello" type="romanzo">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Martin, l'enfant trouvé</title>
+						<title type="alternative" xml:lang="it">Martino il trovatello</title>
+						<author ref="coverlessListPerson.xml#eugeneSue">Eugène Sue</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>							
+							<date from="1846" to="1847">1846-1847</date>
+						</imprint>
+					</monogr>
+					<note source="https://catalogue.bnf.fr/ark:/12148/cb314189255"><p>Romanzo pubblicato a puntate nel 1846-1847 e successivamente in dodici volumi.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="petitChose" type="romanzo">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Le Petit Chose</title>
+						<author ref="coverlessListPerson.xml#alphonseDaudet">Alphonse Daudet</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#hetzel">J. Hetzel</publisher>
+							<date when="1868">1868</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.wikidata.org/wiki/Q1057575"><p>Romanzo di Alphonse Daudet.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="soeurPhilomene" type="romanzo">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Sœur Philomène</title>
+						<author ref="coverlessListPerson.xml#fratelliDeGoncourt">Edmond e Jules de Goncourt</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#bourdilliat">A. Bourdilliat</publisher>
+							<date when="1861">1861</date>
+						</imprint>
+					</monogr>
+					<note source="https://catalogue.bnf.fr/ark:/12148/cb30521333p"><p>Romanzo dei fratelli Goncourt, pubblicato a Parigi da A. Bourdilliat nel 1861.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="pageAmour" type="romanzo">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Une page d'amour</title>
+						<author ref="coverlessListPerson.xml#emileZola">Émile Zola</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1878">1878</date>
+						</imprint>
+					</monogr>
+					<note source="https://catalogue.bnf.fr/ark:/12148/cb41693142f"><p>Romanzo del ciclo dei Rougon-Macquart di Emile Zola, pubblicato a Parigi da Charpentier nel 1878.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="soeursVatard" type="romanzo">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Les Sœurs Vatard</title>
+						<author ref="coverlessListPerson.xml#jorisKarlHuysmans">Joris-Karl Huysmans</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1879">1879</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.wikidata.org/wiki/Q6530020"><p>Romanzo di Joris-Karl Huysmans.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="vicesParisiens" type="raccoltaDiRomanzi">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Vices parisiens</title>
+						<author ref="coverlessListPerson.xml#vastRicouard">Vast-Ricouard</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace> 
+							<date from="1879" to="1880">1879-1880</date>
+						</imprint>
+					</monogr>
+					<note source="https://catalogue.bnf.fr/ark:/12148/cb312149324"><p>Opera di Vast-Ricouard, pubblicata a Parigi da Derveaux in tre serie tra il 1879 e il 1880.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="contesNinon" type="raccoltaDiRacconti">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Contes à Ninon</title>
+						<author ref="coverlessListPerson.xml#emileZola">Émile Zola</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#lacroix">A. Lacroix</publisher>
+							<date when="1864">1864</date>
+						</imprint>
+					</monogr>
+					<note source="https://fr.wikisource.org/wiki/Contes_%C3%A0_Ninon"><p>Raccolta di racconti di Émile Zola.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="comedieHumaine" type="raccoltaDiNovelle">
+					<monogr>
+						<title level="s" type="main" xml:lang="fr">La Comédie humaine</title>
+						<author ref="coverlessListPerson.xml#honoreDeBalzac">Honoré de Balzac</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#furne">Furne</publisher>
+							<publisher ref="coverlessListOrganization.xml#dubochet">Dubochet</publisher>
+							<publisher ref="coverlessListOrganization.xml#hetzel">Hetzel</publisher>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date from="1842" to="1848">1842-1848</date>
+						</imprint>
+					</monogr>
+					<note source="https://www.maisondebalzac.paris.fr/collections/voir-au-musee/edition-originale-de-la-comedie-humaine"><p>Prima edizione collettiva delle opere di Balzac, pubblicata a Parigi da Furne, Dubochet, Hetzel e Paulin tra il 1842 e il 1848.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="monsieurMadameBebe" type="raccoltaDiRacconti">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Monsieur, Madame et Bébé</title>
+						<author ref="coverlessListPerson.xml#antoineGustaveDroz">Gustave Droz</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#hetzel">J. Hetzel</publisher>
+							<date when="1866">1866</date>
+						</imprint>
+					</monogr>
+					<note source="https://archive.org/details/monsieurmadameet00droz"><p>Raccolta di scene familiari nella quale compare il personaggio di Bébé.</p></note>
+				</biblStruct>
+				<biblStruct xml:id="leNabab" type="romanzo">
+					<monogr>
+						<title level="m" type="main" xml:lang="fr">Le Nabab</title>
+						<author ref="coverlessListPerson.xml#alphonseDaudet">Alphonse Daudet</author>
+						<imprint>
+							<pubPlace ref="coverlessListPlace.xml#PAR">Parigi</pubPlace>
+							<publisher ref="coverlessListOrganization.xml#charpentier">Charpentier</publisher>
+							<date when="1877">1877</date>
+						</imprint>
+					</monogr>
+					<note source="https://catalogue.bnf.fr/ark:/12148/cb388168430"><p>Romanzo di Alphonse Daudet, pubblicato a Parigi da G. Charpentier nel 1877.</p></note>
+				</biblStruct>
+			</listBibl>
+		</body>
+	</text>
+</TEI>

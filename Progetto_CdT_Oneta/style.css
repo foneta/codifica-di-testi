@@ -1,0 +1,163 @@
+/* Font e variabili */
+@import url('https://fonts.googleapis.com/css2?family=Gloock&family=Rokkitt:wght@400;700&display=swap');
+
+/* variabili di sistema */
+:root {
+    --colore-sfondo: #e9e4df; --colore-testo: #202526; --sfondo-header: #202526;
+    --accento-rosso: #8a4434; --accento-oro: #ae7133; --raggio-bordo: 8px;
+    --ombra-principale: 4px 4px 10px rgba(30, 61, 71, 0.3);
+    --colore-entita-persona: #f8b4b4; --colore-entita-luogo: #b7e4c7;
+    --colore-entita-organizzazione: #b6d4fe; --colore-entita-opera: #fff2a8;
+    --colore-verbum-evoluzione-sociale: #f4bd80; --colore-verbum-vero-verita: #c4a6e2;
+    --colore-verbum-rappresentazione: #e6a8c7; --colore-verbum-studio-osservazione: #79cfc4;
+    --colore-verbum-arti-visive: #b4d576;
+}
+
+/* Stili di base e layout della pagina */
+html { scroll-behavior: smooth; scroll-padding-top: 80px; font-size: 16px; }
+body { font-family: 'Rokkitt', serif; margin: 0; padding: 0; background-color: var(--colore-sfondo); color: var(--colore-testo); line-height: 1.7; font-size: 1.25rem; display: flex; flex-direction: column; min-height: 100vh; }
+a { text-decoration: none; }
+main { flex: 1; width: 100%; box-sizing: border-box; max-width: 1200px; margin: 40px auto 40px auto; padding: 0 20px; }
+h1 { font-family: 'Gloock', serif; font-size: min(6vw, 50px); color: var(--accento-rosso); border-bottom: 2px solid rgba(138, 68, 52, 0.2); padding-bottom: 15px; margin-top: 0; }
+h2, h3, h4 { font-family: 'Gloock', serif; color: var(--colore-testo); }
+section { padding-top: 20px; }
+.divisore-sezione { margin: 50px 0; border: 1px solid #ccc; }
+
+/* Superfici condivise dei pannelli */
+.pannello-testo, .legenda { background-color: #f9f9f9; border: 1px solid #ccc; border-radius: var(--raggio-bordo); box-shadow: var(--ombra-principale); }
+
+/* Presentazione della rivista */
+.sezione-intro { width: 90vw; box-sizing: border-box; margin-left: calc(50% - 45vw); margin-bottom: 40px; padding-top: 40px; }
+.colonna-img-rivista, .presentazione-rivista .colonna-img-rivista { flex: 0 0 35%; display: flex; justify-content: center; }
+.colonna-testo-rivista, .presentazione-rivista .colonna-testo-rivista { flex: 1; }
+.titolo-rivista-intro { color: var(--accento-rosso); font-size: 2.5rem; margin: 0 0 20px 0; font-family: 'Gloock', serif; }
+.copertina-rivista-intro { width: 65%; max-width: 300px; border-radius: 4px; box-shadow: 2px 4px 10px rgba(0,0,0,0.15); margin: 0 auto; display: block; cursor: zoom-in; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.copertina-rivista-intro:hover { transform: scale(1.05); box-shadow: 10px 10px 10px rgba(30, 61, 71, 0.6); }
+.presentazione-rivista { display: flex; align-items: center; gap: 40px; font-size: 1.35rem; line-height: 1.6; }
+.presentazione-rivista .titolo-rivista-intro { margin-top: 0; }
+.pulsante-copertina { width: 65%; max-width: 300px; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.pulsante-copertina .copertina-rivista-intro { width: 100%; }
+#il-progetto { width: 80vw; max-width: none; box-sizing: border-box; position: relative; left: 50%; transform: translateX(-50%); }
+@media (max-width: 700px) {
+    .presentazione-rivista { flex-direction: column; gap: 24px; }
+    .presentazione-rivista .colonna-img-rivista { flex-basis: auto; width: 100%; }
+}
+
+/* Articoli, impaginazione e citazioni */
+#bibliografia, #refrattari-1, #refrattari-2 { width: 90vw; max-width: none; box-sizing: border-box; position: relative; left: 50%; transform: translateX(-50%); }
+.intestazione-testo { text-align: center; margin-bottom: 20px; }
+.intestazione-testo .titolo-tei { text-align: center; margin-top: 0; font-family: 'Gloock', serif; font-size: 2rem; border-bottom: none;}
+.pannello-testo { padding: 40px 50px; font-size: 1.25rem; }
+.corpo-con-pagine { display: flex; gap: 40px; align-items: flex-start; }
+.colonna-pagine { flex: 0 0 25%; max-width: 25%; display: flex; flex-direction: column; gap: 40px; }
+.allineamento-pagine .colonna-pagine { gap: 0; }
+.allineamento-pagine .blocco-scansione { box-sizing: border-box; flex: 0 0 auto; }
+.allineamento-pagine .pulsante-pagina { position: sticky; top: var(--posizione-sticky, 6rem); display: block; }
+.pulsante-pagina { padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.colonna-pagine img { width: 100%; display: block; border: 1px solid #ccc; border-radius: var(--raggio-bordo); background: white; }
+.colonna-contenuto { flex: 1; min-width: 0; }
+@media (max-width: 850px) {
+    .corpo-con-pagine { flex-direction: column; }
+    .colonna-pagine { flex-basis: auto; max-width: 100%; width: 100%; }
+    .allineamento-pagine .colonna-pagine { gap: 40px; }
+    .allineamento-pagine .pulsante-pagina { position: static; }
+}
+/* Barra di navigazione */
+header { background-color: var(--sfondo-header); position: sticky; top: 0; z-index: 1000; box-shadow: var(--ombra-principale); }
+.nav-principale { display: flex; justify-content: space-between; align-items: center; width: 90vw; box-sizing: border-box; max-width: none; margin: 0 auto; padding: 0.75rem 0; }
+.logo { font-family: 'Gloock', serif; font-size: 2.2rem; font-weight: bold; color: white; cursor: pointer; transition: 0.3s; }
+.logo:hover { opacity: 0.8; }
+.logo span { color: var(--accento-oro); }
+.titolo-pagina-nav { flex: 1; color: white; text-align: center; font-family: 'Gloock', serif; font-size: 1.8rem; font-weight: normal; pointer-events: none; }
+.titolo-pagina-nav > span { pointer-events: auto; }
+.titolo-pagina-nav:focus-visible > span { outline: 2px solid white; outline-offset: 4px; border-radius: 2px; }
+.link-navigazione { flex: 0 1 auto; list-style: none; display: flex; justify-content: flex-end; align-items: center; margin: 0; padding: 0; flex-wrap: wrap; gap: 15px; }
+.link-navigazione li { margin: 0 0.5rem; }
+.link-navigazione a { color: var(--accento-oro); font-family: 'Gloock', serif; font-weight: bold; font-size: 1.2rem; transition: all 0.3s; cursor: pointer; padding: 8px 12px; }
+.link-navigazione a:hover { color: white; }
+.link-navigazione a.pagina-attiva { background-color: var(--accento-rosso); color: white !important; padding: 12px 20px; font-size: 1.35rem; border-radius: var(--raggio-bordo); box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+.link-navigazione a[href="#il-progetto"] { color: white; font-weight: normal; }
+@media (max-width: 850px) {
+    .nav-principale { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+    .titolo-pagina-nav { flex: 1; }
+    .link-navigazione { flex-basis: 100%; justify-content: center; }
+}
+
+/* Finestra modale per immagini */
+.modale { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(32, 37, 38, 0.8); }
+.modale.aperta { display: block; }
+.contenuto-modale { box-sizing: border-box; background-color: #f9f9f9; margin: 2vh auto; padding: 18px; border-radius: var(--raggio-bordo); border: 1px solid #ccc; width: fit-content; max-width: calc(100vw - 32px); line-height: 1.6; position: relative; max-height: 96vh; overflow-y: auto; font-size: 1.2rem; box-shadow: var(--ombra-principale); }
+.titolo-modale-piccolo { margin: 0 36px 12px; color: var(--colore-testo); }
+.img-modale { display: block; width: auto; max-width: calc(100vw - 72px); height: auto; object-fit: contain; border-radius: var(--raggio-bordo); border: 1px solid #ccc; margin: 0 auto; box-shadow: var(--ombra-principale); }
+.chiudi { position: absolute; top: 8px; right: 12px; color: #aaa; font-size: 35px; font-weight: bold; cursor: pointer; line-height: 1; border: 0; padding: 0; background: transparent; }
+.chiudi:hover { color: var(--accento-rosso); }
+.testo-centrato { text-align: center; }
+@media (max-width: 700px) {
+    .contenuto-modale { max-width: calc(100vw - 24px); margin: 2vh auto; padding: 12px; }
+    .img-modale { max-width: calc(100vw - 48px); max-height: calc(96vh - 80px); }
+    .titolo-modale-piccolo { margin-right: 36px; margin-left: 36px; }
+}
+/* Popup per entità e note */
+.popup-entita, .testo-nota { background: #E8E3DE; border: 1px solid var(--accento-rosso); border-radius: var(--raggio-bordo); box-shadow: var(--ombra-principale); }
+.ent-persona[data-ref], .ent-luogo[data-ref], .ent-org[data-ref], .ent-opera[data-ref] { position: relative; cursor: help; border-bottom: 1px dashed #000; }
+.popup-entita { display: none; position: absolute; z-index: 1002; top: calc(100% + 0.4rem); left: 0; width: min(22rem, calc(100vw - 2rem)); box-sizing: border-box; padding: 12px 16px; color: var(--colore-testo); font-family: 'Rokkitt', serif; font-size: 1rem; font-style: normal; font-weight: normal; line-height: 1.4; text-align: left; white-space: normal; }
+.ent-persona[data-ref]:hover > .popup-entita, .ent-persona[data-ref]:focus > .popup-entita, .ent-luogo[data-ref]:hover > .popup-entita, .ent-luogo[data-ref]:focus > .popup-entita, .ent-org[data-ref]:hover > .popup-entita, .ent-org[data-ref]:focus > .popup-entita, .ent-opera[data-ref]:hover > .popup-entita, .ent-opera[data-ref]:focus > .popup-entita { display: block; }
+.titolo-popup { display: block; margin-bottom: 5px; font-family: 'Gloock', serif; font-size: 1.1rem; }
+.riga-popup { display: block; margin-top: 4px; }
+.descrizione-popup { margin-top: 7px; }
+/* Legenda e pulsanti interattivi */
+.legenda { display: flex; gap: 15px; flex-wrap: wrap; align-items: center; justify-content: center; width: 100%; margin-top: 15px; margin-bottom: 30px; padding: 15px 25px 25px; border-top: 1px dashed #ccc; font-size: 1.2rem; }
+.legenda h2 { width: 100%; margin: 0; font-family: 'Gloock', serif; font-size: 2rem; text-align: left; }
+.legenda p { width: 100%; margin: 0; padding: 0; font-size: 1.25rem; color: var(--colore-testo); line-height: 1.4; text-align: left; }
+.pulsante-editoriale { padding: 10px 20px; border-radius: 5px; cursor: pointer; border: 1px solid transparent; transition: 0.3s ease; background: var(--colore-testo); user-select: none; font-weight: bold; color: white; font-family: 'Gloock', serif; font-size: 1.15rem; }
+.pulsante-editoriale:hover { transform: scale(1.05); box-shadow: var(--ombra-principale); background-color: var(--accento-oro); }
+.pulsante-editoriale.pulsante-attivo { background-color: var(--accento-rosso); color: white; }
+#alterna-abbr.pulsante-attivo { background-color: var(--colore-sfondo); color: forestgreen; }
+#alterna-orto.pulsante-attivo { background-color: var(--colore-sfondo); color: var(--accento-rosso); }
+#alterna-traduzione.pulsante-attivo { background-color: var(--colore-sfondo); color: blue; }
+#evidenzia-persone.pulsante-attivo { background-color: var(--colore-entita-persona); }
+#evidenzia-luoghi.pulsante-attivo { background-color: var(--colore-entita-luogo); }
+#evidenzia-org.pulsante-attivo { background-color: var(--colore-entita-organizzazione); }
+
+/* Varianti editoriali: abbreviazioni, ortografia e traduzione */
+.scelta-editoriale { position: relative; cursor: help; }
+.testo-abbr { border-bottom: 2px dashed var(--accento-rosso); }
+.testo-espansione { display: none; color: forestgreen; font-weight: bold; }
+body.mostra-espansioni .testo-abbr { display: none; }
+body.mostra-espansioni .testo-espansione { display: inline; }
+.testo-orig { display: inline; border-bottom: 2px dashed var(--accento-oro); }
+.testo-regol { display: none; color: var(--accento-rosso); font-weight: bold; }
+body.mostra-ortografia-moderna .testo-orig { display: none; }
+body.mostra-ortografia-moderna .testo-regol { display: inline; }
+body.mostra-francese [lang="fr"] { color: blue; font-weight: bold; }
+
+/* Note a piè di pagina */
+.richiamo-nota { display: inline; position: relative; cursor: help; }
+.testo-nota { display: none; position: absolute; z-index: 1001; top: calc(100% + 0.5rem); left: 0; width: min(22rem, calc(100vw - 2rem)); box-sizing: border-box; padding: 15px 20px; color: #000; font-family: 'Rokkitt', serif; font-size: 1.05rem; font-style: normal; font-weight: normal; line-height: 1.5; text-align: left; text-transform: none; }
+.richiamo-nota:hover > .testo-nota, .richiamo-nota:focus > .testo-nota { display: block; }
+.richiamo-nota:focus { outline: 1px dotted currentColor; }
+.nota{ font-weight: bold; margin-bottom: 0.5rem; }
+
+/* Chiusura e separatori */
+.chiusura { text-align: right; font-style: italic; font-weight: bold; color: #000; margin: 0; }
+.separatore { text-align: center; font-size: 2rem; margin: 20px 0; color: var(--colore-testo); }
+
+/* Footer */
+footer { text-align: center; padding: 30px; background-color: rgba(255, 255, 255, 0.8); color: var(--colore-testo); font-size: 1.1rem; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2); width: 100%; box-sizing: border-box; margin-top: auto; }
+/* Colori attivati dai pulsanti di evidenziazione */
+body.evidenzia-persone .ent-persona { background-color: var(--colore-entita-persona); border-radius: 4px; }
+body.evidenzia-luoghi .ent-luogo { background-color: var(--colore-entita-luogo); border-radius: 4px; }
+body.evidenzia-org .ent-org { background-color: var(--colore-entita-organizzazione); border-radius: 4px; }
+body.evidenzia-opere .ent-opera { background-color: var(--colore-entita-opera); border-radius: 4px; }
+body.evidenzia-verbum-evoluzione_sociale .term-verbum-evoluzione_sociale { background-color: var(--colore-verbum-evoluzione-sociale); border-radius: 4px; }
+body.evidenzia-verbum-vero_verita .term-verbum-vero_verita { background-color: var(--colore-verbum-vero-verita); border-radius: 4px; }
+body.evidenzia-verbum-rappresentazione .term-verbum-rappresentazione { background-color: var(--colore-verbum-rappresentazione); border-radius: 4px; }
+body.evidenzia-verbum-studio_osservazione .term-verbum-studio_osservazione { background-color: var(--colore-verbum-studio-osservazione); border-radius: 4px; }
+body.evidenzia-verbum-arti_visive .term-verbum-arti_visive { background-color: var(--colore-verbum-arti-visive); border-radius: 4px; }
+#evidenzia-persone.pulsante-attivo, #evidenzia-luoghi.pulsante-attivo, #evidenzia-org.pulsante-attivo, #evidenzia-opere.pulsante-attivo, #evidenzia-verbum-evoluzione_sociale.pulsante-attivo, #evidenzia-verbum-vero_verita.pulsante-attivo, #evidenzia-verbum-rappresentazione.pulsante-attivo, #evidenzia-verbum-studio_osservazione.pulsante-attivo, #evidenzia-verbum-arti_visive.pulsante-attivo { color: var(--colore-testo); }
+#evidenzia-opere.pulsante-attivo { background-color: var(--colore-entita-opera); }
+#evidenzia-verbum-evoluzione_sociale.pulsante-attivo { background-color: var(--colore-verbum-evoluzione-sociale); }
+#evidenzia-verbum-vero_verita.pulsante-attivo { background-color: var(--colore-verbum-vero-verita); }
+#evidenzia-verbum-rappresentazione.pulsante-attivo { background-color: var(--colore-verbum-rappresentazione); }
+#evidenzia-verbum-studio_osservazione.pulsante-attivo { background-color: var(--colore-verbum-studio-osservazione); }
+#evidenzia-verbum-arti_visive.pulsante-attivo { background-color: var(--colore-verbum-arti-visive); }

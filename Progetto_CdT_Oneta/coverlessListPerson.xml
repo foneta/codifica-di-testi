@@ -1,0 +1,706 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TEI SYSTEM "./tei_all.dtd">
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title> Lista di entità nominate per i testi codificati in COVerLeSS: le persone
+				</title>
+				<respStmt>
+					<resp>Conversione TEI P5 a cura di</resp>
+					<name xml:id="FO">Federico Oneta</name>					
+				</respStmt>
+			</titleStmt>
+			<editionStmt>
+				<edition n="1">Digital edition - <date when="2026-10">Ottobre 2026</date></edition>
+				<respStmt>
+					<resp>Digital edition project coordineted by</resp>
+					<name xml:id="DS">Daria Spampinato</name>
+					<name xml:id="ADS">Antonio Di Silvestro</name>
+				</respStmt>
+				<respStmt>
+					<resp>Encoding model by</resp>
+					<name resp="#DS">Daria Spampinato</name>
+					<name xml:id="LM">Laura Mazzagufo</name>
+					<name xml:id="AMDG">Angelo Mario Del Grosso</name>
+					<name xml:id="DB">Denise Bruno</name>
+				</respStmt>
+				<funder>NextGenerationEU</funder>
+				<funder>Ministero dell'Università e della Ricerca</funder>
+				<funder>Italia Domani - Piano Nazionale di Ripresa e Resilienza</funder>
+				<funder ref="coverlessListOrganization.xml#CNR">CNR - Consiglio Nazionale delle
+					Ricerche</funder>
+				<funder ref="coverlessListOrganization.xml#UniCT">Università di Catania</funder>
+			</editionStmt>
+			<publicationStmt>
+				<!-- Dati di diffusione e distribuzione dell'edizione -->
+				<authority ref="coverlessListOrganization.xml#ISTC">CNR ISTC - Istituto di Scienze e
+					Tecnologie della Cognizione del Consiglio Nazionale delle Ricerche</authority>
+				<authority ref="coverlessListOrganization.xml#UniCT">Università di
+					Catania</authority>
+				<date when="2025">2025</date>
+				<availability status="free">
+					<licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+						4.0</licence>
+				</availability>
+				<idno type="filename">coverlessListPerson.xml</idno>
+			</publicationStmt>
+			<sourceDesc>
+				<listPerson xml:id="ListPerson">
+					<person xml:id="nimpha">
+						<persName type="real" role="author">
+							<addName type="pseudonym">Nimpha</addName>
+						</persName>
+						<note><p>Pseudonimo utilizzato dal redattore che ha firmato l'ampia e appassionata recensione de L'Assommoir di Zola nella rubrica bibliografica della rivista La Farfalla.</p></note>
+					</person>
+					<person xml:id="emileZola">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/en/viaf/32004502"/>
+							<forename>Emile</forename>
+							<surname>Zola</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1840">1840</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1902">1902</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/emile-zola/">
+							<p>
+								Scrittore francese (Parigi 1840 - ivi 1902). Affermatosi dapprima come critico d'arte, difese l'impressionismo. Teorico del naturalismo, ne offrì un modello esemplare nella sua opera narrativa: da Teresa Raquin (1868) al ciclo Les Rougon-Macquart, histoire naturelle et sociale d'une famille sous le Second Empire (1871-93), che comprende L'assommoir (1877) e Germinal (1885)
+							</p>
+						</note>
+					</person>
+					<person xml:id="feliceCameroni">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/17265183"/>
+							<forename>Felice</forename>
+							<surname>Cameroni</surname>
+							<addName type="pseudonym">Pessimista</addName>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1844">1844</date>
+							<placeName ref="coverlessListPlace.xml#MI">Milano</placeName>
+						</birth>
+						<death>
+							<date when="1913">1913</date>
+							<placeName ref="coverlessListPlace.xml#MI">Milano</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/felice-cameroni_(Dizionario-Biografico)/">
+							<p>
+								Giornalista e critico letterario italiano, noto per le sue recensioni e articoli pubblicati in varie riviste dell'epoca con lo pseudonimo "Pessimista".
+							</p>
+						</note>
+					</person>
+					<person xml:id="julesValles">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/4937548"/>
+							<forename>Jules</forename>
+							<surname>Vallès</surname>
+							<addName type="pseudonym">Jean La Rue</addName>
+						</persName>
+						<!-- Forma italianizzata presente nella fonte -->
+						<persName type="real" xml:lang="it">
+							<forename>Giulio</forename>
+							<surname>Vallès</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1832">1832</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</birth>
+						<death>
+							<date when="1885">1885</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/jules-valles/">
+							<p>
+								Scrittore e giornalista francese. Attivo nella politica e nel giornalismo, fu autore di numerosi articoli e romanzi (utilizzando a volte lo pseudonimo Jean La Rue), tra cui I refrattari e Jacques Vingtras.
+							</p>
+						</note>
+					</person>
+					<person xml:id="pierreJosephProudhon">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/17228286"/>
+							<forename>Pierre</forename>
+							<forename>Joseph</forename>
+							<surname>Proudhon</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1809">1809</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</birth>
+						<death>
+							<date when="1865">1865</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/pierre-joseph-proudhon/">
+							<p>
+								Uomo politico, pensatore ed economista. Eletto nel 1848 all'Assemblea nazionale fu tenace oppositore di Napoleone III, fu incarcerato (1849-52) e in seguito esiliato. Fu un critico del sistema capitalistico, teorizzò la diffusione della proprietà privata tra tutti i lavoratori, in una società composta da una pluralità di associazioni autonome.
+							</p>
+						</note>
+					</person>
+					<person xml:id="victorMarieHugo">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/9847974"/>
+							<forename>Victor</forename>
+							<surname>Hugo</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1802">1802</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</birth>
+						<death>
+							<date when="1885">1885</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/victor-marie-hugo/">
+							<p>
+								Scrittore, poeta, drammaturgo e politico francese, figura di riferimento del Romanticismo. Tra le sue opere più celebri figurano i romanzi "Notre-Dame de Paris" (1831) e "Les Misérables" (1862), la raccolta poetica di protesta "Les Châtiments" (1853).
+							</p>
+						</note>
+					</person>
+					<personGrp role="group" xml:id="refrattari">
+    					<note>Gruppo degli scontenti, bohémiens ed emarginati descritti da Jules Vallès</note>
+					</personGrp>
+					<person xml:id="henriMurger">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/66471524"/>
+							<forename>Henri</forename>
+							<surname>Mürger</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1822">1822</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1861">1861</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/henri-murger_(Enciclopedia-Italiana)/">
+							<p>Scrittore francese, fu segretario del conte Tolstoj all'ambasciata di Russia a Parigi, volle seguire nella vita le sue tendenze d'artista libero e scapigliato, contando unicamente sul proprio lavoro di scrittore, e conobbe un'esistenza di privazioni e di stenti, ch'egli rese celebre col nome di "vie de Bohème"..</p>
+						</note>
+					</person>
+					<person xml:id="fontanCrusoe">
+						<persName type="real">
+							<forename>Fontan</forename>
+							<surname>Crusoé</surname>
+						</persName>
+						<sex>M</sex>
+						<note><p>Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</p></note>
+					</person>
+					<person xml:id="poupelin">
+						<persName type="real">
+							<surname>Poupelin</surname>
+						</persName>
+						<sex>M</sex>
+						<note><p>Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</p></note>
+					</person>
+					<person xml:id="carloLuigiNapoleoneBonaparte">
+						<persName type="real">
+							<ref target="http://viaf.org/viaf/88934487"/>
+							<forename>Carlo</forename>
+							<forename>Luigi</forename>
+							<forename>Napoleone</forename>
+							<surname>Bonaparte</surname>
+							<addName type="alias">Napoleone III</addName>
+						</persName>
+						<persName type="real" xml:lang="it"> <!--nome con cui indicato nell'articolo-->
+							<forename>Luigi</forename>
+							<surname>Buonaparte</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1808">1808</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1873">1873</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/napoleone-iii-bonaparte-imperatore-dei-francesi/">
+							<p>Presidente della Repubblica francese (1848) e poi imperatore dei francesi (1852-1870) durante il Secondo Impero.</p>
+						</note>
+					</person>					
+					<person xml:id="charlesAugusteLouisJosephDeMorny">
+						<persName type="real">
+							<ref target="http://viaf.org/viaf/36926334"/>
+							<forename>Charles</forename>
+							<forename>Auguste</forename>
+							<forename>Louis</forename>
+							<forename>Joseph</forename>
+							<surname>de Morny</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1811">1811</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</birth>
+						<death>
+							<date when="1865">1865</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://it.wikipedia.org/wiki/Charles_de_Morny"> 
+							<p>Uomo politico francese, fratellastro di Napoleone III e figura di primo piano del Secondo Impero.</p>
+						</note>
+					</person>
+					<person xml:id="jeanGilbertVictorFialin">
+						<persName type="real">
+							<ref target="http://viaf.org/viaf/19923190"/>
+							<forename>Jean</forename>
+							<forename>Gilbert</forename>
+							<forename>Victor</forename>
+							<surname>Fialin</surname>
+							<addName type="alias">duca di Persigny</addName>
+						</persName>
+						<sex>M</sex>
+						<birth><date when="1808">1808</date></birth>
+						<death><date when="1872">1872</date></death>
+						<note source="https://www.treccani.it/enciclopedia/jean-gilbert-victor-de-fialin-persigny_(Enciclopedia-Italiana)/">
+							<p>Uomo politico francese, ministro dell'Interno sotto Napoleone III.</p>
+						</note>
+					</person>
+					<person xml:id="chaque">
+						<persName type="real">Chaque</persName>
+						<sex>M</sex>
+						<note><p>Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</p></note>
+					</person>
+					<person xml:id="jeanBaptisteGustavePlanche">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/54234677"/>
+							<forename>Jean</forename>
+							<forename>Baptiste</forename>
+							<forename>Gustave</forename>
+							<surname>Planche</surname>
+						</persName>
+						<persName type="real" xml:lang="it"> <!--come indicato nel testo dell'articolo -->
+							<forename>Gustavo</forename>
+							<surname>Planche</surname>
+						</persName>
+						<sex>M</sex>
+						<birth><date when="1808">1808</date></birth>
+						<death>
+							<date when="1857">1857</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://en.wikipedia.org/wiki/Jean_Baptiste_Gustave_Planche">
+							<p>Planche è stato un critico letterario francese del XIX secolo, noto per le sue collaborazioni con la Revue des Deux Mondes.</p>
+						</note>
+					</person>
+					<person xml:id="cussot">
+						<persName type="real">
+							<surname>Cussot</surname>
+						</persName>
+						<sex>M</sex>
+						<note><p>Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta.</p></note>
+					</person>
+					<person xml:id="leclerc">
+						<persName type="real">
+							<surname>Leclerc</surname>
+						</persName>
+						<sex>M</sex>
+						<note><p>Uno dei "refrattari" conosciuti e ritratti da Jules Vallès nell'omonima raccolta; morto suicida nel cimitero del Père-Lachaise.</p></note>
+					</person>
+					<person xml:id="gerardDeNerval">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/24602065"/>
+							<forename>Gérard</forename>
+							<surname>De Nerval</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1808">1808</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1855">1855</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/gerard-de-nerval/">
+							<p>Poeta e scrittore romantico francese dall'animo visionario e tormentato, celebre per le sue opere oniriche e simboliche che hanno anticipato il decadentismo e il surrealismo.</p>
+						</note>
+					</person>
+					<person xml:id="danielDefoe">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/39375774"/>
+							<forename>Daniel</forename>
+							<surname>Defoe</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1660">1660</date>
+							<placeName ref="coverlessListPlace.xml#LON">Londra</placeName>
+						</birth>
+						<death>
+							<date when="1731">1731</date>
+							<placeName ref="coverlessListPlace.xml#LON">Londra</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/daniel-de-foe/">
+							<p>Poliedrico scrittore, giornalista e agente segreto britannico, considerato il padre del romanzo borghese moderno per la sua capacità di rappresentare con straordinario realismo e spirito capitalistico l'esperienza individuale.</p>
+						</note>
+					</person>
+					<person xml:id="honoreDeBalzac">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/29529595"/>
+							<forename>Honoré</forename>
+							<surname>de Balzac</surname>
+						</persName>
+						<sex>M</sex>
+						<birth><date when="1799">1799</date></birth>
+						<death>
+							<date when="1850">1850</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/honore-de-balzac/">
+							<p>Honoré de Balzac è stato uno dei più grandi e prolifici romanzieri francesi del XIX secolo, celebre per il suo acceso realismo e per *La Comédie humaine*, opera monumentale concepita per ritrarre l'intera società del suo tempo.</p>
+						</note>
+					</person>
+					<person xml:id="jeanBart">
+						<persName type="real" role="military">
+							<ref target="https://www.wikidata.org/wiki/Q333388"/>
+							<forename>Jean</forename>
+							<surname>Bart</surname>
+						</persName>
+						<sex>M</sex>
+						<birth><date when="1650">1650</date></birth>
+						<death><date when="1702">1702</date></death>
+						<note source="https://www.treccani.it/enciclopedia/jean-bart/">
+							<p>Celebre ammiraglio e corsaro francese al servizio di Luigi XIV.</p>
+						</note>
+					</person>
+					<person xml:id="georgeGordonByron">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/95230688"/>
+							<forename>George</forename>
+							<forename>Gordon</forename>
+							<surname>Byron</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1788">1788</date>
+							<placeName ref="coverlessListPlace.xml#LON">Londra</placeName>
+						</birth>
+						<death><date when="1824">1824</date></death>
+						<note source="https://www.treccani.it/enciclopedia/george-gordon-lord-byron/">
+							<p>Celebre poeta britannico e figura simbolo del Romanticismo, noto per le sue opere ribelli e per la sua vita avventurosa conclusasi lottando per l'indipendenza greca.</p>
+						</note>
+					</person>
+					<person xml:id="alfredDeMusset">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/46766944"/>
+							<forename>Alfred</forename>
+							<surname>de Musset</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1810">1810</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1857">1857</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/alfred-de-musset/">
+							<p>Poeta, drammaturgo e narratore romantico francese, celebre per la sua lirica passionale, le sue commedie raffinate e la tormentata relazione con George Sand.</p>
+						</note>
+					</person>
+					<person xml:id="walterScott">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/95207079"/>
+							<forename>Walter</forename>
+							<surname>Scott</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1771">1771</date>
+							<placeName ref="coverlessListPlace.xml#edimburgo">Edimburgo</placeName>
+						</birth>
+						<death><date when="1832">1832</date></death>
+						<note source="https://www.treccani.it/enciclopedia/sir-walter-scott/">
+							<p>Celebre poeta e romanziere scozzese, considerato il padre del moderno romanzo storico grazie a capolavori come 'Ivanhoe' e 'Waverley'.</p>
+						</note>
+					</person>
+					<person xml:id="alexandreDumasFiglio">
+						<persName type="real" role="author">
+							<ref target="http://viaf.org/viaf/51688902"/>
+							<forename>Alexandre</forename>
+							<surname>Dumas</surname>
+							<addName type="epithet">figlio</addName>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1824">1824</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1895">1895</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/alexandre-dumas_res-eb3e0b82-86d5-11dc-9a1b-0016357eee51/">
+							<p>Scrittore e drammaturgo francese, noto soprattutto per il romanzo 'La signora delle camelie' da cui è tratta 'La traviata' di Giuseppe Verdi.</p>
+						</note>
+					</person>
+					<person xml:id="eugeneSue">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/viaf/66473859"/>
+							<forename>Eugène</forename>
+							<surname>Sue</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1804">1804</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1857">1857</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/eugene-sue/">
+							<p>Romanziere francese, autore di romanzi d'appendice a sfondo sociale e umanitario, tra cui 'Les misères des enfants trouvés' e 'Les Mystères de Paris'; fu anche deputato socialista ed esule in Savoia.</p>
+						</note>
+					</person>
+					<person xml:id="alphonseDaudet">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/viaf/4928621"/>
+							<forename>Alphonse</forename>
+							<surname>Daudet</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1840">1840</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</birth>
+						<death>
+							<date when="1897">1897</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/alphonse-daudet_%28Enciclopedia-Italiana%29/">
+							<p>Romanziere e drammaturgo francese. Tra le sue opere narrative figurano <title ref="coverlessListWork.xml#petitChose">Le Petit Chose</title> e <title ref="coverlessListWork.xml#leNabab">Le Nabab</title>.</p>
+						</note>
+					</person>
+					<person xml:id="antoineGustaveDroz">
+						<persName type="real">
+							<ref target="https://viaf.org/viaf/56641408"/>
+							<forename>Antoine</forename>
+							<forename>Gustave</forename>
+							<surname>Droz</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1832">1832</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1895">1895</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/antoine-gustave-droz_(Enciclopedia-Italiana)/">
+							<p>Pittore e scrittore francese, noto per le sue cronache della vita familiare e per il volume <title ref="coverlessListWork.xml#monsieurMadameBebe">Monsieur, Madame et Bébé</title>.</p>
+						</note>
+					</person>
+					<personGrp xml:id="fratelliDeGoncourt" role="relatives">
+						<persName type="real" role="author">
+							<ref target="https://www.wikidata.org/wiki/Q622283"/>
+							Fratelli de Goncourt
+						</persName>
+						<note source="https://www.treccani.it/enciclopedia/edmond-e-jules-huot-de-goncourt/">
+							<p>Gruppo composto dai fratelli e scrittori francesi Edmond Huot de Goncourt e Jules Huot de Goncourt.</p>
+						</note>
+					</personGrp>
+					<person xml:id="jamesCook">
+						<persName type="real">
+							<ref target="https://viaf.org/viaf/31994819"/>
+							<forename>James</forename>
+							<surname>Cook</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1728">1728</date>
+							<placeName ref="coverlessListPlace.xml#GB">Regno Unito</placeName>
+						</birth>
+						<death>
+							<date when="1779">1779</date>
+							<placeName ref="coverlessListPlace.xml#US">Stati Uniti</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/james-cook/">
+							<p>Esploratore e navigatore britannico della Royal Navy, compì tre spedizioni nel Pacifico e cartografò vaste aree dell'oceano; morì durante il suo terzo viaggio alle Hawaii.</p>
+						</note>
+					</person>
+					<person xml:id="eugeneLabiche">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/viaf/24603591"/>
+							<forename>Eugène</forename>
+							<surname>Labiche</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1815">1815</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1888">1888</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/eugene-marin-labiche/">
+							<p>Commediografo francese e membro dell'Académie française. Nelle sue opere, elevò il vaudeville a commedia di costume.</p>
+						</note>
+					</person>
+					<person xml:id="henriMeilhac">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/en/viaf/14773715"/>
+							<forename>Henri</forename>
+							<surname>Meilhac</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1831">1831</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1897">1897</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/henri-meilhac_(Enciclopedia-Italiana)/">
+							<p>Autore drammatico francese, noto per i suoi libretti e le commedie; fu eletto all'Académie française nel 1888.</p>
+						</note>
+					</person>
+					<person xml:id="charlesPaulDeKock">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/viaf/100183137"/>
+							<forename>Charles</forename>
+							<forename>Paul</forename>
+							<surname>de Kock</surname>
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1793">1793</date>
+							<placeName ref="coverlessListPlace.xml#FR">Francia</placeName>
+						</birth>
+						<death>
+							<date when="1871">1871</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://www.treccani.it/enciclopedia/charles-paul-de-kock_(Enciclopedia-Italiana)/">
+							<p>Romanziere francese, divenuto popolare per i romanzi umoristici che descrivono la vita e i costumi della piccola borghesia parigina.</p>
+						</note>
+					</person>
+					<person xml:id="jorisKarlHuysmans">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/viaf/41841635"/>
+							<forename>Joris</forename>
+							<forename>Karl</forename>
+							<surname>Huysmans</surname>							
+						</persName>
+						<sex>M</sex>
+						<birth>
+							<date when="1848">1848</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</birth>
+						<death>
+							<date when="1907">1907</date>
+							<placeName ref="coverlessListPlace.xml#PAR">Parigi</placeName>
+						</death>
+						<note source="https://it.wikipedia.org/wiki/Joris-Karl_Huysmans">
+							<p>Scrittore e critico d'arte francese, inizialmente vicino al naturalismo di Zola e in seguito legato alla letteratura decadente.</p>
+						</note>
+					</person>
+					<personGrp xml:id="vastRicouard" role="authors">
+						<persName type="real" role="author">
+							<ref target="https://viaf.org/en/viaf/12687977"/>
+							Vast-Ricouard
+						</persName>
+						<note source="https://fr.wikipedia.org/wiki/Gustave_Ricouard">
+							<p>Pseudonimo collettivo degli autori francesi Raoul Vast (1850-1889) e Gustave Ricouard (1852-1887), usato per la pubblicazione di opere narrative e teatrali.</p>
+						</note>
+					</personGrp>
+					<person xml:id="jacquesVingtrasPersonaggio">
+						<persName type="fictional">
+							<ref target="https://www.wikidata.org/wiki/Q3160179"/>
+							<forename>Jacques</forename>
+							<surname>Vingtras</surname>
+						</persName>
+						<note><p>Protagonista e narratore del romanzo di Jules Vallès, alter ego dell'autore ma distinto dall'opera omonima.</p></note>
+					</person>
+					<person xml:id="madreJacquesVingtras">
+						<persName type="fictional">
+							<addName type="role">Madre di Jacques Vingtras</addName>
+							<addName type="alias">Madama Vingtras</addName>
+							<addName type="alias">Signora Vingtras</addName>
+						</persName>
+						<sex>F</sex>
+						<note source="https://fr.wikisource.org/wiki/L%E2%80%99Enfant_(Vall%C3%A8s)/5">
+							<p>Madre di Jacques Vingtras e personaggio del romanzo <title ref="coverlessListWork.xml#jacquesvingtras">Jacques Vingtras</title>; nel racconto è chiamata anche Madama o Signora Vingtras.</p>
+						</note>
+					</person>
+					<person xml:id="padreJacquesVingtras">
+						<persName type="fictional">
+							<addName type="role">Padre di Jacques Vingtras</addName>
+							<addName type="alias">Professore Vingtras</addName>
+							<addName type="alias">Papà</addName>
+						</persName>
+						<sex>M</sex>
+						<note source="https://fr.wikisource.org/wiki/L%E2%80%99Enfant_(Vall%C3%A8s)/5">
+							<p>Padre di Jacques Vingtras e professore nel collegio frequentato dal figlio; è un personaggio del romanzo <title ref="coverlessListWork.xml#jacquesvingtras">Jacques Vingtras</title>.</p>
+						</note>
+					</person>
+					<personGrp xml:id="genitoriJacquesVingtras" role="relatives">
+						<persName type="fictional" ref="#madreJacquesVingtras">Madre di Jacques Vingtras</persName>
+						<persName type="fictional" ref="#padreJacquesVingtras">Padre di Jacques Vingtras</persName>
+						<note source="https://fr.wikisource.org/wiki/L%E2%80%99Enfant_(Vall%C3%A8s)/5">
+							<p>I genitori di Jacques Vingtras, personaggi del romanzo <title ref="coverlessListWork.xml#jacquesvingtras">Jacques Vingtras</title>: la madre, chiamata Madama o Signora Vingtras, e il padre, professore nel collegio.</p>
+						</note>
+					</personGrp>
+					<person xml:id="poloniaVingtras">
+						<persName type="fictional">Polonia</persName>
+						<sex>F</sex>
+						<note source="https://fr.wikisource.org/wiki/L%E2%80%99Enfant_(Vall%C3%A8s)/5">
+							<p>Cugina di Jacques nel romanzo <title ref="coverlessListWork.xml#jacquesvingtras">Jacques Vingtras</title>.</p>
+						</note>
+					</person>
+					<personGrp xml:id="bebesDroz">
+						<persName type="fictional">I bébés</persName>
+						<note source="https://archive.org/details/monsieurmadameet00droz">
+							<p>Gruppo di personaggi del volume <title ref="coverlessListWork.xml#monsieurMadameBebe">Monsieur, Madame et Bébé</title> di Gustave Droz, richiamati nella recensione come i bébés di Droz.</p>
+						</note>
+					</personGrp>
+					<person xml:id="soeurPhilomenePersonaggio">
+						<persName type="fictional">Sœur Philomène</persName>
+						<sex>F</sex>
+						<note source="https://www.ebsco.com/research-starters/literature-and-writing/sister-philomene-jules-de-goncourt">
+							<p>Personaggio eponimo del romanzo <title ref="coverlessListWork.xml#soeurPhilomene">Sœur Philomène</title> dei fratelli Goncourt.</p>
+						</note>
+					</person>
+					<person xml:id="petitChosePersonaggio">
+						<persName type="fictional">
+							<forename>Daniel</forename>
+							<surname>Eyssette</surname>
+							<addName type="alias">Petit-Chose</addName>
+						</persName>
+						<sex>M</sex>
+						<note source="https://fr.wikisource.org/wiki/Le_Petit_Chose">
+							<p>Protagonista del romanzo <title ref="coverlessListWork.xml#petitChose">Le Petit Chose</title> di Alphonse Daudet.</p>
+						</note>
+					</person>
+					<personGrp xml:id="sorelleJoyeuse" role="relatives">
+						<persName type="fictional">Le sorelle Joyeuse</persName>
+						<note source="https://fr.wikisource.org/wiki/Le_Nabab">
+							<p>Gruppo delle quattro sorelle Aline, Élise, Henriette e Yaia (detta Zaza), personaggi del romanzo <title ref="coverlessListWork.xml#leNabab">Le Nabab</title> di Alphonse Daudet.</p>
+						</note>
+					</personGrp>
+				</listPerson>
+			</sourceDesc>
+		</fileDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<p>This is a template for a minimal TEI header with the mandatory components</p>
+		</body>
+	</text>
+</TEI>
