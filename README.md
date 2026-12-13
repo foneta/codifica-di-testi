@@ -36,7 +36,7 @@ Come scelta personale, le note a piè di pagina non sono lasciate nella loro pos
 Posizionandosi nella cartella `Progetto_CdT_Oneta`:
 
 ```powershell
-java -cp "tools\xerces-2_12_1\*xercesImpl.jar;tools\xerces-2_12_1\xml-apis.jar;tools\xerces-2_12_1\xercesSamples*.jar" sax.Counter -v *.xml
+java -cp "tools\xerces-2_12_1\xercesImpl.jar;tools\xerces-2_12_1\xml-apis.jar;tools\xerces-2_12_1\xercesSamples.jar" sax.Counter -v *.xml
 ```
 
 Risultato:
